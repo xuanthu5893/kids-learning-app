@@ -1,0 +1,178 @@
+{
+ "sections": [
+  {
+   "id": "tap-to-chu",
+   "subject": "chu",
+   "title": "Tập tô chữ",
+   "icon": "✏️",
+   "books": [
+    {
+     "id": "tap-to-chu-cai",
+     "title": "Bé tập tô chữ cái, chữ ghép",
+     "pages": 42,
+     "aspect": 0.707
+    }
+   ]
+  },
+  {
+   "id": "lam-quen-so",
+   "subject": "toan",
+   "title": "Làm quen với số",
+   "icon": "🔢",
+   "books": [
+    {
+     "id": "the-so",
+     "title": "Thẻ học số",
+     "pages": 16,
+     "aspect": 1.414
+    },
+    {
+     "id": "to-mau-so-0-9",
+     "title": "Tập tô, tô màu số 0–9",
+     "pages": 5,
+     "aspect": 1.414
+    },
+    {
+     "id": "to-mau-so-1-20",
+     "title": "Tập tô, tô màu số 1–20",
+     "pages": 10,
+     "aspect": 1.414
+    },
+    {
+     "id": "lam-quen-so-1-10",
+     "title": "Làm quen số 1–10",
+     "pages": 20,
+     "aspect": 0.707
+    },
+    {
+     "id": "dat-nan",
+     "title": "Học số với đất nặn",
+     "pages": 13,
+     "aspect": 1.294
+    }
+   ]
+  },
+  {
+   "id": "noi-so",
+   "subject": "toan",
+   "title": "Nối số",
+   "icon": "🐰",
+   "books": [
+    {
+     "id": "noi-so-thu-tu",
+     "title": "Nối số thứ tự",
+     "pages": 20,
+     "aspect": 1.778
+    },
+    {
+     "id": "noi-so-tong-hop",
+     "title": "Nối số tổng hợp",
+     "pages": 35,
+     "aspect": 1.2
+    }
+   ]
+  },
+  {
+   "id": "cong-tru",
+   "subject": "toan",
+   "title": "Tách gộp, cộng trừ",
+   "icon": "➕",
+   "books": [
+    {
+     "id": "tach-gop",
+     "title": "Tách gộp số",
+     "pages": 10,
+     "aspect": 0.707
+    },
+    {
+     "id": "cong-truc-so",
+     "title": "Cộng trên trục số",
+     "pages": 2,
+     "aspect": 0.773
+    },
+    {
+     "id": "cong-hinh",
+     "title": "Cộng bằng hình",
+     "pages": 1,
+     "aspect": 0.773
+    },
+    {
+     "id": "bt-vao-lop-1",
+     "title": "Bài tập chuẩn bị vào lớp 1",
+     "pages": 5,
+     "aspect": 0.707
+    },
+    {
+     "id": "cong-tru-tieng-anh",
+     "title": "Phép cộng, trừ (tiếng Anh)",
+     "pages": 66,
+     "aspect": 0.729
+    }
+   ]
+  },
+  {
+   "id": "sach-toan",
+   "subject": "toan",
+   "title": "Sách toán tiền tiểu học",
+   "icon": "📘",
+   "books": [
+    {
+     "id": "tth-cac-so",
+     "title": "Các số 0–5 (Toán TTH mẫu)",
+     "pages": 64,
+     "aspect": 0.692
+    },
+    {
+     "id": "be-vui-hoc-toan",
+     "title": "Bé vui học toán – quyển 1",
+     "pages": 95,
+     "aspect": 0.707
+    },
+    {
+     "id": "tth-lam-quen-toan",
+     "title": "Bé học toán – làm quen với toán",
+     "pages": 66,
+     "aspect": 0.692
+    },
+    {
+     "id": "tth-con-so",
+     "title": "Làm quen với những con số",
+     "pages": 62,
+     "aspect": 0.697
+    },
+    {
+     "id": "tth-hinh",
+     "title": "Toán tiền tiểu học – hình và số",
+     "pages": 76,
+     "aspect": 0.773
+    }
+   ]
+  },
+  {
+   "id": "tu-duy",
+   "subject": "toan",
+   "title": "Tư duy",
+   "icon": "🧠",
+   "books": [
+    {
+     "id": "nao-trai-phai",
+     "title": "Cân bằng não phải – não trái",
+     "pages": 28,
+     "aspect": 1.395
+    },
+    {
+     "id": "tang-cuong-tri-nao",
+     "title": "Bài tập tăng cường trí não",
+     "pages": 9,
+     "aspect": 0.692
+    },
+    {
+     "id": "tu-duy-lop-1",
+     "title": "Tư duy hình, quy luật",
+     "pages": 33,
+     "aspect": 0.773
+    }
+   ]
+  }
+ ]
+}

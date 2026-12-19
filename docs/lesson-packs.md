@@ -156,8 +156,7 @@ Apple Pencil (chọn màu, tẩy, xoá trang). Nét viết chỉ giữ trong lú
   Script ghi ảnh vào `web/tailieu/<id quyển>/001.webp…` và `web/tailieu/catalog.json`; quyển đã có ảnh thì bỏ qua
   (ghi id quyển sau lệnh để làm lại quyển đó). Trang có cờ xoay (/Rotate) được tự xoay lại cho đúng chiều;
   quyển mà mỗi trang PDF là một tờ đôi thì thêm `"cropBox": true` để chỉ lấy phần trang thật.
-- `web/tailieu/` cũng nằm trong `.gitignore`: tài liệu là sách và phiếu của tác giả khác, chỉ dùng trong gia đình,
-  nên chỉ được phục vụ từ máy Mac (máy chủ LAN), không đưa lên trang Vercel công khai. Trên Vercel không có
-  `catalog.json` nên các mục này tự ẩn.
+- Ảnh trang trong `web/tailieu/` được commit và phục vụ cùng app (cả máy chủ LAN lẫn Vercel). Các tài liệu này
+  được chia sẻ công khai; chỉ thư mục PDF gốc `Data hoc cho be/` nằm trong `.gitignore`.
 - Trang nào bé đã mở sẽ được lưu trong IndexedDB (`OfflineFiles`) để xem lại offline; nút **📥 Lưu cả quyển** tải
   hết một quyển. Danh mục tải lần gần nhất cũng được lưu để dùng khi không có mạng.
