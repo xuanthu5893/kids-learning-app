@@ -1,0 +1,1034 @@
+{
+ "id": "tieng-anh-cau",
+ "title": "Câu đơn giản",
+ "subject": "anh",
+ "version": 2,
+ "lessons": [
+  {
+   "id": "hello-say",
+   "title": "Chào hỏi: nghe và nói",
+   "icon": "👋",
+   "exercises": [
+    {
+     "type": "say",
+     "en": "Hello!",
+     "vi": "Xin chào!",
+     "emoji": "👋"
+    },
+    {
+     "type": "say",
+     "en": "Good morning!",
+     "vi": "Chào buổi sáng!",
+     "emoji": "🌞"
+    },
+    {
+     "type": "say",
+     "en": "Good night!",
+     "vi": "Chúc ngủ ngon!",
+     "emoji": "🌙"
+    },
+    {
+     "type": "say",
+     "en": "Goodbye!",
+     "vi": "Tạm biệt!",
+     "emoji": "🚪"
+    },
+    {
+     "type": "say",
+     "en": "Thank you!",
+     "vi": "Cảm ơn!",
+     "emoji": "🙏"
+    },
+    {
+     "type": "say",
+     "en": "Sorry!",
+     "vi": "Xin lỗi!",
+     "emoji": "🥺"
+    },
+    {
+     "type": "say",
+     "en": "How are you?",
+     "vi": "Bạn có khoẻ không?",
+     "emoji": "🙂"
+    },
+    {
+     "type": "say",
+     "en": "I am fine, thank you.",
+     "vi": "Tớ khoẻ, cảm ơn bạn.",
+     "emoji": "😊"
+    }
+   ]
+  },
+  {
+   "id": "hello-hear",
+   "title": "Chào hỏi: nghe chọn hình",
+   "icon": "👂",
+   "exercises": [
+    {
+     "type": "hear",
+     "en": "Goodbye!",
+     "choices": [
+      {
+       "en": "I am fine, thank you.",
+       "emoji": "😊"
+      },
+      {
+       "en": "Hello!",
+       "emoji": "👋"
+      },
+      {
+       "en": "Goodbye!",
+       "emoji": "🚪"
+      },
+      {
+       "en": "Good morning!",
+       "emoji": "🌞"
+      }
+     ]
+    },
+    {
+     "type": "hear",
+     "en": "I am fine, thank you.",
+     "choices": [
+      {
+       "en": "Sorry!",
+       "emoji": "🥺"
+      },
+      {
+       "en": "I am fine, thank you.",
+       "emoji": "😊"
+      },
+      {
+       "en": "Good morning!",
+       "emoji": "🌞"
+      },
+      {
+       "en": "Good night!",
+       "emoji": "🌙"
+      }
+     ]
+    },
+    {
+     "type": "hear",
+     "en": "Sorry!",
+     "choices": [
+      {
+       "en": "Good night!",
+       "emoji": "🌙"
+      },
+      {
+       "en": "Good morning!",
+       "emoji": "🌞"
+      },
+      {
+       "en": "Sorry!",
+       "emoji": "🥺"
+      },
+      {
+       "en": "I am fine, thank you.",
+       "emoji": "😊"
+      }
+     ]
+    },
+    {
+     "type": "hear",
+     "en": "How are you?",
+     "choices": [
+      {
+       "en": "Good night!",
+       "emoji": "🌙"
+      },
+      {
+       "en": "How are you?",
+       "emoji": "🙂"
+      },
+      {
+       "en": "I am fine, thank you.",
+       "emoji": "😊"
+      },
+      {
+       "en": "Hello!",
+       "emoji": "👋"
+      }
+     ]
+    },
+    {
+     "type": "hear",
+     "en": "Good morning!",
+     "choices": [
+      {
+       "en": "I am fine, thank you.",
+       "emoji": "😊"
+      },
+      {
+       "en": "Goodbye!",
+       "emoji": "🚪"
+      },
+      {
+       "en": "Good morning!",
+       "emoji": "🌞"
+      },
+      {
+       "en": "Hello!",
+       "emoji": "👋"
+      }
+     ]
+    },
+    {
+     "type": "hear",
+     "en": "Thank you!",
+     "choices": [
+      {
+       "en": "Goodbye!",
+       "emoji": "🚪"
+      },
+      {
+       "en": "Thank you!",
+       "emoji": "🙏"
+      },
+      {
+       "en": "Good morning!",
+       "emoji": "🌞"
+      },
+      {
+       "en": "How are you?",
+       "emoji": "🙂"
+      }
+     ]
+    },
+    {
+     "type": "hear",
+     "en": "Good night!",
+     "choices": [
+      {
+       "en": "Sorry!",
+       "emoji": "🥺"
+      },
+      {
+       "en": "Thank you!",
+       "emoji": "🙏"
+      },
+      {
+       "en": "Good night!",
+       "emoji": "🌙"
+      },
+      {
+       "en": "Goodbye!",
+       "emoji": "🚪"
+      }
+     ]
+    },
+    {
+     "type": "hear",
+     "en": "Hello!",
+     "choices": [
+      {
+       "en": "Thank you!",
+       "emoji": "🙏"
+      },
+      {
+       "en": "Sorry!",
+       "emoji": "🥺"
+      },
+      {
+       "en": "Hello!",
+       "emoji": "👋"
+      },
+      {
+       "en": "How are you?",
+       "emoji": "🙂"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "me-say",
+   "title": "Giới thiệu bản thân: nghe và nói",
+   "icon": "🙋",
+   "exercises": [
+    {
+     "type": "say",
+     "en": "What's your name?",
+     "vi": "Bạn tên là gì?",
+     "emoji": "❓"
+    },
+    {
+     "type": "say",
+     "en": "My name is Bin.",
+     "vi": "Tớ tên là Bin.",
+     "emoji": "🙋"
+    },
+    {
+     "type": "say",
+     "en": "How old are you?",
+     "vi": "Bạn mấy tuổi?",
+     "emoji": "🎂"
+    },
+    {
+     "type": "say",
+     "en": "I am five years old.",
+     "vi": "Tớ năm tuổi.",
+     "emoji": "🖐️"
+    },
+    {
+     "type": "say",
+     "en": "I am a boy.",
+     "vi": "Tớ là con trai.",
+     "emoji": "👦"
+    },
+    {
+     "type": "say",
+     "en": "I am a girl.",
+     "vi": "Tớ là con gái.",
+     "emoji": "👧"
+    },
+    {
+     "type": "say",
+     "en": "This is my mom.",
+     "vi": "Đây là mẹ tớ.",
+     "emoji": "👩"
+    },
+    {
+     "type": "say",
+     "en": "This is my dad.",
+     "vi": "Đây là bố tớ.",
+     "emoji": "👨"
+    },
+    {
+     "type": "say",
+     "en": "I live in Vietnam.",
+     "vi": "Tớ sống ở Việt Nam.",
+     "emoji": "🇻🇳"
+    }
+   ]
+  },
+  {
+   "id": "me-hear",
+   "title": "Giới thiệu bản thân: nghe chọn hình",
+   "icon": "👂",
+   "exercises": [
+    {
+     "type": "hear",
+     "en": "What's your name?",
+     "choices": [
+      {
+       "en": "I am a girl.",
+       "emoji": "👧"
+      },
+      {
+       "en": "My name is Bin.",
+       "emoji": "🙋"
+      },
+      {
+       "en": "What's your name?",
+       "emoji": "❓"
+      },
+      {
+       "en": "I am five years old.",
+       "emoji": "🖐️"
+      }
+     ]
+    },
+    {
+     "type": "hear",
+     "en": "I am a boy.",
+     "choices": [
+      {
+       "en": "I am five years old.",
+       "emoji": "🖐️"
+      },
+      {
+       "en": "What's your name?",
+       "emoji": "❓"
+      },
+      {
+       "en": "My name is Bin.",
+       "emoji": "🙋"
+      },
+      {
+       "en": "I am a boy.",
+       "emoji": "👦"
+      }
+     ]
+    },
+    {
+     "type": "hear",
+     "en": "This is my mom.",
+     "choices": [
+      {
+       "en": "This is my mom.",
+       "emoji": "👩"
+      },
+      {
+       "en": "I am a girl.",
+       "emoji": "👧"
+      },
+      {
+       "en": "I am five years old.",
+       "emoji": "🖐️"
+      },
+      {
+       "en": "This is my dad.",
+       "emoji": "👨"
+      }
+     ]
+    },
+    {
+     "type": "hear",
+     "en": "I live in Vietnam.",
+     "choices": [
+      {
+       "en": "I am a boy.",
+       "emoji": "👦"
+      },
+      {
+       "en": "I live in Vietnam.",
+       "emoji": "🇻🇳"
+      },
+      {
+       "en": "What's your name?",
+       "emoji": "❓"
+      },
+      {
+       "en": "I am five years old.",
+       "emoji": "🖐️"
+      }
+     ]
+    },
+    {
+     "type": "hear",
+     "en": "This is my dad.",
+     "choices": [
+      {
+       "en": "This is my dad.",
+       "emoji": "👨"
+      },
+      {
+       "en": "This is my mom.",
+       "emoji": "👩"
+      },
+      {
+       "en": "My name is Bin.",
+       "emoji": "🙋"
+      },
+      {
+       "en": "I am five years old.",
+       "emoji": "🖐️"
+      }
+     ]
+    },
+    {
+     "type": "hear",
+     "en": "How old are you?",
+     "choices": [
+      {
+       "en": "How old are you?",
+       "emoji": "🎂"
+      },
+      {
+       "en": "I live in Vietnam.",
+       "emoji": "🇻🇳"
+      },
+      {
+       "en": "I am five years old.",
+       "emoji": "🖐️"
+      },
+      {
+       "en": "What's your name?",
+       "emoji": "❓"
+      }
+     ]
+    },
+    {
+     "type": "hear",
+     "en": "I am a girl.",
+     "choices": [
+      {
+       "en": "What's your name?",
+       "emoji": "❓"
+      },
+      {
+       "en": "How old are you?",
+       "emoji": "🎂"
+      },
+      {
+       "en": "I am a boy.",
+       "emoji": "👦"
+      },
+      {
+       "en": "I am a girl.",
+       "emoji": "👧"
+      }
+     ]
+    },
+    {
+     "type": "hear",
+     "en": "My name is Bin.",
+     "choices": [
+      {
+       "en": "I am a boy.",
+       "emoji": "👦"
+      },
+      {
+       "en": "What's your name?",
+       "emoji": "❓"
+      },
+      {
+       "en": "I am a girl.",
+       "emoji": "👧"
+      },
+      {
+       "en": "My name is Bin.",
+       "emoji": "🙋"
+      }
+     ]
+    },
+    {
+     "type": "hear",
+     "en": "I am five years old.",
+     "choices": [
+      {
+       "en": "I am five years old.",
+       "emoji": "🖐️"
+      },
+      {
+       "en": "This is my dad.",
+       "emoji": "👨"
+      },
+      {
+       "en": "How old are you?",
+       "emoji": "🎂"
+      },
+      {
+       "en": "My name is Bin.",
+       "emoji": "🙋"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "like-say",
+   "title": "Sở thích: nghe và nói",
+   "icon": "❤️",
+   "exercises": [
+    {
+     "type": "say",
+     "en": "I like cats.",
+     "vi": "Tớ thích mèo.",
+     "emoji": "🐱"
+    },
+    {
+     "type": "say",
+     "en": "I like apples.",
+     "vi": "Tớ thích táo.",
+     "emoji": "🍎"
+    },
+    {
+     "type": "say",
+     "en": "I like red.",
+     "vi": "Tớ thích màu đỏ.",
+     "emoji": "🔴"
+    },
+    {
+     "type": "say",
+     "en": "I like to sing.",
+     "vi": "Tớ thích hát.",
+     "emoji": "🎤"
+    },
+    {
+     "type": "say",
+     "en": "I like to dance.",
+     "vi": "Tớ thích nhảy.",
+     "emoji": "💃"
+    },
+    {
+     "type": "say",
+     "en": "I like to draw.",
+     "vi": "Tớ thích vẽ.",
+     "emoji": "🎨"
+    },
+    {
+     "type": "say",
+     "en": "I like to play ball.",
+     "vi": "Tớ thích chơi bóng.",
+     "emoji": "⚽"
+    },
+    {
+     "type": "say",
+     "en": "I like ice cream.",
+     "vi": "Tớ thích ăn kem.",
+     "emoji": "🍦"
+    }
+   ]
+  },
+  {
+   "id": "like-hear",
+   "title": "Sở thích: nghe chọn hình",
+   "icon": "👂",
+   "exercises": [
+    {
+     "type": "hear",
+     "en": "I like to draw.",
+     "choices": [
+      {
+       "en": "I like red.",
+       "emoji": "🔴"
+      },
+      {
+       "en": "I like to sing.",
+       "emoji": "🎤"
+      },
+      {
+       "en": "I like to draw.",
+       "emoji": "🎨"
+      },
+      {
+       "en": "I like ice cream.",
+       "emoji": "🍦"
+      }
+     ]
+    },
+    {
+     "type": "hear",
+     "en": "I like apples.",
+     "choices": [
+      {
+       "en": "I like to draw.",
+       "emoji": "🎨"
+      },
+      {
+       "en": "I like to play ball.",
+       "emoji": "⚽"
+      },
+      {
+       "en": "I like ice cream.",
+       "emoji": "🍦"
+      },
+      {
+       "en": "I like apples.",
+       "emoji": "🍎"
+      }
+     ]
+    },
+    {
+     "type": "hear",
+     "en": "I like to sing.",
+     "choices": [
+      {
+       "en": "I like to dance.",
+       "emoji": "💃"
+      },
+      {
+       "en": "I like to play ball.",
+       "emoji": "⚽"
+      },
+      {
+       "en": "I like red.",
+       "emoji": "🔴"
+      },
+      {
+       "en": "I like to sing.",
+       "emoji": "🎤"
+      }
+     ]
+    },
+    {
+     "type": "hear",
+     "en": "I like ice cream.",
+     "choices": [
+      {
+       "en": "I like ice cream.",
+       "emoji": "🍦"
+      },
+      {
+       "en": "I like cats.",
+       "emoji": "🐱"
+      },
+      {
+       "en": "I like to play ball.",
+       "emoji": "⚽"
+      },
+      {
+       "en": "I like to draw.",
+       "emoji": "🎨"
+      }
+     ]
+    },
+    {
+     "type": "hear",
+     "en": "I like cats.",
+     "choices": [
+      {
+       "en": "I like ice cream.",
+       "emoji": "🍦"
+      },
+      {
+       "en": "I like cats.",
+       "emoji": "🐱"
+      },
+      {
+       "en": "I like apples.",
+       "emoji": "🍎"
+      },
+      {
+       "en": "I like to sing.",
+       "emoji": "🎤"
+      }
+     ]
+    },
+    {
+     "type": "hear",
+     "en": "I like to play ball.",
+     "choices": [
+      {
+       "en": "I like ice cream.",
+       "emoji": "🍦"
+      },
+      {
+       "en": "I like to play ball.",
+       "emoji": "⚽"
+      },
+      {
+       "en": "I like to draw.",
+       "emoji": "🎨"
+      },
+      {
+       "en": "I like to sing.",
+       "emoji": "🎤"
+      }
+     ]
+    },
+    {
+     "type": "hear",
+     "en": "I like to dance.",
+     "choices": [
+      {
+       "en": "I like to dance.",
+       "emoji": "💃"
+      },
+      {
+       "en": "I like red.",
+       "emoji": "🔴"
+      },
+      {
+       "en": "I like to play ball.",
+       "emoji": "⚽"
+      },
+      {
+       "en": "I like cats.",
+       "emoji": "🐱"
+      }
+     ]
+    },
+    {
+     "type": "hear",
+     "en": "I like red.",
+     "choices": [
+      {
+       "en": "I like cats.",
+       "emoji": "🐱"
+      },
+      {
+       "en": "I like red.",
+       "emoji": "🔴"
+      },
+      {
+       "en": "I like apples.",
+       "emoji": "🍎"
+      },
+      {
+       "en": "I like to play ball.",
+       "emoji": "⚽"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "feel-say",
+   "title": "Cảm xúc: nghe và nói",
+   "icon": "😊",
+   "exercises": [
+    {
+     "type": "say",
+     "en": "I am happy.",
+     "vi": "Tớ vui.",
+     "emoji": "😊"
+    },
+    {
+     "type": "say",
+     "en": "I am sad.",
+     "vi": "Tớ buồn.",
+     "emoji": "😢"
+    },
+    {
+     "type": "say",
+     "en": "I am hungry.",
+     "vi": "Tớ đói.",
+     "emoji": "😋"
+    },
+    {
+     "type": "say",
+     "en": "I am sleepy.",
+     "vi": "Tớ buồn ngủ.",
+     "emoji": "😴"
+    },
+    {
+     "type": "say",
+     "en": "I am hot.",
+     "vi": "Tớ thấy nóng.",
+     "emoji": "🥵"
+    },
+    {
+     "type": "say",
+     "en": "I am cold.",
+     "vi": "Tớ thấy lạnh.",
+     "emoji": "🥶"
+    }
+   ]
+  },
+  {
+   "id": "feel-hear",
+   "title": "Cảm xúc: nghe chọn hình",
+   "icon": "👂",
+   "exercises": [
+    {
+     "type": "hear",
+     "en": "I am sad.",
+     "choices": [
+      {
+       "en": "I am cold.",
+       "emoji": "🥶"
+      },
+      {
+       "en": "I am happy.",
+       "emoji": "😊"
+      },
+      {
+       "en": "I am sleepy.",
+       "emoji": "😴"
+      },
+      {
+       "en": "I am sad.",
+       "emoji": "😢"
+      }
+     ]
+    },
+    {
+     "type": "hear",
+     "en": "I am hungry.",
+     "choices": [
+      {
+       "en": "I am cold.",
+       "emoji": "🥶"
+      },
+      {
+       "en": "I am sleepy.",
+       "emoji": "😴"
+      },
+      {
+       "en": "I am happy.",
+       "emoji": "😊"
+      },
+      {
+       "en": "I am hungry.",
+       "emoji": "😋"
+      }
+     ]
+    },
+    {
+     "type": "hear",
+     "en": "I am happy.",
+     "choices": [
+      {
+       "en": "I am hungry.",
+       "emoji": "😋"
+      },
+      {
+       "en": "I am sad.",
+       "emoji": "😢"
+      },
+      {
+       "en": "I am happy.",
+       "emoji": "😊"
+      },
+      {
+       "en": "I am cold.",
+       "emoji": "🥶"
+      }
+     ]
+    },
+    {
+     "type": "hear",
+     "en": "I am hot.",
+     "choices": [
+      {
+       "en": "I am hot.",
+       "emoji": "🥵"
+      },
+      {
+       "en": "I am cold.",
+       "emoji": "🥶"
+      },
+      {
+       "en": "I am happy.",
+       "emoji": "😊"
+      },
+      {
+       "en": "I am sleepy.",
+       "emoji": "😴"
+      }
+     ]
+    },
+    {
+     "type": "hear",
+     "en": "I am cold.",
+     "choices": [
+      {
+       "en": "I am cold.",
+       "emoji": "🥶"
+      },
+      {
+       "en": "I am happy.",
+       "emoji": "😊"
+      },
+      {
+       "en": "I am sad.",
+       "emoji": "😢"
+      },
+      {
+       "en": "I am hot.",
+       "emoji": "🥵"
+      }
+     ]
+    },
+    {
+     "type": "hear",
+     "en": "I am sleepy.",
+     "choices": [
+      {
+       "en": "I am sleepy.",
+       "emoji": "😴"
+      },
+      {
+       "en": "I am cold.",
+       "emoji": "🥶"
+      },
+      {
+       "en": "I am sad.",
+       "emoji": "😢"
+      },
+      {
+       "en": "I am hungry.",
+       "emoji": "😋"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "bé học chữ. bé giỏi lắm!": "audio/d3d3653890f77462.m4a",
+  "bé nghe rồi chọn hình đúng nhé": "audio/3cb485adde8a8dee.m4a",
+  "bé nghe rồi nói theo nhé": "audio/ee8b10be3f429281.m4a",
+  "bạn có khoẻ không?": "audio/66ea1260ab3d17a1.m4a",
+  "bạn mấy tuổi?": "audio/745b085833bac67c.m4a",
+  "bạn tên là gì?": "audio/7cfc712437c56be9.m4a",
+  "chào buổi sáng!": "audio/6567aa7689936f3a.m4a",
+  "chúc ngủ ngon!": "audio/d7d4bc73c2d53988.m4a",
+  "chưa đúng rồi, bé thử lại nhé": "audio/2605940a3b68ca86.m4a",
+  "cảm ơn!": "audio/d1ea61a50cdb034c.m4a",
+  "hoàn thành! bé giỏi lắm!": "audio/ec99f5e1b1d1ea92.m4a",
+  "kéo chữ vào đây nhé": "audio/11c65191f8df85bd.m4a",
+  "kéo từ vào đây nhé": "audio/6b8d3c9170e2fc7c.m4a",
+  "tạm biệt!": "audio/ce31ed927bad1a17.m4a",
+  "tớ buồn ngủ.": "audio/48a581c99015e82d.m4a",
+  "tớ buồn.": "audio/d8918b02251a491a.m4a",
+  "tớ khoẻ, cảm ơn bạn.": "audio/4d2fd2efbd93b0d2.m4a",
+  "tớ là con gái.": "audio/aa39333b79acdca2.m4a",
+  "tớ là con trai.": "audio/fbb832894add586f.m4a",
+  "tớ năm tuổi.": "audio/5dbb57f937838363.m4a",
+  "tớ sống ở việt nam.": "audio/b278c2cd588c2052.m4a",
+  "tớ thích chơi bóng.": "audio/d4b878982a223b63.m4a",
+  "tớ thích hát.": "audio/c0a1403e8a25cc43.m4a",
+  "tớ thích màu đỏ.": "audio/df880a300dba3e8a.m4a",
+  "tớ thích mèo.": "audio/37610181540162c1.m4a",
+  "tớ thích nhảy.": "audio/e44b7f712058ea5f.m4a",
+  "tớ thích táo.": "audio/46bde71a5e94cd88.m4a",
+  "tớ thích vẽ.": "audio/6d07f8bdfd4b3a34.m4a",
+  "tớ thích ăn kem.": "audio/ff1f02a133419985.m4a",
+  "tớ thấy lạnh.": "audio/fb60473995c9d54e.m4a",
+  "tớ thấy nóng.": "audio/f3ed5affe4089cf2.m4a",
+  "tớ tên là bin.": "audio/a9b5efb96b4f9b7d.m4a",
+  "tớ vui.": "audio/11b17ad3c2eea956.m4a",
+  "tớ đói.": "audio/a6e044109ba57877.m4a",
+  "xin chào!": "audio/c2f2cb9765859b8d.m4a",
+  "xin lỗi!": "audio/59b9c13cc7f87b74.m4a",
+  "đây là bố tớ.": "audio/4b55afcf1f203fc5.m4a",
+  "đây là mẹ tớ.": "audio/364155ae0b40a01e.m4a",
+  "en:good morning!": "audio/8ca7bc9472e717cf.m4a",
+  "en:good night!": "audio/c0a39ee0411b7fad.m4a",
+  "en:goodbye!": "audio/2fb7f53d2fb79d9a.m4a",
+  "en:hello!": "audio/19cbbfd54672577e.m4a",
+  "en:how are you?": "audio/56bb82c0bb395ce1.m4a",
+  "en:how old are you?": "audio/2592f9dad8b60d52.m4a",
+  "en:i am a boy.": "audio/7b9b51cede4b0caf.m4a",
+  "en:i am a girl.": "audio/ff5a5d7e55421ea1.m4a",
+  "en:i am cold.": "audio/c7adc87db5bf8f7e.m4a",
+  "en:i am fine, thank you.": "audio/9ce04ed129282507.m4a",
+  "en:i am five years old.": "audio/8d0ded3687977589.m4a",
+  "en:i am happy.": "audio/a0e0863abc3b84c6.m4a",
+  "en:i am hot.": "audio/07bda513e1947274.m4a",
+  "en:i am hungry.": "audio/b75c76e1053cbb44.m4a",
+  "en:i am sad.": "audio/21cb25ad7af9671a.m4a",
+  "en:i am sleepy.": "audio/673e0847a6ed3aad.m4a",
+  "en:i like apples.": "audio/7c2aafa1b58f7c7e.m4a",
+  "en:i like cats.": "audio/dcaa34a25e712400.m4a",
+  "en:i like ice cream.": "audio/38f1581d2b67aaaf.m4a",
+  "en:i like red.": "audio/25a4acc68b5ecfba.m4a",
+  "en:i like to dance.": "audio/e52bd242c0f8ce36.m4a",
+  "en:i like to draw.": "audio/0f45369a419e96c9.m4a",
+  "en:i like to play ball.": "audio/1da3ff53b8f155b3.m4a",
+  "en:i like to sing.": "audio/50e8626b9743f428.m4a",
+  "en:i live in vietnam.": "audio/692c4360967c7c26.m4a",
+  "en:my name is bin.": "audio/ea0ebabfbaded3b5.m4a",
+  "en:sorry!": "audio/0d3f4316356dad59.m4a",
+  "en:thank you!": "audio/2cb441554414aa37.m4a",
+  "en:this is my dad.": "audio/79050890b4b05667.m4a",
+  "en:this is my mom.": "audio/ea72d690fac7daf8.m4a",
+  "en:what's your name?": "audio/5490e2fc4a7c1ac1.m4a",
+  "enslow:good morning!": "audio/016eee33d412636d.m4a",
+  "enslow:good night!": "audio/e20f9800ee81102c.m4a",
+  "enslow:goodbye!": "audio/3b5dc7f4e38cb70b.m4a",
+  "enslow:hello!": "audio/c68a3a27242d8c94.m4a",
+  "enslow:how are you?": "audio/c2217ae55260da5c.m4a",
+  "enslow:how old are you?": "audio/f80f73c7945b7351.m4a",
+  "enslow:i am a boy.": "audio/0b28c78da4a71d95.m4a",
+  "enslow:i am a girl.": "audio/80005192eaac950b.m4a",
+  "enslow:i am cold.": "audio/6cdba0a3615229d3.m4a",
+  "enslow:i am fine, thank you.": "audio/1398f9b60f0b0f62.m4a",
+  "enslow:i am five years old.": "audio/4b55382f1308d5f4.m4a",
+  "enslow:i am happy.": "audio/48c74646fec85ec0.m4a",
+  "enslow:i am hot.": "audio/9504846c3e2708a0.m4a",
+  "enslow:i am hungry.": "audio/93fba966bc4aecd9.m4a",
+  "enslow:i am sad.": "audio/85c95473b708e6c8.m4a",
+  "enslow:i am sleepy.": "audio/00b3899fee46cfe5.m4a",
+  "enslow:i like apples.": "audio/6cc59d4f071dfcf3.m4a",
+  "enslow:i like cats.": "audio/c2a03cfd3a7efa93.m4a",
+  "enslow:i like ice cream.": "audio/e2b092c96d5af2d7.m4a",
+  "enslow:i like red.": "audio/75ccf6dde48caf2e.m4a",
+  "enslow:i like to dance.": "audio/f5280f7f107e10cc.m4a",
+  "enslow:i like to draw.": "audio/fc3cf2ef6976dede.m4a",
+  "enslow:i like to play ball.": "audio/c9753eaace887532.m4a",
+  "enslow:i like to sing.": "audio/cd9905af880b05c5.m4a",
+  "enslow:i live in vietnam.": "audio/aacda4211fd9ca23.m4a",
+  "enslow:my name is bin.": "audio/aac6f790bccedc4e.m4a",
+  "enslow:sorry!": "audio/1271a3947f069c05.m4a",
+  "enslow:thank you!": "audio/14d1e75da5d663e8.m4a",
+  "enslow:this is my dad.": "audio/17579d0f992094f0.m4a",
+  "enslow:this is my mom.": "audio/beb41d1374606c39.m4a",
+  "enslow:what's your name?": "audio/1cf6af55781c9a12.m4a"
+ }
+}

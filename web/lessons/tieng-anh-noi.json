@@ -1,0 +1,616 @@
+{
+ "id": "tieng-anh-noi",
+ "title": "Trò chuyện cùng bạn thú",
+ "subject": "anh",
+ "version": 3,
+ "lessons": [
+  {
+   "id": "talk-meet",
+   "title": "Làm quen",
+   "icon": "👋",
+   "exercises": [
+    {
+     "type": "chat",
+     "bot": "🐻",
+     "name": "Teddy",
+     "end": "Bye bye! See you soon!",
+     "steps": [
+      {
+       "bot": "Hi! I'm Teddy. What's your name?",
+       "vi": "Chào con! Tớ là Teddy. Con tên là gì?",
+       "other": "Nice to meet you!",
+       "replies": [
+        {
+         "say": "My name is Bin.",
+         "emoji": "🙋",
+         "match": [
+          "my name",
+          "name is",
+          "im",
+          "i am"
+         ],
+         "reply": "Nice to meet you!"
+        }
+       ]
+      },
+      {
+       "bot": "How old are you?",
+       "vi": "Con mấy tuổi?",
+       "other": "Wow! You are big!",
+       "replies": [
+        {
+         "say": "I am four years old.",
+         "emoji": "4️⃣",
+         "match": [
+          "four",
+          "4"
+         ],
+         "reply": "Four! You are big!"
+        },
+        {
+         "say": "I am five years old.",
+         "emoji": "5️⃣",
+         "match": [
+          "five",
+          "5"
+         ],
+         "reply": "Five! Great!"
+        },
+        {
+         "say": "I am six years old.",
+         "emoji": "6️⃣",
+         "match": [
+          "six",
+          "6"
+         ],
+         "reply": "Six! Super!"
+        }
+       ]
+      },
+      {
+       "bot": "How are you today?",
+       "vi": "Hôm nay con thấy thế nào?",
+       "other": "I see!",
+       "replies": [
+        {
+         "say": "I'm happy!",
+         "emoji": "😊",
+         "match": [
+          "happy",
+          "good",
+          "fine",
+          "great",
+          "ok",
+          "okay"
+         ],
+         "reply": "Yay! I'm happy too!"
+        },
+        {
+         "say": "I'm sleepy.",
+         "emoji": "😴",
+         "match": [
+          "sleepy",
+          "tired"
+         ],
+         "reply": "Let's take a little rest."
+        },
+        {
+         "say": "I'm sad.",
+         "emoji": "😢",
+         "match": [
+          "sad"
+         ],
+         "reply": "Oh no! Here is a big hug!"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-animals",
+   "title": "Con vật con thích",
+   "icon": "🐶",
+   "exercises": [
+    {
+     "type": "chat",
+     "bot": "🐰",
+     "name": "Bunny",
+     "end": "Goodbye! Hop, hop, hop!",
+     "steps": [
+      {
+       "bot": "Hello! Do you like animals?",
+       "vi": "Xin chào! Con có thích con vật không?",
+       "other": "Animals are fun!",
+       "replies": [
+        {
+         "say": "Yes, I do!",
+         "emoji": "👍",
+         "match": [
+          "yes",
+          "yeah",
+          "yep",
+          "sure",
+          "i do",
+          "of course",
+          "ok",
+          "okay"
+         ],
+         "reply": "Me too!"
+        },
+        {
+         "say": "No, I don’t.",
+         "emoji": "🙅",
+         "match": [
+          "no",
+          "nope",
+          "not",
+          "dont",
+          "do not",
+          "i dont"
+         ],
+         "reply": "That's okay!"
+        }
+       ]
+      },
+      {
+       "bot": "What animal do you like?",
+       "vi": "Con thích con vật nào?",
+       "other": "Wow, cool!",
+       "replies": [
+        {
+         "say": "I like cats.",
+         "emoji": "🐱",
+         "match": [
+          "cat",
+          "cats",
+          "kitty"
+         ],
+         "reply": "Cats are so cute!"
+        },
+        {
+         "say": "I like dogs.",
+         "emoji": "🐶",
+         "match": [
+          "dog",
+          "dogs",
+          "puppy"
+         ],
+         "reply": "Dogs are good friends!"
+        },
+        {
+         "say": "I like fish.",
+         "emoji": "🐟",
+         "match": [
+          "fish"
+         ],
+         "reply": "Fish can swim!"
+        },
+        {
+         "say": "I like rabbits.",
+         "emoji": "🐰",
+         "match": [
+          "rabbit",
+          "rabbits",
+          "bunny"
+         ],
+         "reply": "Yay! I am a rabbit!"
+        }
+       ]
+      },
+      {
+       "bot": "What does a cat say?",
+       "vi": "Con mèo kêu thế nào?",
+       "other": "Good try! A cat says meow!",
+       "replies": [
+        {
+         "say": "Meow!",
+         "emoji": "🐱",
+         "match": [
+          "meow",
+          "miao",
+          "mew"
+         ],
+         "reply": "Yes! Meow, meow!"
+        }
+       ]
+      },
+      {
+       "bot": "What does a dog say?",
+       "vi": "Con chó kêu thế nào?",
+       "other": "Good try! A dog says woof!",
+       "replies": [
+        {
+         "say": "Woof woof!",
+         "emoji": "🐶",
+         "match": [
+          "woof",
+          "wolf",
+          "bark",
+          "gau"
+         ],
+         "reply": "Yes! Woof, woof!"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-food",
+   "title": "Màu và đồ ăn",
+   "icon": "🍦",
+   "exercises": [
+    {
+     "type": "chat",
+     "bot": "🐼",
+     "name": "Panda",
+     "end": "Bye bye! Have a yummy day!",
+     "steps": [
+      {
+       "bot": "Hi! I'm Panda. What is your favorite color?",
+       "vi": "Chào con! Tớ là Panda. Con thích màu gì nhất?",
+       "other": "What a nice color!",
+       "replies": [
+        {
+         "say": "Red!",
+         "emoji": "🔴",
+         "match": [
+          "red"
+         ],
+         "reply": "Red like an apple!"
+        },
+        {
+         "say": "Blue!",
+         "emoji": "🔵",
+         "match": [
+          "blue"
+         ],
+         "reply": "Blue like the sky!"
+        },
+        {
+         "say": "Pink!",
+         "emoji": "🩷",
+         "match": [
+          "pink"
+         ],
+         "reply": "Pink is so pretty!"
+        },
+        {
+         "say": "Green!",
+         "emoji": "🟢",
+         "match": [
+          "green"
+         ],
+         "reply": "Green like a tree!"
+        }
+       ]
+      },
+      {
+       "bot": "Do you like apples?",
+       "vi": "Con có thích táo không?",
+       "other": "Okay!",
+       "replies": [
+        {
+         "say": "Yes, I do!",
+         "emoji": "🍎",
+         "match": [
+          "yes",
+          "yeah",
+          "yep",
+          "sure",
+          "i do",
+          "of course",
+          "ok",
+          "okay"
+         ],
+         "reply": "Apples are yummy!"
+        },
+        {
+         "say": "No, I don’t.",
+         "emoji": "🙅",
+         "match": [
+          "no",
+          "nope",
+          "not",
+          "dont",
+          "do not",
+          "i dont"
+         ],
+         "reply": "That's okay!"
+        }
+       ]
+      },
+      {
+       "bot": "What do you like to eat?",
+       "vi": "Con thích ăn gì?",
+       "other": "Yummy!",
+       "replies": [
+        {
+         "say": "Ice cream!",
+         "emoji": "🍦",
+         "match": [
+          "ice cream",
+          "icecream"
+         ],
+         "reply": "Ice cream is cold and sweet!"
+        },
+        {
+         "say": "Bananas!",
+         "emoji": "🍌",
+         "match": [
+          "banana",
+          "bananas"
+         ],
+         "reply": "I love bananas too!"
+        },
+        {
+         "say": "Cake!",
+         "emoji": "🍰",
+         "match": [
+          "cake"
+         ],
+         "reply": "Yummy cake!"
+        },
+        {
+         "say": "Rice!",
+         "emoji": "🍚",
+         "match": [
+          "rice"
+         ],
+         "reply": "Rice makes you strong!"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk-day",
+   "title": "Một ngày của bé",
+   "icon": "🏠",
+   "exercises": [
+    {
+     "type": "chat",
+     "bot": "🐵",
+     "name": "Momo",
+     "end": "Bye bye! You did great!",
+     "steps": [
+      {
+       "bot": "Hi! I'm Momo. Who do you love?",
+       "vi": "Chào con! Tớ là Momo. Con yêu ai?",
+       "other": "How lovely!",
+       "replies": [
+        {
+         "say": "I love my mom.",
+         "emoji": "👩",
+         "match": [
+          "mom",
+          "mommy",
+          "mother",
+          "mum"
+         ],
+         "reply": "Your mom loves you too!"
+        },
+        {
+         "say": "I love my dad.",
+         "emoji": "👨",
+         "match": [
+          "dad",
+          "daddy",
+          "father"
+         ],
+         "reply": "Your dad loves you too!"
+        },
+        {
+         "say": "I love my grandma.",
+         "emoji": "👵",
+         "match": [
+          "grandma",
+          "granny"
+         ],
+         "reply": "Grandma is so sweet!"
+        }
+       ]
+      },
+      {
+       "bot": "What do you like to do?",
+       "vi": "Con thích làm gì?",
+       "other": "That sounds fun!",
+       "replies": [
+        {
+         "say": "I like to draw.",
+         "emoji": "🎨",
+         "match": [
+          "draw",
+          "drawing",
+          "paint"
+         ],
+         "reply": "Drawing is fun!"
+        },
+        {
+         "say": "I like to sing.",
+         "emoji": "🎤",
+         "match": [
+          "sing",
+          "singing",
+          "song"
+         ],
+         "reply": "La la la! Nice!"
+        },
+        {
+         "say": "I like to play ball.",
+         "emoji": "⚽",
+         "match": [
+          "ball",
+          "play",
+          "football",
+          "soccer"
+         ],
+         "reply": "Kick the ball! Goal!"
+        }
+       ]
+      },
+      {
+       "bot": "How do you go to school?",
+       "vi": "Con đi học bằng gì?",
+       "other": "Have a good trip!",
+       "replies": [
+        {
+         "say": "By motorbike.",
+         "emoji": "🏍️",
+         "match": [
+          "motorbike",
+          "motor",
+          "bike"
+         ],
+         "reply": "Vroom, vroom!"
+        },
+        {
+         "say": "By car.",
+         "emoji": "🚗",
+         "match": [
+          "car"
+         ],
+         "reply": "Beep beep!"
+        },
+        {
+         "say": "On foot.",
+         "emoji": "🚶",
+         "match": [
+          "foot",
+          "walk",
+          "walking"
+         ],
+         "reply": "Walking is good for you!"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "bé học chữ. bé giỏi lắm!": "audio/d3d3653890f77462.m4a",
+  "bé trò chuyện với bạn bunny nhé": "audio/6e3ef22f57c3d75d.m4a",
+  "bé trò chuyện với bạn momo nhé": "audio/99a0d5b4255947d7.m4a",
+  "bé trò chuyện với bạn panda nhé": "audio/3fc0b84bb6f42290.m4a",
+  "bé trò chuyện với bạn teddy nhé": "audio/2666d6e44fee8460.m4a",
+  "chào con! tớ là momo. con yêu ai?": "audio/cfea7750474eabcc.m4a",
+  "chào con! tớ là panda. con thích màu gì nhất?": "audio/e9e835a4bab02ce5.m4a",
+  "chào con! tớ là teddy. con tên là gì?": "audio/3d4ebb91f6dc34fd.m4a",
+  "chưa đúng rồi, bé thử lại nhé": "audio/2605940a3b68ca86.m4a",
+  "con chó kêu thế nào?": "audio/34209c8798c96c4b.m4a",
+  "con có thích táo không?": "audio/ee327a5dc6489de2.m4a",
+  "con mèo kêu thế nào?": "audio/bade6b8ae6203ab8.m4a",
+  "con mấy tuổi?": "audio/197b452d5b75676c.m4a",
+  "con thích con vật nào?": "audio/e7a96a99d5700e45.m4a",
+  "con thích làm gì?": "audio/06fcc3775fee9dff.m4a",
+  "con thích ăn gì?": "audio/dd518d555d7452b4.m4a",
+  "con đi học bằng gì?": "audio/571bca95a7b737c2.m4a",
+  "hoàn thành! bé giỏi lắm!": "audio/ec99f5e1b1d1ea92.m4a",
+  "hôm nay con thấy thế nào?": "audio/91b6541deaaf00b1.m4a",
+  "kéo chữ vào đây nhé": "audio/11c65191f8df85bd.m4a",
+  "kéo từ vào đây nhé": "audio/6b8d3c9170e2fc7c.m4a",
+  "xin chào! con có thích con vật không?": "audio/07b564cb8079d23f.m4a",
+  "en:animals are fun!": "audio/588e05545dc00d64.m4a",
+  "en:apples are yummy!": "audio/e0e02f71144ce936.m4a",
+  "en:bananas!": "audio/60c65f70cdfb09ce.m4a",
+  "en:beep beep!": "audio/24470eb4d3c009a4.m4a",
+  "en:blue like the sky!": "audio/2f46e9117144db6d.m4a",
+  "en:blue!": "audio/44d2afb938444158.m4a",
+  "en:by car.": "audio/76c69ad685a7b050.m4a",
+  "en:by motorbike.": "audio/a9ca809bc1d4da93.m4a",
+  "en:bye bye! have a yummy day!": "audio/5f8d4ed87d3c6146.m4a",
+  "en:bye bye! see you soon!": "audio/c2ee1f370d377f9e.m4a",
+  "en:bye bye! you did great!": "audio/bca4940638d955e3.m4a",
+  "en:cake!": "audio/7885438887abb85d.m4a",
+  "en:cats are so cute!": "audio/bd77e09d304ef401.m4a",
+  "en:do you like apples?": "audio/f60c1a21e24034a9.m4a",
+  "en:dogs are good friends!": "audio/1eb77818e224a957.m4a",
+  "en:drawing is fun!": "audio/88c66ea370e6a9ee.m4a",
+  "en:fish can swim!": "audio/3396783967411b69.m4a",
+  "en:five! great!": "audio/56c68256d239ccf1.m4a",
+  "en:four! you are big!": "audio/841f1748ae9c0a52.m4a",
+  "en:good try! a cat says meow!": "audio/eb064d8253d8c1c0.m4a",
+  "en:good try! a dog says woof!": "audio/e4e1e07ae58019cb.m4a",
+  "en:goodbye! hop, hop, hop!": "audio/507885a40e8f4fa0.m4a",
+  "en:grandma is so sweet!": "audio/dc2e20b2d09907ff.m4a",
+  "en:green like a tree!": "audio/2cf80d8d74c1e8d7.m4a",
+  "en:green!": "audio/26875bb4e12212be.m4a",
+  "en:have a good trip!": "audio/a742ebf657f8c4c6.m4a",
+  "en:hello! do you like animals?": "audio/3d71c1ebce1e5c42.m4a",
+  "en:hi! i'm momo. who do you love?": "audio/8fe5b411b65c2c0c.m4a",
+  "en:hi! i'm panda. what is your favorite color?": "audio/846263e08da1c957.m4a",
+  "en:hi! i'm teddy. what's your name?": "audio/ec666ac423a67d55.m4a",
+  "en:how are you today?": "audio/c8da85d48e1e60c3.m4a",
+  "en:how do you go to school?": "audio/0b90b00ec4139849.m4a",
+  "en:how lovely!": "audio/98b04aa737bbf445.m4a",
+  "en:how old are you?": "audio/2592f9dad8b60d52.m4a",
+  "en:i am five years old.": "audio/8d0ded3687977589.m4a",
+  "en:i am four years old.": "audio/a3ff050f3ecb77fd.m4a",
+  "en:i am six years old.": "audio/e176317ecf2bc0f9.m4a",
+  "en:i like cats.": "audio/dcaa34a25e712400.m4a",
+  "en:i like dogs.": "audio/e1956d6b1d5f45aa.m4a",
+  "en:i like fish.": "audio/7c4faa66673bc07f.m4a",
+  "en:i like rabbits.": "audio/d5680799f5ffa0bc.m4a",
+  "en:i like to draw.": "audio/0f45369a419e96c9.m4a",
+  "en:i like to play ball.": "audio/1da3ff53b8f155b3.m4a",
+  "en:i like to sing.": "audio/50e8626b9743f428.m4a",
+  "en:i love bananas too!": "audio/7355ec0342a93968.m4a",
+  "en:i love my dad.": "audio/0e25c249e3721591.m4a",
+  "en:i love my grandma.": "audio/96bc8b6de1fd51bd.m4a",
+  "en:i love my mom.": "audio/a050e2efa361990c.m4a",
+  "en:i see!": "audio/fc742ff407ef8787.m4a",
+  "en:i'm happy!": "audio/63219186803fd3c2.m4a",
+  "en:i'm sad.": "audio/2acf376d791aca0e.m4a",
+  "en:i'm sleepy.": "audio/8a0d27712d8e0f66.m4a",
+  "en:ice cream is cold and sweet!": "audio/455b89ab499ad715.m4a",
+  "en:ice cream!": "audio/5ae7486934c5a057.m4a",
+  "en:kick the ball! goal!": "audio/c339fc81edb91747.m4a",
+  "en:la la la! nice!": "audio/0444ff68e9c6038f.m4a",
+  "en:let's take a little rest.": "audio/e3ab353092d7b77d.m4a",
+  "en:me too!": "audio/4a0bd1e185f24ab6.m4a",
+  "en:meow!": "audio/3156ab8ff77d410b.m4a",
+  "en:my name is bin.": "audio/ea0ebabfbaded3b5.m4a",
+  "en:nice to meet you!": "audio/b934a21cfb6b8b99.m4a",
+  "en:no, i don’t.": "audio/9590f1e106293a74.m4a",
+  "en:oh no! here is a big hug!": "audio/66ed81541e54b6c3.m4a",
+  "en:okay!": "audio/9676ff1ced022814.m4a",
+  "en:on foot.": "audio/a487d47fead01155.m4a",
+  "en:pink is so pretty!": "audio/c3848ff70aa3e5de.m4a",
+  "en:pink!": "audio/fc9eb9cdf23238a9.m4a",
+  "en:red like an apple!": "audio/a746233e44422319.m4a",
+  "en:red!": "audio/e97feaddba5888cf.m4a",
+  "en:rice makes you strong!": "audio/50fc737dc1e613e7.m4a",
+  "en:rice!": "audio/b38eb6cfb8ada5c4.m4a",
+  "en:six! super!": "audio/63f3d148b13b8040.m4a",
+  "en:sorry, can you say it again?": "audio/2de20dcaef46658e.m4a",
+  "en:that sounds fun!": "audio/770ff8fbdf41486a.m4a",
+  "en:that's okay!": "audio/395b812a8fe5417c.m4a",
+  "en:vroom, vroom!": "audio/f6dfd736c0555f6e.m4a",
+  "en:walking is good for you!": "audio/61d25a25862bbedd.m4a",
+  "en:what a nice color!": "audio/bba1ca2dea3e8505.m4a",
+  "en:what animal do you like?": "audio/48b5d3bb50d46978.m4a",
+  "en:what do you like to do?": "audio/acc884b8caccf0e5.m4a",
+  "en:what do you like to eat?": "audio/44f799f6aebc6de3.m4a",
+  "en:what does a cat say?": "audio/9397df674c8f3483.m4a",
+  "en:what does a dog say?": "audio/295f9db056b8760a.m4a",
+  "en:woof woof!": "audio/57ee1a29165bdc44.m4a",
+  "en:wow! you are big!": "audio/208883dee861c514.m4a",
+  "en:wow, cool!": "audio/83704456fd7cc4fd.m4a",
+  "en:yay! i am a rabbit!": "audio/c9b39fdb31828c27.m4a",
+  "en:yay! i'm happy too!": "audio/d42e0f786eb00ac6.m4a",
+  "en:yes! meow, meow!": "audio/c35fd0e61f3f86fc.m4a",
+  "en:yes! woof, woof!": "audio/2cb7e976a1bcc87d.m4a",
+  "en:yes, i do!": "audio/88ea7219d9b38a6f.m4a",
+  "en:your dad loves you too!": "audio/674fef688989f64d.m4a",
+  "en:your mom loves you too!": "audio/257b9d072f5630b4.m4a",
+  "en:yummy cake!": "audio/9a6028d47765c7b6.m4a",
+  "en:yummy!": "audio/04eedcc456622466.m4a"
+ }
+}

@@ -1,0 +1,1719 @@
+{
+ "id": "vao-lop-1",
+ "title": "Hành trang vào lớp 1",
+ "subject": "toan",
+ "version": 2,
+ "lessons": [
+  {
+   "id": "so-thu-tu",
+   "title": "Số thứ tự 0–10",
+   "icon": "🔢",
+   "exercises": [
+    {
+     "type": "fill",
+     "sequence": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "blanks": [
+      5,
+      6,
+      8
+     ]
+    },
+    {
+     "type": "fill",
+     "sequence": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "blanks": [
+      1,
+      2,
+      5,
+      6
+     ]
+    },
+    {
+     "type": "fill",
+     "sequence": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "blanks": [
+      1,
+      2,
+      5,
+      8,
+      9
+     ]
+    },
+    {
+     "type": "fill",
+     "sequence": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "blanks": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      9
+     ]
+    },
+    {
+     "type": "fill",
+     "sequence": [
+      9,
+      8,
+      7,
+      6,
+      5,
+      4,
+      3,
+      2,
+      1,
+      0
+     ],
+     "blanks": [
+      3,
+      4,
+      7
+     ]
+    },
+    {
+     "type": "fill",
+     "sequence": [
+      9,
+      8,
+      7,
+      6,
+      5,
+      4,
+      3,
+      2,
+      1,
+      0
+     ],
+     "blanks": [
+      3,
+      4,
+      6,
+      8
+     ]
+    },
+    {
+     "type": "fill",
+     "sequence": [
+      9,
+      8,
+      7,
+      6,
+      5,
+      4,
+      3,
+      2,
+      1,
+      0
+     ],
+     "blanks": [
+      3,
+      5,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "type": "fill",
+     "sequence": [
+      9,
+      8,
+      7,
+      6,
+      5,
+      4,
+      3,
+      2,
+      1,
+      0
+     ],
+     "blanks": [
+      1,
+      4,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "type": "fill",
+     "sequence": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "blanks": [
+      1,
+      4,
+      5,
+      6,
+      9,
+      10
+     ]
+    },
+    {
+     "type": "fill",
+     "sequence": [
+      10,
+      9,
+      8,
+      7,
+      6,
+      5,
+      4,
+      3,
+      2,
+      1,
+      0
+     ],
+     "blanks": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tach-gop",
+   "title": "Tách – gộp số",
+   "icon": "🧩",
+   "exercises": [
+    {
+     "type": "bond",
+     "items": [
+      {
+       "whole": 2,
+       "parts": [
+        1,
+        1
+       ],
+       "hide": 2
+      },
+      {
+       "whole": 3,
+       "parts": [
+        2,
+        1
+       ],
+       "hide": 0
+      },
+      {
+       "whole": 3,
+       "parts": [
+        1,
+        2
+       ],
+       "hide": 1
+      },
+      {
+       "whole": 4,
+       "parts": [
+        1,
+        3
+       ],
+       "hide": 1
+      }
+     ]
+    },
+    {
+     "type": "bond",
+     "items": [
+      {
+       "whole": 4,
+       "parts": [
+        3,
+        1
+       ],
+       "hide": 2
+      },
+      {
+       "whole": 4,
+       "parts": [
+        2,
+        2
+       ],
+       "hide": 0
+      },
+      {
+       "whole": 5,
+       "parts": [
+        4,
+        1
+       ],
+       "hide": 2
+      },
+      {
+       "whole": 5,
+       "parts": [
+        1,
+        4
+       ],
+       "hide": 0
+      }
+     ]
+    },
+    {
+     "type": "bond",
+     "items": [
+      {
+       "whole": 5,
+       "parts": [
+        2,
+        3
+       ],
+       "hide": 1
+      },
+      {
+       "whole": 5,
+       "parts": [
+        3,
+        2
+       ],
+       "hide": 2
+      },
+      {
+       "whole": 6,
+       "parts": [
+        5,
+        1
+       ],
+       "hide": 0
+      },
+      {
+       "whole": 6,
+       "parts": [
+        1,
+        5
+       ],
+       "hide": 1
+      }
+     ]
+    },
+    {
+     "type": "bond",
+     "items": [
+      {
+       "whole": 6,
+       "parts": [
+        2,
+        4
+       ],
+       "hide": 2
+      },
+      {
+       "whole": 6,
+       "parts": [
+        4,
+        2
+       ],
+       "hide": 0
+      },
+      {
+       "whole": 7,
+       "parts": [
+        3,
+        4
+       ],
+       "hide": 1
+      },
+      {
+       "whole": 7,
+       "parts": [
+        2,
+        5
+       ],
+       "hide": 2
+      }
+     ]
+    },
+    {
+     "type": "bond",
+     "items": [
+      {
+       "whole": 7,
+       "parts": [
+        6,
+        1
+       ],
+       "hide": 0
+      },
+      {
+       "whole": 7,
+       "parts": [
+        5,
+        2
+       ],
+       "hide": 1
+      },
+      {
+       "whole": 8,
+       "parts": [
+        3,
+        5
+       ],
+       "hide": 2
+      },
+      {
+       "whole": 8,
+       "parts": [
+        4,
+        4
+       ],
+       "hide": 0
+      }
+     ]
+    },
+    {
+     "type": "bond",
+     "items": [
+      {
+       "whole": 8,
+       "parts": [
+        6,
+        2
+       ],
+       "hide": 1
+      },
+      {
+       "whole": 8,
+       "parts": [
+        5,
+        3
+       ],
+       "hide": 2
+      },
+      {
+       "whole": 9,
+       "parts": [
+        1,
+        8
+       ],
+       "hide": 0
+      },
+      {
+       "whole": 9,
+       "parts": [
+        5,
+        4
+       ],
+       "hide": 1
+      }
+     ]
+    },
+    {
+     "type": "bond",
+     "items": [
+      {
+       "whole": 9,
+       "parts": [
+        3,
+        6
+       ],
+       "hide": 2
+      },
+      {
+       "whole": 9,
+       "parts": [
+        6,
+        3
+       ],
+       "hide": 0
+      },
+      {
+       "whole": 10,
+       "parts": [
+        1,
+        9
+       ],
+       "hide": 1
+      },
+      {
+       "whole": 10,
+       "parts": [
+        9,
+        1
+       ],
+       "hide": 2
+      }
+     ]
+    },
+    {
+     "type": "bond",
+     "items": [
+      {
+       "whole": 10,
+       "parts": [
+        6,
+        4
+       ],
+       "hide": 0
+      },
+      {
+       "whole": 10,
+       "parts": [
+        8,
+        2
+       ],
+       "hide": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cong-hinh",
+   "title": "Cộng bằng hình",
+   "icon": "🍎",
+   "exercises": [
+    {
+     "type": "arith",
+     "question": "2 + 4",
+     "answer": 6,
+     "emoji": "🍒"
+    },
+    {
+     "type": "arith",
+     "question": "2 + 4",
+     "answer": 6,
+     "emoji": "🐶"
+    },
+    {
+     "type": "arith",
+     "question": "5 + 3",
+     "answer": 8,
+     "emoji": "🐟"
+    },
+    {
+     "type": "arith",
+     "question": "1 + 4",
+     "answer": 5,
+     "emoji": "🚗"
+    },
+    {
+     "type": "arith",
+     "question": "1 + 3",
+     "answer": 4,
+     "emoji": "⭐"
+    },
+    {
+     "type": "arith",
+     "question": "5 + 4",
+     "answer": 9,
+     "emoji": "☂️"
+    },
+    {
+     "type": "arith",
+     "question": "3 + 1",
+     "answer": 4,
+     "emoji": "🍐"
+    },
+    {
+     "type": "arith",
+     "question": "2 + 2",
+     "answer": 4,
+     "emoji": "🍋"
+    },
+    {
+     "type": "arith",
+     "question": "3 + 4",
+     "answer": 7,
+     "emoji": "🐸"
+    },
+    {
+     "type": "arith",
+     "question": "4 + 5",
+     "answer": 9,
+     "emoji": "🐝"
+    }
+   ]
+  },
+  {
+   "id": "dien-dau",
+   "title": "Điền dấu > < =",
+   "icon": "⚖️",
+   "exercises": [
+    {
+     "type": "compare",
+     "items": [
+      {
+       "left": "0",
+       "right": "9"
+      },
+      {
+       "left": "8",
+       "right": "5"
+      },
+      {
+       "left": "4",
+       "right": "2"
+      },
+      {
+       "left": "5",
+       "right": "1"
+      },
+      {
+       "left": "2",
+       "right": "3"
+      },
+      {
+       "left": "1",
+       "right": "4"
+      },
+      {
+       "left": "0",
+       "right": "5"
+      },
+      {
+       "left": "7",
+       "right": "6"
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "items": [
+      {
+       "left": "2",
+       "right": "5"
+      },
+      {
+       "left": "2",
+       "right": "1"
+      },
+      {
+       "left": "3",
+       "right": "3"
+      },
+      {
+       "left": "7",
+       "right": "4"
+      },
+      {
+       "left": "0",
+       "right": "8"
+      },
+      {
+       "left": "4",
+       "right": "5"
+      },
+      {
+       "left": "4",
+       "right": "2"
+      },
+      {
+       "left": "3",
+       "right": "5"
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "items": [
+      {
+       "left": "5",
+       "right": "3"
+      },
+      {
+       "left": "1",
+       "right": "2"
+      },
+      {
+       "left": "0",
+       "right": "4"
+      },
+      {
+       "left": "3",
+       "right": "5"
+      },
+      {
+       "left": "4",
+       "right": "6"
+      },
+      {
+       "left": "8",
+       "right": "1"
+      },
+      {
+       "left": "2",
+       "right": "9"
+      },
+      {
+       "left": "5",
+       "right": "5"
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "items": [
+      {
+       "left": "0",
+       "right": "7"
+      },
+      {
+       "left": "8",
+       "right": "2"
+      },
+      {
+       "left": "9",
+       "right": "2"
+      },
+      {
+       "left": "5",
+       "right": "9"
+      },
+      {
+       "left": "6",
+       "right": "7"
+      },
+      {
+       "left": "4",
+       "right": "4"
+      },
+      {
+       "left": "0",
+       "right": "3"
+      },
+      {
+       "left": "1",
+       "right": "5"
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "items": [
+      {
+       "left": "6",
+       "right": "2"
+      },
+      {
+       "left": "8",
+       "right": "1"
+      },
+      {
+       "left": "8",
+       "right": "3"
+      },
+      {
+       "left": "8",
+       "right": "4"
+      },
+      {
+       "left": "0",
+       "right": "6"
+      },
+      {
+       "left": "8",
+       "right": "0"
+      },
+      {
+       "left": "2",
+       "right": "2"
+      },
+      {
+       "left": "6",
+       "right": "6"
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "items": [
+      {
+       "left": "2",
+       "right": "3"
+      },
+      {
+       "left": "3",
+       "right": "4"
+      },
+      {
+       "left": "0",
+       "right": "2"
+      },
+      {
+       "left": "8",
+       "right": "8"
+      },
+      {
+       "left": "0",
+       "right": "2"
+      },
+      {
+       "left": "2",
+       "right": "5"
+      },
+      {
+       "left": "1",
+       "right": "3"
+      },
+      {
+       "left": "1",
+       "right": "1"
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "items": [
+      {
+       "left": "4",
+       "right": "2"
+      },
+      {
+       "left": "7",
+       "right": "7"
+      },
+      {
+       "left": "3",
+       "right": "7"
+      },
+      {
+       "left": "6",
+       "right": "4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tinh-cong",
+   "title": "Tính cộng trong phạm vi 10",
+   "icon": "➕",
+   "exercises": [
+    {
+     "type": "calc",
+     "items": [
+      "1 + 2",
+      "2 + 3",
+      "3 + 4",
+      "4 + 3",
+      "5 + 0",
+      "1 + 4",
+      "2 + 4",
+      "3 + 3"
+     ]
+    },
+    {
+     "type": "calc",
+     "items": [
+      "4 + 0",
+      "5 + 5",
+      "1 + 5",
+      "2 + 5",
+      "3 + 5",
+      "4 + 6",
+      "5 + 2",
+      "1 + 1"
+     ]
+    },
+    {
+     "type": "calc",
+     "items": [
+      "2 + 1",
+      "3 + 7",
+      "4 + 4",
+      "5 + 4",
+      "1 + 6",
+      "2 + 6",
+      "3 + 2",
+      "4 + 2"
+     ]
+    },
+    {
+     "type": "calc",
+     "items": [
+      "5 + 1",
+      "1 + 8",
+      "2 + 0",
+      "3 + 1",
+      "4 + 1",
+      "5 + 3",
+      "1 + 9",
+      "2 + 8"
+     ]
+    },
+    {
+     "type": "calc",
+     "items": [
+      "3 + 6",
+      "4 + 5",
+      "5 + 3",
+      "1 + 3",
+      "2 + 2",
+      "3 + 0",
+      "6 + 4",
+      "7 + 2"
+     ]
+    },
+    {
+     "type": "calc",
+     "items": [
+      "1 + 7",
+      "2 + 7",
+      "6 + 2",
+      "6 + 0",
+      "7 + 0",
+      "1 + 0",
+      "6 + 3",
+      "7 + 1"
+     ]
+    },
+    {
+     "type": "calc",
+     "items": [
+      "7 + 3",
+      "8 + 2",
+      "8 + 1",
+      "8 + 0",
+      "9 + 1",
+      "9 + 0"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dien-o",
+   "title": "Điền số vào ô trống",
+   "icon": "⬜",
+   "exercises": [
+    {
+     "type": "calc",
+     "items": [
+      "1 + □ = 3",
+      "□ + 4 = 5",
+      "1 + □ = 6",
+      "□ + 1 = 2",
+      "1 + □ = 7",
+      "□ + 6 = 8",
+      "□ + 2 = 5",
+      "4 + □ = 6"
+     ]
+    },
+    {
+     "type": "calc",
+     "items": [
+      "□ + 1 = 6",
+      "□ + 8 = 9",
+      "2 + □ = 2",
+      "3 + □ = 4",
+      "4 + □ = 5",
+      "5 + □ = 8",
+      "1 + □ = 10",
+      "□ + 8 = 9"
+     ]
+    },
+    {
+     "type": "calc",
+     "items": [
+      "□ + 6 = 9",
+      "□ + 5 = 9",
+      "□ + 3 = 8",
+      "□ + 3 = 4",
+      "2 + □ = 4",
+      "3 + □ = 3",
+      "6 + □ = 10",
+      "7 + □ = 9"
+     ]
+    },
+    {
+     "type": "calc",
+     "items": [
+      "1 + □ = 8",
+      "2 + □ = 9",
+      "□ + 2 = 8",
+      "□ + 0 = 8",
+      "□ + 0 = 7",
+      "□ + 0 = 1",
+      "6 + □ = 9",
+      "7 + □ = 8"
+     ]
+    },
+    {
+     "type": "calc",
+     "items": [
+      "□ + 3 = 10",
+      "□ + 2 = 10",
+      "□ + 1 = 9",
+      "8 + □ = 8",
+      "9 + □ = 10",
+      "□ + 0 = 9",
+      "□ + 0 = 10",
+      "□ + 3 = 5"
+     ]
+    },
+    {
+     "type": "calc",
+     "items": [
+      "□ + 4 = 8",
+      "□ + 3 = 7",
+      "□ + 0 = 5",
+      "2 + □ = 6",
+      "3 + □ = 6",
+      "4 + □ = 4",
+      "5 + □ = 10",
+      "□ + 5 = 7"
+     ]
+    },
+    {
+     "type": "calc",
+     "items": [
+      "□ + 5 = 8",
+      "4 + □ = 10",
+      "□ + 2 = 7",
+      "□ + 1 = 3",
+      "3 + □ = 10",
+      "□ + 4 = 8",
+      "5 + □ = 9",
+      "□ + 7 = 9"
+     ]
+    },
+    {
+     "type": "calc",
+     "items": [
+      "6 + □ = 10",
+      "□ + 3 = 8",
+      "8 + □ = 9",
+      "□ + 7 = 8",
+      "1 + □ = 4",
+      "2 + □ = 3",
+      "□ + 2 = 7",
+      "□ + 0 = 8"
+     ]
+    },
+    {
+     "type": "calc",
+     "items": [
+      "□ + 0 = 2",
+      "□ + 0 = 6",
+      "6 + □ = 8",
+      "2 + □ = 8",
+      "□ + 3 = 5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "so-sanh-tong",
+   "title": "So sánh hai phép cộng",
+   "icon": "🆚",
+   "exercises": [
+    {
+     "type": "compare",
+     "items": [
+      {
+       "left": "2 + 1",
+       "right": "1 + 2"
+      },
+      {
+       "left": "2 + 3",
+       "right": "3 + 2"
+      },
+      {
+       "left": "1 + 3",
+       "right": "2 + 2"
+      },
+      {
+       "left": "4 + 1",
+       "right": "1 + 4"
+      },
+      {
+       "left": "2 + 5",
+       "right": "3 + 1"
+      },
+      {
+       "left": "1 + 2",
+       "right": "4 + 0"
+      },
+      {
+       "left": "4 + 1",
+       "right": "5 + 0"
+      },
+      {
+       "left": "3 + 4",
+       "right": "3 + 3"
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "items": [
+      {
+       "left": "2 + 1",
+       "right": "4 + 2"
+      },
+      {
+       "left": "2 + 2",
+       "right": "1 + 1"
+      },
+      {
+       "left": "4 + 3",
+       "right": "3 + 4"
+      },
+      {
+       "left": "2 + 5",
+       "right": "1 + 3"
+      },
+      {
+       "left": "3 + 1",
+       "right": "2 + 3"
+      },
+      {
+       "left": "1 + 2",
+       "right": "4 + 2"
+      },
+      {
+       "left": "4 + 0",
+       "right": "2 + 2"
+      },
+      {
+       "left": "3 + 3",
+       "right": "5 + 2"
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "items": [
+      {
+       "left": "3 + 4",
+       "right": "3 + 2"
+      },
+      {
+       "left": "1 + 6",
+       "right": "2 + 4"
+      },
+      {
+       "left": "2 + 4",
+       "right": "5 + 1"
+      },
+      {
+       "left": "5 + 3",
+       "right": "1 + 2"
+      },
+      {
+       "left": "3 + 2",
+       "right": "4 + 5"
+      },
+      {
+       "left": "3 + 5",
+       "right": "0 + 8"
+      },
+      {
+       "left": "7 + 0",
+       "right": "6 + 1"
+      },
+      {
+       "left": "2 + 4",
+       "right": "3 + 3"
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "items": [
+      {
+       "left": "7 + 2",
+       "right": "2 + 7"
+      },
+      {
+       "left": "4 + 5",
+       "right": "9 + 0"
+      },
+      {
+       "left": "6 + 3",
+       "right": "7 + 1"
+      },
+      {
+       "left": "2 + 2",
+       "right": "3 + 1"
+      },
+      {
+       "left": "5 + 0",
+       "right": "3 + 2"
+      },
+      {
+       "left": "7 + 1",
+       "right": "5 + 3"
+      },
+      {
+       "left": "6 + 1",
+       "right": "2 + 4"
+      },
+      {
+       "left": "8 + 2",
+       "right": "1 + 7"
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "items": [
+      {
+       "left": "5 + 3",
+       "right": "2 + 6"
+      },
+      {
+       "left": "6 + 2",
+       "right": "2 + 2"
+      },
+      {
+       "left": "9 + 0",
+       "right": "6 + 3"
+      },
+      {
+       "left": "6 + 2",
+       "right": "3 + 7"
+      },
+      {
+       "left": "8 + 2",
+       "right": "2 + 4"
+      },
+      {
+       "left": "6 + 4",
+       "right": "6 + 3"
+      },
+      {
+       "left": "2 + 4",
+       "right": "3 + 5"
+      },
+      {
+       "left": "7 + 3",
+       "right": "4 + 2"
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "items": [
+      {
+       "left": "5 + 0",
+       "right": "2 + 7"
+      },
+      {
+       "left": "7 + 2",
+       "right": "5 + 4"
+      },
+      {
+       "left": "5 + 5",
+       "right": "2 + 8"
+      },
+      {
+       "left": "4 + 2",
+       "right": "4 + 0"
+      },
+      {
+       "left": "6 + 3",
+       "right": "7 + 1"
+      },
+      {
+       "left": "2 + 2",
+       "right": "3 + 1"
+      },
+      {
+       "left": "5 + 2",
+       "right": "4 + 2"
+      },
+      {
+       "left": "7 + 1",
+       "right": "5 + 3"
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "items": [
+      {
+       "left": "8 + 1",
+       "right": "2 + 4"
+      },
+      {
+       "left": "1 + 2",
+       "right": "2 + 7"
+      },
+      {
+       "left": "5 + 3",
+       "right": "2 + 6"
+      },
+      {
+       "left": "3 + 2",
+       "right": "2 + 2"
+      },
+      {
+       "left": "4 + 0",
+       "right": "5 + 3"
+      },
+      {
+       "left": "6 + 2",
+       "right": "3 + 2"
+      },
+      {
+       "left": "2 + 2",
+       "right": "2 + 5"
+      },
+      {
+       "left": "4 + 4",
+       "right": "2 + 3"
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "items": [
+      {
+       "left": "2 + 4",
+       "right": "5 + 5"
+      },
+      {
+       "left": "4 + 3",
+       "right": "4 + 2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cong-ba-so",
+   "title": "Cộng ba số",
+   "icon": "🔺",
+   "exercises": [
+    {
+     "type": "calc",
+     "items": [
+      "1 + 3 + 2",
+      "3 + 1 + 4",
+      "5 + 1 + 0",
+      "2 + 2 + 4",
+      "1 + 4 + 0",
+      "2 + 1 + 5",
+      "2 + 3 + 5",
+      "3 + 4 + 2"
+     ]
+    },
+    {
+     "type": "calc",
+     "items": [
+      "2 + 1 + 4",
+      "2 + 2 + 3",
+      "4 + 2 + 3",
+      "1 + 3 + 4",
+      "3 + 3 + 3",
+      "5 + 5 + 0",
+      "3 + 2 + 5",
+      "4 + 1 + 2"
+     ]
+    },
+    {
+     "type": "calc",
+     "items": [
+      "5 + 1 + 1",
+      "3 + 4 + 3",
+      "1 + 3 + 3",
+      "3 + 2 + 1",
+      "5 + 1 + 2",
+      "2 + 3 + 0",
+      "3 + 3 + 1",
+      "1 + 4 + 5"
+     ]
+    },
+    {
+     "type": "calc",
+     "items": [
+      "3 + 4 + 2",
+      "5 + 3 + 1",
+      "2 + 2 + 2",
+      "6 + 4 + 1",
+      "1 + 5 + 1",
+      "3 + 0 + 2",
+      "5 + 2 + 0",
+      "4 + 2 + 0"
+     ]
+    },
+    {
+     "type": "calc",
+     "items": [
+      "2 + 4 + 2",
+      "4 + 2 + 1",
+      "1 + 4 + 4",
+      "3 + 1 + 2",
+      "5 + 3 + 2",
+      "2 + 3 + 2",
+      "4 + 3 + 1",
+      "1 + 3 + 4"
+     ]
+    },
+    {
+     "type": "calc",
+     "items": [
+      "3 + 0 + 4",
+      "4 + 2 + 2",
+      "2 + 4 + 1",
+      "5 + 1 + 0",
+      "5 + 1 + 0",
+      "6 + 2 + 1",
+      "7 + 1 + 1",
+      "6 + 3 + 1"
+     ]
+    },
+    {
+     "type": "calc",
+     "items": [
+      "5 + 5 + 0",
+      "2 + 4 + 2",
+      "4 + 2 + 1",
+      "2 + 3 + 4",
+      "2 + 3 + 3",
+      "3 + 2 + 1",
+      "5 + 1 + 2",
+      "2 + 3 + 5"
+     ]
+    },
+    {
+     "type": "calc",
+     "items": [
+      "2 + 3 + 2",
+      "2 + 5 + 0",
+      "3 + 1 + 0",
+      "4 + 4 + 1",
+      "2 + 1 + 4",
+      "2 + 2 + 3",
+      "4 + 4 + 1",
+      "2 + 2 + 2"
+     ]
+    },
+    {
+     "type": "calc",
+     "items": [
+      "4 + 2 + 1",
+      "2 + 4 + 4",
+      "1 + 4 + 5",
+      "3 + 4 + 2"
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "0": "audio/1b284b7fb5bcb2ac.m4a",
+  "1": "audio/e584a9c1c3f49a9f.m4a",
+  "2": "audio/52172b813b9ddc63.m4a",
+  "3": "audio/a169d552b7b45ff7.m4a",
+  "4": "audio/156696de886c63c8.m4a",
+  "5": "audio/53b046f865a1e31a.m4a",
+  "6": "audio/33029bd038425b16.m4a",
+  "7": "audio/5c0540a6aaad8adf.m4a",
+  "8": "audio/a0ffbc9e428259e6.m4a",
+  "9": "audio/63382a2167b6e434.m4a",
+  "10": "audio/a0afa74244c1fc8b.m4a",
+  "0 bé hơn 2": "audio/878617ce6167f6ce.m4a",
+  "0 bé hơn 3": "audio/107704252eb92506.m4a",
+  "0 bé hơn 4": "audio/4bd50d69d014e1fd.m4a",
+  "0 bé hơn 5": "audio/0f7e0135a6015d9f.m4a",
+  "0 bé hơn 6": "audio/b957f4896699f4a0.m4a",
+  "0 bé hơn 7": "audio/2c7e224dcc4c0b41.m4a",
+  "0 bé hơn 8": "audio/8c8cd72971dda03b.m4a",
+  "0 bé hơn 9": "audio/d30ba2f605748dcd.m4a",
+  "1 bé hơn 2": "audio/45748e1d4a6febf9.m4a",
+  "1 bé hơn 3": "audio/1485dcedc10a42b6.m4a",
+  "1 bé hơn 4": "audio/929dc29abbf41797.m4a",
+  "1 bé hơn 5": "audio/53ea1eb8fd6d4cdd.m4a",
+  "1 bằng 1": "audio/7ee51e75e1087f05.m4a",
+  "1 cộng 0 bằng 1": "audio/312c900871a3fdff.m4a",
+  "1 cộng 1 bằng 2": "audio/f463c40587b68cac.m4a",
+  "1 cộng 2 bé hơn 2 cộng 7": "audio/67b719c24848fa16.m4a",
+  "1 cộng 2 bé hơn 4 cộng 0": "audio/c5d3802791c4dd2a.m4a",
+  "1 cộng 2 bé hơn 4 cộng 2": "audio/c165804123916fe0.m4a",
+  "1 cộng 2 bằng 3": "audio/4102344f4b163943.m4a",
+  "1 cộng 3 bằng 2 cộng 2": "audio/e7858631bf3891a8.m4a",
+  "1 cộng 3 bằng 4": "audio/f10cfc83e679348d.m4a",
+  "1 cộng 3 bằng mấy?": "audio/f18a4158ec71cf78.m4a",
+  "1 cộng 3 cộng 2 bằng 6": "audio/92a2d4e217ffeff3.m4a",
+  "1 cộng 3 cộng 3 bằng 7": "audio/8182268f13808fe6.m4a",
+  "1 cộng 3 cộng 4 bằng 8": "audio/819a709c16670201.m4a",
+  "1 cộng 4 bằng 5": "audio/19ceb180f9b1064e.m4a",
+  "1 cộng 4 bằng mấy?": "audio/f977563aa5e27740.m4a",
+  "1 cộng 4 cộng 0 bằng 5": "audio/9c325bb1f66acfed.m4a",
+  "1 cộng 4 cộng 4 bằng 9": "audio/0174933b6e3001b5.m4a",
+  "1 cộng 4 cộng 5 bằng 10": "audio/74dd21cad7ec786a.m4a",
+  "1 cộng 5 bằng 6": "audio/544bf078d1cbfc60.m4a",
+  "1 cộng 5 cộng 1 bằng 7": "audio/ab8afa4802fbf92f.m4a",
+  "1 cộng 6 bằng 7": "audio/a7e5a6d109ece131.m4a",
+  "1 cộng 6 lớn hơn 2 cộng 4": "audio/3c3815bf1a0e159d.m4a",
+  "1 cộng 7 bằng 8": "audio/89a12db9dcdeb5fb.m4a",
+  "1 cộng 8 bằng 9": "audio/71681d68af4cd006.m4a",
+  "1 cộng 9 bằng 10": "audio/d2453635cd19834d.m4a",
+  "1 và 1 gộp lại được 2": "audio/e59aaaef75d61104.m4a",
+  "1 và 2 gộp lại được 3": "audio/5b1cbd9123a2467f.m4a",
+  "1 và 3 gộp lại được 4": "audio/0b3ac91242e8f85d.m4a",
+  "1 và 4 gộp lại được 5": "audio/4a843b0e445c1677.m4a",
+  "1 và 5 gộp lại được 6": "audio/7aaab768033e3de1.m4a",
+  "1 và 8 gộp lại được 9": "audio/b993879ededce243.m4a",
+  "1 và 9 gộp lại được 10": "audio/b3ba69686c957151.m4a",
+  "10 cộng 0 bằng 10": "audio/8fc40342da01a212.m4a",
+  "2 bé hơn 3": "audio/095718d15e20c0d1.m4a",
+  "2 bé hơn 5": "audio/2af135fa240f9384.m4a",
+  "2 bé hơn 9": "audio/c9ce6cf89ab22df6.m4a",
+  "2 bằng 2": "audio/dfec2f2e9fea6824.m4a",
+  "2 cộng 0 bằng 2": "audio/2d9848cdcc616bf9.m4a",
+  "2 cộng 1 bé hơn 4 cộng 2": "audio/13c1252f78815c6f.m4a",
+  "2 cộng 1 bằng 1 cộng 2": "audio/6bcf737594e43dad.m4a",
+  "2 cộng 1 bằng 3": "audio/a4e683aaf6061113.m4a",
+  "2 cộng 1 cộng 4 bằng 7": "audio/33df9306c748b38a.m4a",
+  "2 cộng 1 cộng 5 bằng 8": "audio/a703a6f0c005f3ee.m4a",
+  "2 cộng 2 bé hơn 2 cộng 5": "audio/b3ced494f5cb5ceb.m4a",
+  "2 cộng 2 bằng 3 cộng 1": "audio/b896622aaa73e64f.m4a",
+  "2 cộng 2 bằng 4": "audio/2116e94ea0b52933.m4a",
+  "2 cộng 2 bằng mấy?": "audio/5cd0eb9e7b50ea22.m4a",
+  "2 cộng 2 cộng 2 bằng 6": "audio/f8ba2f401ea06798.m4a",
+  "2 cộng 2 cộng 3 bằng 7": "audio/cede0a44ea5bbfb5.m4a",
+  "2 cộng 2 cộng 4 bằng 8": "audio/bf09310cb9956abf.m4a",
+  "2 cộng 2 lớn hơn 1 cộng 1": "audio/51996a606a75bcea.m4a",
+  "2 cộng 3 bằng 3 cộng 2": "audio/fa824558dded95c2.m4a",
+  "2 cộng 3 bằng 5": "audio/1ef76c2d7615512c.m4a",
+  "2 cộng 3 cộng 0 bằng 5": "audio/70d946a60e079f8c.m4a",
+  "2 cộng 3 cộng 2 bằng 7": "audio/96736241d98c0db4.m4a",
+  "2 cộng 3 cộng 3 bằng 8": "audio/c200a909a308bca1.m4a",
+  "2 cộng 3 cộng 4 bằng 9": "audio/789e307fdcf0c469.m4a",
+  "2 cộng 3 cộng 5 bằng 10": "audio/1dfee3f90cb91e3f.m4a",
+  "2 cộng 4 bé hơn 3 cộng 5": "audio/d381354fe65a7a4e.m4a",
+  "2 cộng 4 bé hơn 5 cộng 5": "audio/89bda4feaa6049a1.m4a",
+  "2 cộng 4 bằng 3 cộng 3": "audio/778adac10605bd96.m4a",
+  "2 cộng 4 bằng 5 cộng 1": "audio/a463d8698286a1a8.m4a",
+  "2 cộng 4 bằng 6": "audio/b031273af313f881.m4a",
+  "2 cộng 4 bằng mấy?": "audio/c455e2083bd4709a.m4a",
+  "2 cộng 4 cộng 1 bằng 7": "audio/3c34796dd9f1bc75.m4a",
+  "2 cộng 4 cộng 2 bằng 8": "audio/384e6547eedfd9a7.m4a",
+  "2 cộng 4 cộng 4 bằng 10": "audio/25a405c4b9274e0e.m4a",
+  "2 cộng 5 bằng 7": "audio/d94d0db3680defdd.m4a",
+  "2 cộng 5 cộng 0 bằng 7": "audio/c904c9e4616be6cf.m4a",
+  "2 cộng 5 lớn hơn 1 cộng 3": "audio/3085dfecd68b71e0.m4a",
+  "2 cộng 5 lớn hơn 3 cộng 1": "audio/118eb0172763226b.m4a",
+  "2 cộng 6 bằng 8": "audio/bb8ee7ad9368a4ef.m4a",
+  "2 cộng 7 bằng 9": "audio/438b8ef292fd1fc3.m4a",
+  "2 cộng 8 bằng 10": "audio/5e0b5197890c7d37.m4a",
+  "2 lớn hơn 1": "audio/7c5f789eaef74890.m4a",
+  "2 và 1 gộp lại được 3": "audio/dd6183b1fe286f28.m4a",
+  "2 và 2 gộp lại được 4": "audio/99dc01bb3c70001f.m4a",
+  "2 và 3 gộp lại được 5": "audio/b7c50a605ec77186.m4a",
+  "2 và 4 gộp lại được 6": "audio/d3e5bff0fca859a6.m4a",
+  "2 và 5 gộp lại được 7": "audio/d11e45f06df64a03.m4a",
+  "3 bé hơn 4": "audio/49eb288120f0cbb0.m4a",
+  "3 bé hơn 5": "audio/382f522598a94e31.m4a",
+  "3 bé hơn 7": "audio/da5137045d8a1c27.m4a",
+  "3 bằng 3": "audio/82e98f5913775169.m4a",
+  "3 cộng 0 bằng 3": "audio/17771e0422a7884e.m4a",
+  "3 cộng 0 cộng 2 bằng 5": "audio/30bbf7a7cf67f83c.m4a",
+  "3 cộng 0 cộng 4 bằng 7": "audio/af9e3c4a029d0554.m4a",
+  "3 cộng 1 bé hơn 2 cộng 3": "audio/774e04e97cf456fc.m4a",
+  "3 cộng 1 bằng 4": "audio/4ea69e353336d91d.m4a",
+  "3 cộng 1 bằng mấy?": "audio/5e244f4f3c24cdf0.m4a",
+  "3 cộng 1 cộng 0 bằng 4": "audio/12576fbd7c9620e7.m4a",
+  "3 cộng 1 cộng 2 bằng 6": "audio/affe57600fafdc0c.m4a",
+  "3 cộng 1 cộng 4 bằng 8": "audio/7321b4bb61b7a22e.m4a",
+  "3 cộng 2 bé hơn 4 cộng 5": "audio/0fbbf2a2f24da362.m4a",
+  "3 cộng 2 bằng 5": "audio/2e728f875928b1fa.m4a",
+  "3 cộng 2 cộng 1 bằng 6": "audio/9e4f79069c7cc2dc.m4a",
+  "3 cộng 2 cộng 5 bằng 10": "audio/4a6b146fc7ff8359.m4a",
+  "3 cộng 2 lớn hơn 2 cộng 2": "audio/96a19065bcb73d9a.m4a",
+  "3 cộng 3 bé hơn 5 cộng 2": "audio/48d17560ef5a6b1b.m4a",
+  "3 cộng 3 bằng 6": "audio/b5575345ac4e099a.m4a",
+  "3 cộng 3 cộng 1 bằng 7": "audio/980d6159927d040e.m4a",
+  "3 cộng 3 cộng 3 bằng 9": "audio/d68776e0ff737a8d.m4a",
+  "3 cộng 4 bằng 7": "audio/3e47d4ef6fcc7a5e.m4a",
+  "3 cộng 4 bằng mấy?": "audio/c3abae1c4cdddb6d.m4a",
+  "3 cộng 4 cộng 2 bằng 9": "audio/1107278032832775.m4a",
+  "3 cộng 4 cộng 3 bằng 10": "audio/6c6ee9e7b7473aa6.m4a",
+  "3 cộng 4 lớn hơn 3 cộng 2": "audio/85144eeeb56c18ef.m4a",
+  "3 cộng 4 lớn hơn 3 cộng 3": "audio/47fc2da129db0f16.m4a",
+  "3 cộng 5 bằng 0 cộng 8": "audio/7c0db2af2281999b.m4a",
+  "3 cộng 5 bằng 8": "audio/069378d00becb2b7.m4a",
+  "3 cộng 6 bằng 9": "audio/c98384ecad5e9347.m4a",
+  "3 cộng 7 bằng 10": "audio/d1ea5b85b0ec501b.m4a",
+  "3 và 1 gộp lại được 4": "audio/ee4a275d3a3f9093.m4a",
+  "3 và 2 gộp lại được 5": "audio/4c8471c847c2d817.m4a",
+  "3 và 4 gộp lại được 7": "audio/fc520d905f81804e.m4a",
+  "3 và 5 gộp lại được 8": "audio/f38d5295caf4bac6.m4a",
+  "3 và 6 gộp lại được 9": "audio/ba14297ce7439788.m4a",
+  "4 bé hơn 5": "audio/e297b6f9f7e36f8c.m4a",
+  "4 bé hơn 6": "audio/31f0c076ddc31a40.m4a",
+  "4 bằng 4": "audio/221cc3ef34c575f3.m4a",
+  "4 cộng 0 bé hơn 5 cộng 3": "audio/c7ed9b667cb280b4.m4a",
+  "4 cộng 0 bằng 2 cộng 2": "audio/bf38d0cf6872e6e6.m4a",
+  "4 cộng 0 bằng 4": "audio/58f53bce63cd5cd6.m4a",
+  "4 cộng 1 bằng 1 cộng 4": "audio/5c6876a17880f030.m4a",
+  "4 cộng 1 bằng 5": "audio/6699ff223cf9104d.m4a",
+  "4 cộng 1 bằng 5 cộng 0": "audio/9f027ff5e117c44e.m4a",
+  "4 cộng 1 cộng 2 bằng 7": "audio/28fd1ea372aeac3e.m4a",
+  "4 cộng 2 bằng 6": "audio/62f1a474896f80da.m4a",
+  "4 cộng 2 cộng 0 bằng 6": "audio/a8d415fd52284b45.m4a",
+  "4 cộng 2 cộng 1 bằng 7": "audio/450d16a5ffc1a76c.m4a",
+  "4 cộng 2 cộng 2 bằng 8": "audio/bd4d70e0e2574a4b.m4a",
+  "4 cộng 2 cộng 3 bằng 9": "audio/3b657b4d2c57e936.m4a",
+  "4 cộng 2 lớn hơn 4 cộng 0": "audio/f21c1fbf86ab1d92.m4a",
+  "4 cộng 3 bằng 3 cộng 4": "audio/7cd4ca798f4a8880.m4a",
+  "4 cộng 3 bằng 7": "audio/4bae5b66ea19f117.m4a",
+  "4 cộng 3 cộng 1 bằng 8": "audio/82fe235d61ba9d50.m4a",
+  "4 cộng 3 lớn hơn 4 cộng 2": "audio/aaa061c1dca16968.m4a",
+  "4 cộng 4 bằng 8": "audio/443da488626243e4.m4a",
+  "4 cộng 4 cộng 1 bằng 9": "audio/58097855f89d0fe6.m4a",
+  "4 cộng 4 lớn hơn 2 cộng 3": "audio/b218193ea499e4d1.m4a",
+  "4 cộng 5 bằng 9": "audio/a79796bcbc472b8e.m4a",
+  "4 cộng 5 bằng 9 cộng 0": "audio/5992d7d9f92209af.m4a",
+  "4 cộng 5 bằng mấy?": "audio/4d5171a7c547630d.m4a",
+  "4 cộng 6 bằng 10": "audio/5ebf0fe6c77e93e8.m4a",
+  "4 lớn hơn 2": "audio/51aade63c84f7959.m4a",
+  "4 và 1 gộp lại được 5": "audio/d74f057a8ddd759c.m4a",
+  "4 và 2 gộp lại được 6": "audio/2d9dfdde4e3f9df8.m4a",
+  "4 và 4 gộp lại được 8": "audio/2e45b7ac760b7317.m4a",
+  "5 bé hơn 9": "audio/418bc19227529bef.m4a",
+  "5 bằng 5": "audio/200fd7328396280b.m4a",
+  "5 cộng 0 bé hơn 2 cộng 7": "audio/3ecc0dddd67bf412.m4a",
+  "5 cộng 0 bằng 3 cộng 2": "audio/2ba963b1882d3376.m4a",
+  "5 cộng 0 bằng 5": "audio/c74cede77f55b8e8.m4a",
+  "5 cộng 1 bằng 6": "audio/b699bd0291ae1c07.m4a",
+  "5 cộng 1 cộng 0 bằng 6": "audio/83720af193a5f285.m4a",
+  "5 cộng 1 cộng 1 bằng 7": "audio/66115d4efae1c5a7.m4a",
+  "5 cộng 1 cộng 2 bằng 8": "audio/264fb784ace3bf59.m4a",
+  "5 cộng 2 bằng 7": "audio/3934c0b97e61a268.m4a",
+  "5 cộng 2 cộng 0 bằng 7": "audio/90cf12803ca70a1c.m4a",
+  "5 cộng 2 lớn hơn 4 cộng 2": "audio/e951f0fc3415d4b0.m4a",
+  "5 cộng 3 bằng 2 cộng 6": "audio/4c9c1085857a1b4f.m4a",
+  "5 cộng 3 bằng 8": "audio/f65af17c5752bd29.m4a",
+  "5 cộng 3 bằng mấy?": "audio/634fd4d1ffd743eb.m4a",
+  "5 cộng 3 cộng 1 bằng 9": "audio/2b7f4ed1060ad2c4.m4a",
+  "5 cộng 3 cộng 2 bằng 10": "audio/123566847448d6c8.m4a",
+  "5 cộng 3 lớn hơn 1 cộng 2": "audio/4217234dc5ea8e1b.m4a",
+  "5 cộng 4 bằng 9": "audio/8e7e25e5bc8fc181.m4a",
+  "5 cộng 4 bằng mấy?": "audio/8cb251d006ec4ae1.m4a",
+  "5 cộng 5 bằng 10": "audio/b2713f6e25748d9a.m4a",
+  "5 cộng 5 bằng 2 cộng 8": "audio/b6d29a5a0fade543.m4a",
+  "5 cộng 5 cộng 0 bằng 10": "audio/daaafd85b1073e97.m4a",
+  "5 lớn hơn 1": "audio/a0baa6c1a8fae036.m4a",
+  "5 lớn hơn 3": "audio/10f966c4c9b5a558.m4a",
+  "5 và 1 gộp lại được 6": "audio/345f9093ac7addb2.m4a",
+  "5 và 2 gộp lại được 7": "audio/461c5d1247156dfe.m4a",
+  "5 và 3 gộp lại được 8": "audio/607aa2811ace2777.m4a",
+  "5 và 4 gộp lại được 9": "audio/90ef7481b2d7de4d.m4a",
+  "6 bé hơn 7": "audio/6ee3182615b5f79c.m4a",
+  "6 bằng 6": "audio/f05e866077a863da.m4a",
+  "6 cộng 0 bằng 6": "audio/3799d82afcb98357.m4a",
+  "6 cộng 1 lớn hơn 2 cộng 4": "audio/ed3f6d85f23108c6.m4a",
+  "6 cộng 2 bé hơn 3 cộng 7": "audio/c11f18874e187fa0.m4a",
+  "6 cộng 2 bằng 8": "audio/24f31ee35eb55792.m4a",
+  "6 cộng 2 cộng 1 bằng 9": "audio/78f15021f0bcac0c.m4a",
+  "6 cộng 2 lớn hơn 2 cộng 2": "audio/0fbef86e5cb54428.m4a",
+  "6 cộng 2 lớn hơn 3 cộng 2": "audio/53761505d1782068.m4a",
+  "6 cộng 3 bằng 9": "audio/25a1faa844b40341.m4a",
+  "6 cộng 3 cộng 1 bằng 10": "audio/87c5c7e000b60d1e.m4a",
+  "6 cộng 3 lớn hơn 7 cộng 1": "audio/c2ed4cc7f626117a.m4a",
+  "6 cộng 4 bằng 10": "audio/b58f1d5327ccfcae.m4a",
+  "6 cộng 4 cộng 1 bằng 11": "audio/bf68bba67f1335a4.m4a",
+  "6 cộng 4 lớn hơn 6 cộng 3": "audio/4a65430d1669f3b5.m4a",
+  "6 lớn hơn 2": "audio/ad285ab3e9dc6c82.m4a",
+  "6 lớn hơn 4": "audio/aadb3bafa9a2d876.m4a",
+  "6 và 1 gộp lại được 7": "audio/7ec8bd1f7b835c23.m4a",
+  "6 và 2 gộp lại được 8": "audio/d9182d740ea777da.m4a",
+  "6 và 3 gộp lại được 9": "audio/c69ef54081d7fb98.m4a",
+  "6 và 4 gộp lại được 10": "audio/70f0ba8f6eb7a7c2.m4a",
+  "7 bằng 7": "audio/2ab46ae22b12a2c7.m4a",
+  "7 cộng 0 bằng 6 cộng 1": "audio/ccebc424e773541c.m4a",
+  "7 cộng 0 bằng 7": "audio/4388a2bccd7a1b91.m4a",
+  "7 cộng 1 bằng 5 cộng 3": "audio/4e375731cbc8a308.m4a",
+  "7 cộng 1 bằng 8": "audio/8da48003102a535d.m4a",
+  "7 cộng 1 cộng 1 bằng 9": "audio/a8049c84818ade6c.m4a",
+  "7 cộng 2 bằng 2 cộng 7": "audio/68483d943e10b9de.m4a",
+  "7 cộng 2 bằng 5 cộng 4": "audio/18567a7bedd4fb37.m4a",
+  "7 cộng 2 bằng 9": "audio/119638bb49eb0639.m4a",
+  "7 cộng 3 bằng 10": "audio/56f13321faea9df7.m4a",
+  "7 cộng 3 lớn hơn 4 cộng 2": "audio/de297c9bf8f91252.m4a",
+  "7 lớn hơn 4": "audio/d46fe65a7ddec6ae.m4a",
+  "7 lớn hơn 6": "audio/1f7ef5fae2e71510.m4a",
+  "8 bằng 8": "audio/ba0f77cf122690bd.m4a",
+  "8 cộng 0 bằng 8": "audio/78b988ace1ce88dc.m4a",
+  "8 cộng 1 bằng 9": "audio/673ed040073517ce.m4a",
+  "8 cộng 1 lớn hơn 2 cộng 4": "audio/adf9cd8ee10387e2.m4a",
+  "8 cộng 2 bằng 10": "audio/b707b45fb1c979d0.m4a",
+  "8 cộng 2 lớn hơn 1 cộng 7": "audio/f52bc95b0d6c8fba.m4a",
+  "8 cộng 2 lớn hơn 2 cộng 4": "audio/55fe0af60fe6d532.m4a",
+  "8 lớn hơn 0": "audio/08670437f4c97635.m4a",
+  "8 lớn hơn 1": "audio/8eb1da3512124eb3.m4a",
+  "8 lớn hơn 2": "audio/be7d44245ca4df9b.m4a",
+  "8 lớn hơn 3": "audio/b0d5a6cc2dd1dfcf.m4a",
+  "8 lớn hơn 4": "audio/c6aded508c261023.m4a",
+  "8 lớn hơn 5": "audio/c0eace089c8bafd6.m4a",
+  "8 và 2 gộp lại được 10": "audio/f340ee8ecacb231c.m4a",
+  "9 cộng 0 bằng 6 cộng 3": "audio/15d6f43cc31282be.m4a",
+  "9 cộng 0 bằng 9": "audio/acbcef36f7773655.m4a",
+  "9 cộng 1 bằng 10": "audio/17b6083f43ad6bd5.m4a",
+  "9 lớn hơn 2": "audio/253fba496fd6d918.m4a",
+  "9 và 1 gộp lại được 10": "audio/1fd13e205cef7152.m4a",
+  "bé học chữ. bé giỏi lắm!": "audio/d3d3653890f77462.m4a",
+  "bé tính rồi điền số vào ô nhé": "audio/044ed567efc6d9b5.m4a",
+  "bé điền dấu lớn hơn, bé hơn hoặc bằng nhé": "audio/986496cd645dbd09.m4a",
+  "bé điền số còn thiếu nhé": "audio/8024dde9b8d871f2.m4a",
+  "bé điền số còn thiếu vào sơ đồ tách gộp nhé": "audio/295d4fa8e49370c6.m4a",
+  "chưa đúng rồi, bé thử lại nhé": "audio/2605940a3b68ca86.m4a",
+  "hoàn thành! bé giỏi lắm!": "audio/ec99f5e1b1d1ea92.m4a",
+  "kéo chữ vào đây nhé": "audio/11c65191f8df85bd.m4a",
+  "kéo từ vào đây nhé": "audio/6b8d3c9170e2fc7c.m4a"
+ }
+}

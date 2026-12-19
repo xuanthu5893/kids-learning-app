@@ -4,70 +4,90 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
 <meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Bé Học">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <title>Bé Học & Vẽ</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#FFCC00">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icons/favicon-64.png">
+<link rel="stylesheet" href="fonts/fonts.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <!-- ══ HOME ══ -->
 <div id="home" class="screen active">
-  <div class="home-emoji">🎨</div>
-  <div class="home-title">Bé Học & Vẽ</div>
-  <div class="home-version">v1.2.0</div>
-  <div class="home-buttons">
-    <button class="module-btn btn-blue" onclick="startModule('letters')">
-      <div class="icon">🔤</div>
-      <div class="label"><strong>Tập viết chữ</strong><span>A-Z và tiếng Việt</span></div>
-      <div class="chevron">›</div>
+  <header class="home-top">
+    <div class="home-brand">
+      <img class="home-logo" src="icons/icon-192.png" alt="">
+      <div>
+        <div class="home-eyebrow">Bé Học &amp; Vẽ <span class="home-version">v1.11.0</span></div>
+        <div class="home-title">Chào bé! 👋</div>
+      </div>
+    </div>
+    <div class="home-actions">
+      <div class="shell-actions" id="shell-actions">
+        <button class="parent-link" id="fullscreen-btn" onclick="AppShell.toggleFullscreen()">⛶ Toàn màn hình</button>
+        <button class="parent-link" onclick="AppShell.openInstallHelp()">📲 Tạo biểu tượng</button>
+      </div>
+      <button class="parent-link" onclick="openParent()">⚙️ Phụ huynh</button>
+    </div>
+  </header>
+
+  <div class="home-hero">
+    <button class="hero-tile hero-chu" onclick="openSubject('chu')">
+      <span class="hero-deco" aria-hidden="true">a b c ă â đ</span>
+      <span class="hero-icon">📚</span>
+      <span class="hero-text"><strong>Học chữ</strong><span>Âm, vần, ghép từ, ghép câu</span></span>
+      <span class="hero-go" aria-hidden="true">▶</span>
     </button>
-    <button class="module-btn btn-orange" onclick="startModule('numbers')">
-      <div class="icon">🔢</div>
-      <div class="label"><strong>Tập viết số</strong><span>Số 0 đến 9</span></div>
-      <div class="chevron">›</div>
+    <button class="hero-tile hero-toan" onclick="openSubject('toan')">
+      <span class="hero-deco" aria-hidden="true">1 2 3 + − =</span>
+      <span class="hero-icon">🧮</span>
+      <span class="hero-text"><strong>Học toán</strong><span>So sánh, sắp xếp, cộng trừ</span></span>
+      <span class="hero-go" aria-hidden="true">▶</span>
     </button>
-    <button class="module-btn btn-purple" onclick="startModule('math')">
-      <div class="icon">➕</div>
-      <div class="label"><strong>Tập toán</strong><span>Cộng trừ đơn giản</span></div>
-      <div class="chevron">›</div>
+    <button class="hero-tile hero-anh" onclick="openSubject('anh')">
+      <span class="hero-deco" aria-hidden="true">A B C hi</span>
+      <span class="hero-icon">🇬🇧</span>
+      <span class="hero-text"><strong>Tiếng Anh</strong><span>Nghe, nói theo, trò chuyện</span></span>
+      <span class="hero-go" aria-hidden="true">▶</span>
     </button>
-    <button class="module-btn btn-brown" onclick="showScreen('notebook'); initNotebook()">
-      <div class="icon">📓</div>
-      <div class="label"><strong>Vở ô ly</strong><span>Tập viết tự do trên ô ly</span></div>
-      <div class="chevron">›</div>
+  </div>
+
+  <div class="home-section">Luyện tập thêm</div>
+  <div class="home-grid">
+    <button class="tile" style="--soft:#E8EDFF" onclick="startModule('letters')">
+      <span class="tile-icon">✍️</span><span class="tile-label">Tập viết chữ</span>
     </button>
-    <button class="module-btn btn-pink" onclick="showScreen('freedraw'); initFreeDraw()">
-      <div class="icon">🖌️</div>
-      <div class="label"><strong>Vẽ tự do</strong><span>Vẽ và tô màu tùy thích</span></div>
-      <div class="chevron">›</div>
+    <button class="tile" style="--soft:#FFEEDB" onclick="startModule('numbers')">
+      <span class="tile-icon tile-glyph" style="color:#B4530A">123</span><span class="tile-label">Tập viết số</span>
     </button>
-    <button class="module-btn btn-teal" onclick="showScreen('coloring'); initColoring()">
-      <div class="icon">🖍️</div>
-      <div class="label"><strong>Tô màu</strong><span>Tô màu tranh có sẵn</span></div>
-      <div class="chevron">›</div>
+    <button class="tile" style="--soft:#F3E8FF" onclick="startModule('math')">
+      <span class="tile-icon">➕</span><span class="tile-label">Tập toán</span>
     </button>
-    <button class="module-btn btn-red" onclick="showScreen('challenge'); setupChallenge()">
-      <div class="icon">🏆</div>
-      <div class="label"><strong>Thử thách</strong><span>Làm bài trong thời gian</span></div>
-      <div class="chevron">›</div>
+    <button class="tile" style="--soft:#FFF4CC" onclick="showScreen('notebook'); initNotebook()">
+      <span class="tile-icon">📓</span><span class="tile-label">Vở ô ly</span>
     </button>
-    <button class="module-btn btn-indigo" onclick="showScreen('dotgame'); initDotGame()">
-      <div class="icon">🔵</div>
-      <div class="label"><strong>Nối chấm</strong><span>Vẽ hình bằng cách nối điểm</span></div>
-      <div class="chevron">›</div>
+    <button class="tile" style="--soft:#FFE4EC" onclick="showScreen('freedraw'); initFreeDraw()">
+      <span class="tile-icon">🖌️</span><span class="tile-label">Vẽ tự do</span>
     </button>
-    <button class="module-btn btn-green" onclick="showScreen('gallery'); renderGallery()">
-      <div class="icon">🖼️</div>
-      <div class="label"><strong>Bộ sưu tập</strong><span>Tranh đã lưu lại</span></div>
-      <div class="chevron">›</div>
+    <button class="tile" style="--soft:#DDF7EA" onclick="showScreen('coloring'); initColoring()">
+      <span class="tile-icon">🖍️</span><span class="tile-label">Tô màu</span>
     </button>
-    <button class="module-btn btn-yellow" onclick="showScreen('progress'); renderProgress()">
-      <div class="icon">📊</div>
-      <div class="label"><strong>Tiến độ</strong><span>Lịch học và chuỗi ngày</span></div>
-      <div class="chevron">›</div>
+    <button class="tile" style="--soft:#FFE7E3" onclick="showScreen('challenge'); setupChallenge()">
+      <span class="tile-icon">🏆</span><span class="tile-label">Thử thách</span>
+    </button>
+    <button class="tile" style="--soft:#E3F2FF" onclick="showScreen('dotgame'); initDotGame()">
+      <span class="tile-icon">⭐</span><span class="tile-label">Nối chấm</span>
+    </button>
+    <button class="tile" style="--soft:#E5F8EE" onclick="showScreen('gallery'); renderGallery()">
+      <span class="tile-icon">🖼️</span><span class="tile-label">Bộ sưu tập</span>
+    </button>
+    <button class="tile" style="--soft:#FFF1D6" onclick="showScreen('progress'); renderProgress()">
+      <span class="tile-icon">📅</span><span class="tile-label">Tiến độ</span>
     </button>
   </div>
 </div>
@@ -268,11 +288,209 @@
   <div class="progress-body" id="progress-body"></div>
 </div>
 
+<!-- ══ LESSON LIST ══ -->
+<div id="lessons" class="screen">
+  <div class="screen-header">
+    <button class="back-btn" onclick="goHome()">‹ Về</button>
+    <div class="screen-title" id="lessons-title">Bài học</div>
+    <div style="width:60px"></div>
+  </div>
+  <div class="lessons-scroll">
+    <div class="lessons-grid" id="lessons-list"></div>
+    <div class="lessons-empty" id="lessons-empty"></div>
+    <div id="sheets-list"></div>
+  </div>
+</div>
+
+<!-- ══ FULL SCREEN LOCK ══ -->
+<button class="fs-guard" id="fs-guard" hidden onclick="AppShell.resumeFullscreen()">
+  <span class="fs-guard-emoji">👆</span>
+  <span class="fs-guard-text">Chạm để học tiếp</span>
+</button>
+<div class="fs-exit" id="fs-exit" hidden>
+  <div class="fs-exit-target" id="fs-exit-target"><span>Kéo 🔓 vào đây<br>để thoát toàn màn hình</span></div>
+  <div class="fs-exit-icon" id="fs-exit-icon" role="button" aria-label="Kéo để thoát toàn màn hình">🔓</div>
+</div>
+
+<!-- ══ ADD TO HOME SCREEN HELP ══ -->
+<div class="install-help" id="install-help" hidden onclick="if (event.target === this) AppShell.closeInstallHelp()">
+  <div class="install-card" data-subject="chu" role="dialog" aria-labelledby="install-h">
+    <img class="install-logo" src="icons/icon-192.png" alt="">
+    <div class="install-name">Bé Học</div>
+    <h2 class="install-h" id="install-h">Tạo biểu tượng trên màn hình chính</h2>
+    <p class="install-note" id="install-note" hidden>Mở app bằng biểu tượng này là app chạy toàn màn hình, không còn thanh Safari.</p>
+    <ol class="install-steps">
+      <li>Bấm nút <b>Chia sẻ</b> <span class="install-share" aria-hidden="true">⬆︎</span> trên thanh Safari (góc trên bên phải).</li>
+      <li>Kéo xuống, chọn <b>Thêm vào MH chính</b>.</li>
+      <li>Bấm <b>Thêm</b>. Biểu tượng <b>Bé Học</b> sẽ hiện trên màn hình chính.</li>
+    </ol>
+    <button class="lp-btn primary" onclick="AppShell.closeInstallHelp()">Đã hiểu</button>
+  </div>
+</div>
+
+<!-- ══ WORKSHEET VIEWER ══ -->
+<div id="sheet" class="screen">
+  <div class="screen-header">
+    <button class="back-btn" onclick="closeSheet()">‹ Tài liệu</button>
+    <div class="screen-title sheet-title" id="sheet-title"></div>
+    <div class="sheet-navs">
+      <button class="sheet-nav" id="sheet-prev" onclick="sheetGo(-1)" aria-label="Trang trước">◀</button>
+      <button class="sheet-pageno" id="sheet-page" onclick="openSheetJump()" aria-label="Chọn trang"></button>
+      <button class="sheet-nav" id="sheet-next" onclick="sheetGo(1)" aria-label="Trang sau">▶</button>
+    </div>
+  </div>
+  <div class="sheet-stage" id="sheet-stage">
+    <div class="sheet-paper" id="sheet-paper">
+      <img id="sheet-img" alt="">
+      <canvas id="sheet-canvas"></canvas>
+    </div>
+    <div class="sheet-loading" id="sheet-loading"></div>
+  </div>
+  <div class="sheet-jump" id="sheet-jump" hidden onclick="if (event.target === this) closeSheetJump()">
+    <div class="sheet-jump-card">
+      <div class="sheet-jump-head">
+        <span class="sheet-jump-title">Chọn trang</span>
+        <button class="sheet-tool" onclick="closeSheetJump()">✕ Đóng</button>
+      </div>
+      <div class="sheet-jump-grid" id="sheet-jump-grid"></div>
+    </div>
+  </div>
+  <div class="sheet-tools">
+    <div class="sheet-colors" id="sheet-colors"></div>
+    <button class="sheet-tool" id="sheet-eraser" onclick="toggleSheetEraser()">🩹 Tẩy</button>
+    <button class="sheet-tool" onclick="clearSheetPage()">🧽 Xoá trang</button>
+    <button class="sheet-tool" id="sheet-save" onclick="saveSheetBook()">📥 Lưu cả quyển</button>
+  </div>
+</div>
+
+<!-- ══ LESSON PLAYER ══ -->
+<div id="lesson-player" class="screen">
+  <div class="screen-header">
+    <button class="back-btn" onclick="exitLesson()">‹ Bài học</button>
+    <div class="lp-dots" id="lp-progress" role="img"></div>
+    <button class="toggle-btn" onclick="replayPrompt()">🔊</button>
+  </div>
+  <div class="lp-body" id="lp-body"></div>
+</div>
+
+<!-- ══ MATH TEST: MAKE (parent) ══ -->
+<div id="quiz-make" class="screen" data-subject="toan">
+  <div class="screen-header">
+    <button class="back-btn" onclick="openParent()">‹ Phụ huynh</button>
+    <div class="screen-title">📝 Tạo đề toán</div>
+    <div style="width:60px"></div>
+  </div>
+  <div class="parent-body">
+    <div class="parent-card qm-card">
+      <div class="parent-h">Tên đề</div>
+      <input class="qm-input" id="qm-title" maxlength="40" autocomplete="off">
+      <div class="parent-h">Loại bài (chọn một hoặc nhiều)</div>
+      <div class="qm-types" id="qm-types"></div>
+      <div class="parent-h">Phạm vi số</div>
+      <div class="qm-seg" id="qm-range"></div>
+      <div class="parent-h">Số câu</div>
+      <div class="qm-seg" id="qm-count"></div>
+      <div class="qm-error" id="qm-error"></div>
+      <button class="lp-btn primary" onclick="createQuiz()">🎲 Tạo đề</button>
+    </div>
+  </div>
+</div>
+
+<!-- ══ MATH TEST: TAKE + RESULT (child) ══ -->
+<div id="quiz" class="screen" data-subject="toan">
+  <div class="screen-header">
+    <button class="back-btn" onclick="exitQuiz()">‹ Thoát</button>
+    <div class="qz-nums" id="qz-nums"></div>
+    <button class="toggle-btn" onclick="quizSpeak()">🔊</button>
+    <button class="qz-submit" id="qz-submit" onclick="askSubmitQuiz()">📨 Nộp bài</button>
+  </div>
+  <div class="lp-body qz-body" id="qz-body"></div>
+</div>
+
+<!-- ══ PARENT ══ -->
+<div id="parent" class="screen">
+  <div class="screen-header">
+    <button class="back-btn" onclick="goHome()">‹ Về</button>
+    <div class="screen-title">⚙️ Phụ huynh</div>
+    <div style="width:60px"></div>
+  </div>
+  <div class="parent-body">
+    <div class="parent-card">
+      <div class="parent-h">Bài học</div>
+      <button class="nav-btn btn-next-blue" id="sync-btn" onclick="runSync()">⬇️ Cập nhật bài từ máy chủ</button>
+      <div class="sync-status" id="sync-status"></div>
+      <div id="pack-list"></div>
+    </div>
+    <div class="parent-card">
+      <div class="parent-h">📝 Đề toán cho bé</div>
+      <div class="parent-note">Chọn loại bài, máy tạo đề với số ngẫu nhiên. Bé làm trong <b>Học toán → Đề của bé</b>, bấm Nộp bài là có điểm. Đề và điểm lưu trên iPad này.</div>
+      <button class="nav-btn btn-next-blue" onclick="openQuizMaker()">＋ Tạo đề mới</button>
+      <div id="quiz-admin"></div>
+    </div>
+    <div class="parent-card">
+      <div class="parent-h">Bút cảm ứng</div>
+      <label class="parent-toggle">
+        <input type="checkbox" id="allow-finger" onchange="onAllowFingerChange(this)">
+        <span>Cho phép vẽ bằng ngón tay / chuột</span>
+      </label>
+      <div class="parent-note">Tắt (mặc định): chỉ Apple Pencil tạo nét, tay đè lên màn hình không vẽ.</div>
+    </div>
+    <div class="parent-card">
+      <div class="parent-h">🔒 Khoá để bé không thoát app</div>
+      <div class="parent-note">
+        Nút ⛶ Toàn màn hình có khoá trẻ em: nếu bé vuốt thoát, app che màn hình và chạm một lần là vào lại toàn màn hình.
+        Muốn thoát: <b>giữ ngón tay yên 3 giây</b> (ngoài vùng viết/vẽ), rồi <b>kéo 🔓 vào vòng tròn</b>.
+      </div>
+      <div class="parent-note">
+        Vuốt từ đáy lên để về màn hình chính là thao tác của iPad, app không chặn được. Để khoá hẳn, bật
+        <b>Truy cập được hướng dẫn</b>: Cài đặt → Trợ năng → Truy cập được hướng dẫn → bật, đặt mật mã.
+        Mở app Bé Học, bấm nhanh 3 lần nút nguồn (nút trên cùng) → Bắt đầu. Thoát: bấm 3 lần nút nguồn rồi nhập mật mã.
+      </div>
+    </div>
+    <div class="parent-card">
+      <div class="parent-h">🔊 Giọng đọc</div>
+      <div class="sync-status" id="voice-status"></div>
+      <button class="nav-btn btn-next-blue" onclick="testVoice(LessonEngine.PHRASES.voiceTest)">▶ Nghe thử</button>
+      <div class="parent-note">So sánh cách đọc (giữ nguyên chữ hoa, để tìm lỗi):</div>
+      <div class="voice-tests">
+        <button class="nav-btn btn-prev" onclick="testVoice('Bé', true)">Bé</button>
+        <button class="nav-btn btn-prev" onclick="testVoice('bé', true)">bé</button>
+        <button class="nav-btn btn-prev" onclick="testVoice('em bé', true)">em bé</button>
+        <button class="nav-btn btn-prev" onclick="testVoice('con mèo, quả me', true)">mèo, me</button>
+      </div>
+    </div>
+    <div class="parent-card">
+      <div class="parent-h">✏️ Thử bút</div>
+      <div class="parent-note">Viết vào ô dưới, đặt cả tay lên màn hình. Dòng chữ bên dưới cho biết Safari đang nhận gì.</div>
+      <div class="pen-test-wrap"><canvas id="pen-test" class="draw-canvas"></canvas></div>
+      <div class="pen-test-log" id="pen-test-log">Chưa có tín hiệu</div>
+      <button class="nav-btn btn-prev" onclick="initPenTest()">🧽 Xóa ô thử</button>
+    </div>
+  </div>
+</div>
+
 <!-- PRAISE -->
 <div id="praise"><span id="praise-text">⭐️ Làm tốt lắm! ⭐️</span></div>
 <!-- TOAST -->
 <div id="toast"></div>
 
 <script src="app.js"></script>
+<script src="app-shell.js"></script>
+<script src="lessons-engine.js"></script>
+<script src="offline-files.js"></script>
+<script src="lesson-audio.js"></script>
+<script src="lessons-ui.js"></script>
+<script src="counting-ui.js"></script>
+<script src="worksheet-pages-ui.js"></script>
+<script src="worksheets-ui.js"></script>
+<script src="quiz-engine.js"></script>
+<script src="quiz-ui.js"></script>
+<script src="english-ui.js"></script>
+<script>
+  // Offline support: cache the app so it opens without network after the first visit.
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+  }
+</script>
 </body>
 </html>

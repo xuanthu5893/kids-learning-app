@@ -76,28 +76,88 @@ function drawGrid(ctx, w, h) {
   ctx.stroke();
 }
 
-// Palm rejection: last touch wins
-function makeTouchHandlers(canvas, onDown, onMove, onUp) {
-  let activeId = null;
+// Pen-only input (palm rejection).
+// Safari on iPad reports Apple Pencil as pointerType "pen" and fingers/palm as "touch".
+// Only pen strokes draw, so a hand resting on the screen never leaves marks.
+// Parents can allow finger/mouse in Settings (testing on a Mac, or no pencil at hand).
+let allowFingerInput = localStorage.getItem('beallowfinger') === '1';
+
+function acceptsPointer(e) {
+  return e.pointerType === 'pen' || allowFingerInput;
+}
+
+function setAllowFinger(on) {
+  allowFingerInput = !!on;
+  localStorage.setItem('beallowfinger', allowFingerInput ? '1' : '0');
+}
+
+// A stroke can arrive through two channels on iPad Safari:
+//  - pointer events (pointerType "pen"), the standard path, also used by Mac tablets/Sidecar;
+//  - touch events whose Touch.touchType is "stylus" (iOS-only, the most reliable Pencil signal).
+// The pointer path starts the stroke when it can. If Safari cancels it mid-stroke
+// (pointercancel, e.g. when it decides to scroll or run Scribble), the stroke continues
+// from the stylus touch events, so the line never breaks off.
+function isStylusTouch(t) { return t.touchType === 'stylus'; }
+
+function makePenHandlers(canvas, onDown, onMove, onUp) {
+  // mode: null | 'pointer' | 'touch' | 'handoff' (pointer cancelled, waiting for touch moves)
+  let mode = null, pointerId = null, touchId = null;
+  const pos = e => {
+    const r = canvas.getBoundingClientRect();
+    return [e.clientX - r.left, e.clientY - r.top];
+  };
+  const finish = () => { mode = null; pointerId = null; touchId = null; onUp(); };
+
+  canvas.addEventListener('pointerdown', e => {
+    if (!acceptsPointer(e)) return;
+    if (mode === 'handoff') finish();          // stale stroke whose touches never came
+    if (mode !== null) return;
+    e.preventDefault();
+    mode = 'pointer'; pointerId = e.pointerId;
+    try { canvas.setPointerCapture(e.pointerId); } catch (_) {}
+    onDown(...pos(e));
+  });
+  canvas.addEventListener('pointermove', e => {
+    if (mode !== 'pointer' || e.pointerId !== pointerId) return;
+    e.preventDefault();
+    // Coalesced events give the full 240Hz Pencil path instead of one point per frame.
+    const evs = e.getCoalescedEvents ? e.getCoalescedEvents() : [];
+    (evs.length ? evs : [e]).forEach(ev => onMove(...pos(ev)));
+  });
+  canvas.addEventListener('pointerup', e => {
+    if (mode === 'pointer' && e.pointerId === pointerId) finish();
+  });
+  canvas.addEventListener('pointercancel', e => {
+    if (mode === 'pointer' && e.pointerId === pointerId) mode = 'handoff';
+  });
+
+  // Touch channel. preventDefault on start AND move stops Safari from scrolling,
+  // zooming or starting Scribble, which is what cancels Pencil pointer streams.
+  const accepts = t => isStylusTouch(t) || allowFingerInput;
   canvas.addEventListener('touchstart', e => {
     e.preventDefault();
-    const t = e.changedTouches[e.changedTouches.length - 1];
-    activeId = t.identifier;
-    const r = canvas.getBoundingClientRect();
-    onDown(t.clientX - r.left, t.clientY - r.top);
+    const t = [...e.changedTouches].find(accepts);
+    if (!t) return;
+    if (mode === null) { mode = 'touch'; touchId = t.identifier; onDown(...pos(t)); }
+    else if (mode === 'pointer' || mode === 'handoff') touchId = t.identifier; // remember for a later handoff
   }, { passive: false });
   canvas.addEventListener('touchmove', e => {
     e.preventDefault();
-    for (const t of e.changedTouches) {
-      if (t.identifier !== activeId) continue;
-      const r = canvas.getBoundingClientRect();
-      onMove(t.clientX - r.left, t.clientY - r.top);
-      break;
-    }
+    if (mode !== 'touch' && mode !== 'handoff') return;
+    const t = [...e.changedTouches].find(x => x.identifier === touchId)
+      || (mode === 'handoff' ? [...e.changedTouches].find(isStylusTouch) : null);
+    if (!t) return;
+    touchId = t.identifier;
+    onMove(...pos(t));
   }, { passive: false });
-  const end = e => { for (const t of e.changedTouches) { if (t.identifier === activeId) { activeId = null; onUp(); break; } } };
-  canvas.addEventListener('touchend',    end);
-  canvas.addEventListener('touchcancel', end);
+  const touchEnd = e => {
+    if (mode !== 'touch' && mode !== 'handoff') return;
+    // A palm lifting must not end the stroke: only the stroke's own (stylus) touch does.
+    if ([...e.changedTouches].some(t => t.identifier === touchId || (mode === 'handoff' && isStylusTouch(t)))) finish();
+  };
+  canvas.addEventListener('touchend', touchEnd);
+  canvas.addEventListener('touchcancel', touchEnd);
+  canvas.addEventListener('contextmenu', e => e.preventDefault());
 }
 
 // Clone canvas to reset event listeners
@@ -114,11 +174,35 @@ function freshCanvas(id) {
 let ttsEnabled = true;
 let traceMode  = false;
 
-function speak(text) {
+// Setting only utterance.lang is not enough on iPad Safari: it can fall back to the
+// device's default (often English) voice, which mispronounces Vietnamese ("Bé" → "bớ").
+// So a voice of the requested language is chosen explicitly, preferring higher-quality ones.
+function pickVoice(lang) {
+  if (!window.speechSynthesis) return null;
+  const base = lang.slice(0, 2).toLowerCase();
+  const list = speechSynthesis.getVoices().filter(v => v.lang.replace('_', '-').toLowerCase().startsWith(base));
+  // iOS names enhanced voices plainly ("Linh"); the quality shows in voiceURI
+  // (e.g. com.apple.voice.enhanced.vi-VN.Linh), so check both.
+  const quality = v => /premium|enhanced|nâng cao/i.test(v.name + ' ' + v.voiceURI);
+  return list.find(v => /premium/i.test(v.name + ' ' + v.voiceURI))
+    || list.find(quality) || list.find(v => v.localService) || list[0] || null;
+}
+if (window.speechSynthesis) speechSynthesis.getVoices(); // voices load asynchronously; warm the list
+
+function speak(text, lang) {
   if (!ttsEnabled || !window.speechSynthesis) return;
   window.speechSynthesis.cancel();
+  lang = lang || (/^[a-zA-Z]$/.test(text) ? 'en-US' : 'vi-VN');
+  // Apple's Vietnamese voice can read a capitalised first letter as a letter name
+  // ("Bé" → "bờ" + tone = "bớ"). Vietnamese TTS needs no capitals, so speak lower case.
+  if (lang.startsWith('vi')) {
+    text = text.toLocaleLowerCase('vi');
+    if (window.LessonEngine) text = LessonEngine.ttsSpell(text); // works around "bé" → "bớ"
+  }
   const u = new SpeechSynthesisUtterance(text);
-  u.lang = /^[a-zA-Z]$/.test(text) ? 'en-US' : 'vi-VN';
+  u.lang = lang;
+  const voice = pickVoice(u.lang);
+  if (voice) u.voice = voice;
   u.rate = 0.8;
   window.speechSynthesis.speak(u);
 }
@@ -206,7 +290,7 @@ function startModule(name) {
     drawGrid(practiceCtx, canvas.clientWidth, canvas.clientHeight);
     drawTraceGhost(practiceCtx, canvas.clientWidth, canvas.clientHeight);
     updatePractice();
-    makeTouchHandlers(canvas,
+    makePenHandlers(canvas,
       (x, y) => { practicePrevX=x; practicePrevY=y; practiceCtx.beginPath(); practiceCtx.arc(x,y,1.5,0,Math.PI*2); practiceCtx.fillStyle='#1c1c1e'; practiceCtx.fill(); },
       (x, y) => { practiceCtx.beginPath(); practiceCtx.moveTo(practicePrevX,practicePrevY); practiceCtx.lineTo(x,y); practiceCtx.strokeStyle='#1c1c1e'; practiceCtx.lineWidth=3; practiceCtx.lineCap='round'; practiceCtx.lineJoin='round'; practiceCtx.stroke(); practicePrevX=x; practicePrevY=y; },
       () => {}
@@ -265,7 +349,7 @@ function initFreeDraw() {
     fdCtx = setupCanvas(canvas);
     fdCtx.fillStyle = 'white';
     fdCtx.fillRect(0, 0, canvas.clientWidth, canvas.clientHeight);
-    makeTouchHandlers(canvas,
+    makePenHandlers(canvas,
       (x, y) => { fdPrevX=x; fdPrevY=y; fdDot(x,y); },
       (x, y) => { fdLine(fdPrevX,fdPrevY,x,y); fdPrevX=x; fdPrevY=y; },
       () => {}
@@ -330,7 +414,7 @@ function initColoring() {
   requestAnimationFrame(() => {
     colCtx = setupCanvas(canvas);
     redrawShape();
-    makeTouchHandlers(canvas,
+    makePenHandlers(canvas,
       (x, y) => {
         if (colMode === 'fill') {
           floodFill(colCtx, Math.round(x), Math.round(y), colColor, canvas.clientWidth, canvas.clientHeight);
@@ -599,7 +683,7 @@ function startChallenge() {
   requestAnimationFrame(() => {
     chCtx = setupCanvas(canvas);
     drawGrid(chCtx, canvas.clientWidth, canvas.clientHeight);
-    makeTouchHandlers(canvas,
+    makePenHandlers(canvas,
       (x,y)=>{ chPrevX=x; chPrevY=y; chCtx.beginPath(); chCtx.arc(x,y,1.5,0,Math.PI*2); chCtx.fillStyle='#1c1c1e'; chCtx.fill(); },
       (x,y)=>{ chCtx.beginPath(); chCtx.moveTo(chPrevX,chPrevY); chCtx.lineTo(x,y); chCtx.strokeStyle='#1c1c1e'; chCtx.lineWidth=3; chCtx.lineCap='round'; chCtx.lineJoin='round'; chCtx.stroke(); chPrevX=x; chPrevY=y; },
       ()=>{}
@@ -689,7 +773,7 @@ function initDotGame() {
     dotCtx = setupCanvas(canvas);
     drawGrid(dotCtx, canvas.clientWidth, canvas.clientHeight);
     drawAllDots();
-    makeTouchHandlers(canvas,
+    makePenHandlers(canvas,
       (x,y) => dotTap(x,y),
       ()=>{}, ()=>{}
     );
@@ -887,6 +971,9 @@ function renderProgress() {
     <div class="prog-today">
       <div class="prog-today-title">📅 Hôm nay · ${todayTotal} hoạt động</div>
       ${[
+        ['📚 Học chữ',  td.hocchu||0],
+        ['🧮 Học toán', td.hoctoan||0],
+        ['🇬🇧 Tiếng Anh', td.hocanh||0],
         ['🔤 Chữ cái', td.letters||0],
         ['🔢 Số',       td.numbers||0],
         ['➕ Toán',     td.math||0],
@@ -928,10 +1015,34 @@ function selectPaletteColor(containerId, color) {
 // ════════════════════════════════════════════════════════
 //  PRAISE & TOAST
 // ════════════════════════════════════════════════════════
+// True while a recording or the device voice is still talking.
+function isSpeaking() {
+  return (typeof LessonAudio !== 'undefined' && LessonAudio.busy()) || !!(window.speechSynthesis && speechSynthesis.speaking);
+}
+
+// Resolves once nothing is talking any more (checked every 120 ms, at most `maxMs`).
+function waitSpeechEnd(maxMs = 10000) {
+  const start = Date.now();
+  return new Promise(resolve => {
+    const tick = () => (isSpeaking() && Date.now() - start < maxMs ? setTimeout(tick, 120) : resolve());
+    setTimeout(tick, 120);
+  });
+}
+
+// Shows the praise, then moves on only after the spoken sentence has finished, so
+// "7 cộng 1 bằng 8" is never cut off by the next exercise's prompt.
 function showPraise(cb) {
   const el = document.getElementById('praise');
   el.classList.add('show');
-  setTimeout(() => { el.classList.remove('show'); if (cb) cb(); }, 1400);
+  const started = Date.now();
+  const MIN_MS = 1400, MAX_MS = 9000;
+  const tick = () => {
+    const waited = Date.now() - started;
+    if (waited < MAX_MS && (waited < MIN_MS || isSpeaking())) { setTimeout(tick, 150); return; }
+    el.classList.remove('show');
+    if (cb) setTimeout(cb, 250); // a short breath before the next prompt
+  };
+  setTimeout(tick, MIN_MS);
 }
 
 function showToast(msg) {
@@ -972,7 +1083,7 @@ function initNotebook() {
     // Drawing layer starts fully transparent
     nbCtx.clearRect(0, 0, drawCanvas.clientWidth, drawCanvas.clientHeight);
 
-    makeTouchHandlers(drawCanvas,
+    makePenHandlers(drawCanvas,
       (x, y) => { nbPrevX=x; nbPrevY=y; nbDot(x, y); },
       (x, y) => { nbLine(nbPrevX, nbPrevY, x, y); nbPrevX=x; nbPrevY=y; },
       () => {}
@@ -1092,13 +1203,13 @@ function showCheckBadge(correct, predictedDigit, expectedDigit) {
   setTimeout(() => el.classList.remove('show'), 3000);
 }
 
-// Lazy-load TF.js from CDN then train/load model
+// Lazy-load the bundled TF.js (works offline) then train/load model
 function initDigitRecognizer() {
   if (digitReady || digitLoading) return;
   digitLoading = true;
   if (window.tf) { _buildOrLoadModel(); return; }
   const s = document.createElement('script');
-  s.src = 'https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.17.0/dist/tf.min.js';
+  s.src = 'lib/tf.min.js';
   s.onload  = () => _buildOrLoadModel();
   s.onerror = () => { digitLoading = false; };
   document.head.appendChild(s);
@@ -1274,4 +1385,9 @@ window.addEventListener('resize', () => {
   if (active.id === 'freedraw'  && fdCtx)       initFreeDraw();
   if (active.id === 'coloring'  && colCtx)      initColoring();
   if (active.id === 'notebook'  && nbCtx)       initNotebook();
+  // Letter exercises hold a sized canvas; rebuild it after rotation.
+  if (active.id === 'lesson-player' && lp && lp.idx < lp.exercises.length) {
+    if (currentExercise().type === 'letter') renderExercise();
+    else if (lp.relayout) lp.relayout(); // e.g. redraw matching lines after rotation
+  }
 });

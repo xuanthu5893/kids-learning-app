@@ -1,0 +1,75 @@
+{
+ "version": 1,
+ "packs": [
+  {
+   "id": "chu-co-ban",
+   "title": "Chữ cơ bản",
+   "subject": "chu",
+   "version": 3,
+   "file": "chu-co-ban.json"
+  },
+  {
+   "id": "toan-co-ban",
+   "title": "Toán cơ bản",
+   "subject": "toan",
+   "version": 5,
+   "file": "toan-co-ban.json"
+  },
+  {
+   "id": "lam-quen-so",
+   "title": "Làm quen với số",
+   "subject": "toan",
+   "version": 2,
+   "file": "lam-quen-so.json"
+  },
+  {
+   "id": "tap-dem",
+   "title": "Tập đếm",
+   "subject": "toan",
+   "version": 2,
+   "file": "tap-dem.json"
+  },
+  {
+   "id": "noi-so",
+   "title": "Nối số",
+   "subject": "toan",
+   "version": 3,
+   "file": "noi-so.json"
+  },
+  {
+   "id": "vao-lop-1",
+   "title": "Hành trang vào lớp 1",
+   "subject": "toan",
+   "version": 2,
+   "file": "vao-lop-1.json"
+  },
+  {
+   "id": "tu-duy",
+   "title": "Tư duy",
+   "subject": "toan",
+   "version": 2,
+   "file": "tu-duy.json"
+  },
+  {
+   "id": "tieng-anh-tu",
+   "title": "Từ mới quanh bé",
+   "subject": "anh",
+   "version": 2,
+   "file": "tieng-anh-tu.json"
+  },
+  {
+   "id": "tieng-anh-cau",
+   "title": "Câu đơn giản",
+   "subject": "anh",
+   "version": 2,
+   "file": "tieng-anh-cau.json"
+  },
+  {
+   "id": "tieng-anh-noi",
+   "title": "Trò chuyện cùng bạn thú",
+   "subject": "anh",
+   "version": 3,
+   "file": "tieng-anh-noi.json"
+  }
+ ]
+}

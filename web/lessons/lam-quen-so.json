@@ -1,0 +1,269 @@
+{
+ "id": "lam-quen-so",
+ "title": "Làm quen với số",
+ "subject": "toan",
+ "version": 2,
+ "lessons": [
+  {
+   "id": "nghe-so-10",
+   "title": "Nghe và chọn số 0–10",
+   "icon": "👂",
+   "exercises": [
+    {
+     "type": "listen",
+     "n": 8,
+     "choices": [
+      11,
+      8,
+      6,
+      7
+     ]
+    },
+    {
+     "type": "listen",
+     "n": 5,
+     "choices": [
+      4,
+      7,
+      6,
+      5
+     ]
+    },
+    {
+     "type": "listen",
+     "n": 3,
+     "choices": [
+      3,
+      4,
+      5,
+      0
+     ]
+    },
+    {
+     "type": "listen",
+     "n": 6,
+     "choices": [
+      8,
+      7,
+      6,
+      3
+     ]
+    },
+    {
+     "type": "listen",
+     "n": 8,
+     "choices": [
+      8,
+      6,
+      10,
+      9
+     ]
+    },
+    {
+     "type": "listen",
+     "n": 5,
+     "choices": [
+      5,
+      4,
+      6,
+      8
+     ]
+    },
+    {
+     "type": "listen",
+     "n": 3,
+     "choices": [
+      3,
+      4,
+      1,
+      6
+     ]
+    },
+    {
+     "type": "listen",
+     "n": 9,
+     "choices": [
+      9,
+      8,
+      12,
+      11
+     ]
+    },
+    {
+     "type": "listen",
+     "n": 3,
+     "choices": [
+      1,
+      4,
+      5,
+      3
+     ]
+    },
+    {
+     "type": "listen",
+     "n": 8,
+     "choices": [
+      5,
+      6,
+      9,
+      8
+     ]
+    },
+    {
+     "type": "listen",
+     "n": 1,
+     "choices": [
+      2,
+      0,
+      1,
+      4
+     ]
+    },
+    {
+     "type": "listen",
+     "n": 9,
+     "choices": [
+      7,
+      12,
+      10,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nghe-so-20",
+   "title": "Nghe và chọn số 11–20",
+   "icon": "🎧",
+   "exercises": [
+    {
+     "type": "listen",
+     "n": 13,
+     "choices": [
+      13,
+      10,
+      15,
+      11
+     ]
+    },
+    {
+     "type": "listen",
+     "n": 19,
+     "choices": [
+      20,
+      16,
+      18,
+      19
+     ]
+    },
+    {
+     "type": "listen",
+     "n": 12,
+     "choices": [
+      12,
+      10,
+      15,
+      14
+     ]
+    },
+    {
+     "type": "listen",
+     "n": 19,
+     "choices": [
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    {
+     "type": "listen",
+     "n": 11,
+     "choices": [
+      12,
+      11,
+      9,
+      14
+     ]
+    },
+    {
+     "type": "listen",
+     "n": 19,
+     "choices": [
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "type": "listen",
+     "n": 12,
+     "choices": [
+      15,
+      10,
+      12,
+      13
+     ]
+    },
+    {
+     "type": "listen",
+     "n": 11,
+     "choices": [
+      9,
+      13,
+      14,
+      11
+     ]
+    },
+    {
+     "type": "listen",
+     "n": 19,
+     "choices": [
+      17,
+      20,
+      19,
+      18
+     ]
+    },
+    {
+     "type": "listen",
+     "n": 11,
+     "choices": [
+      9,
+      14,
+      10,
+      11
+     ]
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "1": "audio/e584a9c1c3f49a9f.m4a",
+  "3": "audio/a169d552b7b45ff7.m4a",
+  "5": "audio/53b046f865a1e31a.m4a",
+  "6": "audio/33029bd038425b16.m4a",
+  "8": "audio/a0ffbc9e428259e6.m4a",
+  "9": "audio/63382a2167b6e434.m4a",
+  "11": "audio/77355e979817ea72.m4a",
+  "12": "audio/c4d9cb654b369fa5.m4a",
+  "13": "audio/fc38fad4b74f2875.m4a",
+  "19": "audio/33b738a3b48f2ebf.m4a",
+  "bé học chữ. bé giỏi lắm!": "audio/d3d3653890f77462.m4a",
+  "bé tìm số 1": "audio/7d69435b6f8fa710.m4a",
+  "bé tìm số 11": "audio/021c31aaf535fc9a.m4a",
+  "bé tìm số 12": "audio/30f608a4bfaa0a98.m4a",
+  "bé tìm số 13": "audio/9be75bea90abc34f.m4a",
+  "bé tìm số 19": "audio/d14cfa855be1e692.m4a",
+  "bé tìm số 3": "audio/2ab40a2fa1afbf55.m4a",
+  "bé tìm số 5": "audio/db1ff0d3a3111dce.m4a",
+  "bé tìm số 6": "audio/dff7ca103d4a0720.m4a",
+  "bé tìm số 8": "audio/63b9df8de2f48929.m4a",
+  "bé tìm số 9": "audio/d36016f83cb7a7a8.m4a",
+  "chưa đúng rồi, bé thử lại nhé": "audio/2605940a3b68ca86.m4a",
+  "hoàn thành! bé giỏi lắm!": "audio/ec99f5e1b1d1ea92.m4a",
+  "kéo chữ vào đây nhé": "audio/11c65191f8df85bd.m4a",
+  "kéo từ vào đây nhé": "audio/6b8d3c9170e2fc7c.m4a"
+ }
+}

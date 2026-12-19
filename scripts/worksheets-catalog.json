@@ -1,0 +1,159 @@
+{
+ "source": "Data hoc cho be",
+ "sections": [
+  {
+   "id": "tap-to-chu",
+   "subject": "chu",
+   "title": "Tập tô chữ",
+   "icon": "✏️",
+   "books": [
+    {
+     "id": "tap-to-chu-cai",
+     "title": "Bé tập tô chữ cái, chữ ghép",
+     "file": "TAP TO CHU CAI CHU GHEP.pdf"
+    }
+   ]
+  },
+  {
+   "id": "lam-quen-so",
+   "subject": "toan",
+   "title": "Làm quen với số",
+   "icon": "🔢",
+   "books": [
+    {
+     "id": "the-so",
+     "title": "Thẻ học số",
+     "file": "drive-download-20261219T053251Z-1-001/03. Học số Youtube Lets Learn English Now.pdf"
+    },
+    {
+     "id": "to-mau-so-0-9",
+     "title": "Tập tô, tô màu số 0–9",
+     "file": "drive-download-20261219T053251Z-1-001/tập tô tô màu số 0-9. VN. học liệu Youtube Lets Learn English Now.pdf"
+    },
+    {
+     "id": "to-mau-so-1-20",
+     "title": "Tập tô, tô màu số 1–20",
+     "file": "drive-download-20261219T053251Z-1-001/tập tô tô màu số 1-20. học liệu Youtube Lets Learn English Now.pdf"
+    },
+    {
+     "id": "lam-quen-so-1-10",
+     "title": "Làm quen số 1–10",
+     "file": "drive-download-20261219T053251Z-1-001/file TOÁN LÀM QUEN SỐ 1-10 TTH Youtube Lets Learn English Now.pdf"
+    },
+    {
+     "id": "dat-nan",
+     "title": "Học số với đất nặn",
+     "file": "drive-download-20261219T053251Z-1-001/04. Học toán với đất nặn Youtube Lets Learn English Now.pdf"
+    }
+   ]
+  },
+  {
+   "id": "noi-so",
+   "subject": "toan",
+   "title": "Nối số",
+   "icon": "🐰",
+   "books": [
+    {
+     "id": "noi-so-thu-tu",
+     "title": "Nối số thứ tự",
+     "file": "nối số thứ tự.pdf"
+    },
+    {
+     "id": "noi-so-tong-hop",
+     "title": "Nối số tổng hợp",
+     "file": "drive-download-20261219T053251Z-1-001/nối số tổng hợp youtube Lets Learn English Now.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cong-tru",
+   "subject": "toan",
+   "title": "Tách gộp, cộng trừ",
+   "icon": "➕",
+   "books": [
+    {
+     "id": "tach-gop",
+     "title": "Tách gộp số",
+     "file": "Tách gộp số lớp 1 bản 2.pdf"
+    },
+    {
+     "id": "cong-truc-so",
+     "title": "Cộng trên trục số",
+     "file": "drive-download-20261219T053251Z-1-001/toán cho bé BT 2 Youtube Lets Learn English Now.pdf"
+    },
+    {
+     "id": "cong-hinh",
+     "title": "Cộng bằng hình",
+     "file": "drive-download-20261219T053251Z-1-001/toán cho bé BT3 Youtube Lets Learn English Now.pdf"
+    },
+    {
+     "id": "bt-vao-lop-1",
+     "title": "Bài tập chuẩn bị vào lớp 1",
+     "file": "drive-download-20261219T053251Z-1-001/BÀI-TẬP-TOÁN-DÀNH-CHO-HỌC-SINH-CHUẨN-BỊ-VÀO-1 Youtube Lets Learn English Now.pdf"
+    },
+    {
+     "id": "cong-tru-tieng-anh",
+     "title": "Phép cộng, trừ (tiếng Anh)",
+     "file": "drive-download-20261219T053251Z-1-001/34 phép cộng Youtube Lets Learn English Now.pdf",
+     "cropBox": true
+    }
+   ]
+  },
+  {
+   "id": "sach-toan",
+   "subject": "toan",
+   "title": "Sách toán tiền tiểu học",
+   "icon": "📘",
+   "books": [
+    {
+     "id": "tth-cac-so",
+     "title": "Các số 0–5 (Toán TTH mẫu)",
+     "file": "TOAN TTH - MAU.pdf"
+    },
+    {
+     "id": "be-vui-hoc-toan",
+     "title": "Bé vui học toán – quyển 1",
+     "file": "1-TOÁN tiền tiểu học quyển 1.pdf"
+    },
+    {
+     "id": "tth-lam-quen-toan",
+     "title": "Bé học toán – làm quen với toán",
+     "file": "drive-download-20261219T053251Z-1-001/TTH LÀM QUEN VỚI TOÁN Youtube Lets Learn English Now.pdf"
+    },
+    {
+     "id": "tth-con-so",
+     "title": "Làm quen với những con số",
+     "file": "drive-download-20261219T053251Z-1-001/TOAN TIEN TIEU HOC Youtube Lets Learn English Now.pdf"
+    },
+    {
+     "id": "tth-hinh",
+     "title": "Toán tiền tiểu học – hình và số",
+     "file": "drive-download-20261219T053251Z-1-001/TOAN TIỀN TIỂU HỌC Youtube Lets Learn English Now.pdf"
+    }
+   ]
+  },
+  {
+   "id": "tu-duy",
+   "subject": "toan",
+   "title": "Tư duy",
+   "icon": "🧠",
+   "books": [
+    {
+     "id": "nao-trai-phai",
+     "title": "Cân bằng não phải – não trái",
+     "file": "Cân bằng Não phải - Não trái.pdf"
+    },
+    {
+     "id": "tang-cuong-tri-nao",
+     "title": "Bài tập tăng cường trí não",
+     "file": "file in bài tập tăng cường trí não.pdf"
+    },
+    {
+     "id": "tu-duy-lop-1",
+     "title": "Tư duy hình, quy luật",
+     "file": "Lop1.pdf"
+    }
+   ]
+  }
+ ]
+}

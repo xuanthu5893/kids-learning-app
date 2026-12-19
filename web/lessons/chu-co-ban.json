@@ -1,0 +1,530 @@
+{
+ "id": "chu-co-ban",
+ "title": "Chữ cơ bản",
+ "subject": "chu",
+ "version": 3,
+ "lessons": [
+  {
+   "id": "nguyen-am",
+   "title": "Âm đơn: nguyên âm",
+   "icon": "🅰️",
+   "exercises": [
+    {
+     "type": "letter",
+     "letter": "a",
+     "say": "a"
+    },
+    {
+     "type": "letter",
+     "letter": "ă",
+     "say": "á"
+    },
+    {
+     "type": "letter",
+     "letter": "â",
+     "say": "ớ"
+    },
+    {
+     "type": "letter",
+     "letter": "e",
+     "say": "e"
+    },
+    {
+     "type": "letter",
+     "letter": "ê",
+     "say": "ê"
+    },
+    {
+     "type": "letter",
+     "letter": "i",
+     "say": "i"
+    },
+    {
+     "type": "letter",
+     "letter": "o",
+     "say": "o"
+    },
+    {
+     "type": "letter",
+     "letter": "ô",
+     "say": "ô"
+    },
+    {
+     "type": "letter",
+     "letter": "ơ",
+     "say": "ơ"
+    },
+    {
+     "type": "letter",
+     "letter": "u",
+     "say": "u"
+    },
+    {
+     "type": "letter",
+     "letter": "ư",
+     "say": "ư"
+    },
+    {
+     "type": "letter",
+     "letter": "y",
+     "say": "i dài"
+    }
+   ]
+  },
+  {
+   "id": "phu-am",
+   "title": "Âm đơn: phụ âm",
+   "icon": "🔤",
+   "exercises": [
+    {
+     "type": "letter",
+     "letter": "b",
+     "say": "bờ"
+    },
+    {
+     "type": "letter",
+     "letter": "c",
+     "say": "cờ"
+    },
+    {
+     "type": "letter",
+     "letter": "d",
+     "say": "dờ"
+    },
+    {
+     "type": "letter",
+     "letter": "đ",
+     "say": "đờ"
+    },
+    {
+     "type": "letter",
+     "letter": "g",
+     "say": "gờ"
+    },
+    {
+     "type": "letter",
+     "letter": "h",
+     "say": "hờ"
+    },
+    {
+     "type": "letter",
+     "letter": "k",
+     "say": "ca"
+    },
+    {
+     "type": "letter",
+     "letter": "l",
+     "say": "lờ"
+    },
+    {
+     "type": "letter",
+     "letter": "m",
+     "say": "mờ"
+    },
+    {
+     "type": "letter",
+     "letter": "n",
+     "say": "nờ"
+    },
+    {
+     "type": "letter",
+     "letter": "p",
+     "say": "pờ"
+    },
+    {
+     "type": "letter",
+     "letter": "q",
+     "say": "quờ"
+    },
+    {
+     "type": "letter",
+     "letter": "r",
+     "say": "rờ"
+    },
+    {
+     "type": "letter",
+     "letter": "s",
+     "say": "sờ"
+    },
+    {
+     "type": "letter",
+     "letter": "t",
+     "say": "tờ"
+    },
+    {
+     "type": "letter",
+     "letter": "v",
+     "say": "vờ"
+    },
+    {
+     "type": "letter",
+     "letter": "x",
+     "say": "xờ"
+    }
+   ]
+  },
+  {
+   "id": "am-ghep",
+   "title": "Âm ghép",
+   "icon": "🧩",
+   "exercises": [
+    {
+     "type": "letter",
+     "letter": "ch",
+     "say": "chờ"
+    },
+    {
+     "type": "letter",
+     "letter": "nh",
+     "say": "nhờ"
+    },
+    {
+     "type": "letter",
+     "letter": "ng",
+     "say": "ngờ"
+    },
+    {
+     "type": "letter",
+     "letter": "th",
+     "say": "thờ"
+    },
+    {
+     "type": "letter",
+     "letter": "kh",
+     "say": "khờ"
+    },
+    {
+     "type": "letter",
+     "letter": "ph",
+     "say": "phờ"
+    },
+    {
+     "type": "letter",
+     "letter": "tr",
+     "say": "trờ"
+    },
+    {
+     "type": "letter",
+     "letter": "gi",
+     "say": "giờ"
+    },
+    {
+     "type": "letter",
+     "letter": "gh",
+     "say": "gờ kép"
+    },
+    {
+     "type": "letter",
+     "letter": "ngh",
+     "say": "ngờ kép"
+    }
+   ]
+  },
+  {
+   "id": "ghep-tieng",
+   "title": "Ghép tiếng",
+   "icon": "🐟",
+   "exercises": [
+    {
+     "type": "word",
+     "word": "bà",
+     "parts": [
+      "b",
+      "à"
+     ],
+     "extra": [
+      "m"
+     ],
+     "emoji": "👵"
+    },
+    {
+     "type": "word",
+     "word": "cá",
+     "parts": [
+      "c",
+      "á"
+     ],
+     "extra": [
+      "g"
+     ],
+     "emoji": "🐟"
+    },
+    {
+     "type": "word",
+     "word": "bò",
+     "parts": [
+      "b",
+      "ò"
+     ],
+     "extra": [
+      "d"
+     ],
+     "emoji": "🐄"
+    },
+    {
+     "type": "word",
+     "word": "gà",
+     "parts": [
+      "g",
+      "à"
+     ],
+     "extra": [
+      "h"
+     ],
+     "emoji": "🐔"
+    },
+    {
+     "type": "word",
+     "word": "hổ",
+     "parts": [
+      "h",
+      "ổ"
+     ],
+     "extra": [
+      "l"
+     ],
+     "emoji": "🐯"
+    },
+    {
+     "type": "word",
+     "word": "dê",
+     "parts": [
+      "d",
+      "ê"
+     ],
+     "extra": [
+      "b"
+     ],
+     "emoji": "🐐"
+    },
+    {
+     "type": "word",
+     "word": "nhà",
+     "parts": [
+      "nh",
+      "à"
+     ],
+     "extra": [
+      "ng"
+     ],
+     "emoji": "🏠"
+    }
+   ]
+  },
+  {
+   "id": "ghep-tu",
+   "title": "Ghép từ",
+   "icon": "🍊",
+   "exercises": [
+    {
+     "type": "word",
+     "word": "quả cam",
+     "parts": [
+      "quả",
+      "cam"
+     ],
+     "extra": [
+      "cá"
+     ],
+     "emoji": "🍊"
+    },
+    {
+     "type": "word",
+     "word": "con mèo",
+     "parts": [
+      "con",
+      "mèo"
+     ],
+     "extra": [
+      "bò"
+     ],
+     "emoji": "🐱"
+    },
+    {
+     "type": "word",
+     "word": "bông hoa",
+     "parts": [
+      "bông",
+      "hoa"
+     ],
+     "extra": [
+      "nhà"
+     ],
+     "emoji": "🌸"
+    },
+    {
+     "type": "word",
+     "word": "ô tô",
+     "parts": [
+      "ô",
+      "tô"
+     ],
+     "extra": [
+      "bà"
+     ],
+     "emoji": "🚗"
+    },
+    {
+     "type": "word",
+     "word": "cái ô",
+     "parts": [
+      "cái",
+      "ô"
+     ],
+     "extra": [
+      "gà"
+     ],
+     "emoji": "☂️"
+    },
+    {
+     "type": "word",
+     "word": "quả táo",
+     "parts": [
+      "quả",
+      "táo"
+     ],
+     "extra": [
+      "mèo"
+     ],
+     "emoji": "🍎"
+    }
+   ]
+  },
+  {
+   "id": "ghep-cau",
+   "title": "Ghép câu",
+   "icon": "💬",
+   "exercises": [
+    {
+     "type": "sentence",
+     "words": [
+      "Bé",
+      "đi",
+      "học"
+     ],
+     "emoji": "🎒"
+    },
+    {
+     "type": "sentence",
+     "words": [
+      "Mẹ",
+      "nấu",
+      "cơm"
+     ],
+     "emoji": "🍚"
+    },
+    {
+     "type": "sentence",
+     "words": [
+      "Bố",
+      "đọc",
+      "báo"
+     ],
+     "emoji": "📰"
+    },
+    {
+     "type": "sentence",
+     "words": [
+      "Bé",
+      "yêu",
+      "mẹ"
+     ],
+     "emoji": "❤️"
+    },
+    {
+     "type": "sentence",
+     "words": [
+      "Con",
+      "mèo",
+      "kêu",
+      "meo",
+      "meo"
+     ],
+     "emoji": "🐱"
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "bé học chữ. bé giỏi lắm!": "audio/d3d3653890f77462.m4a",
+  "bé kéo chữ để ghép thành: bà, rồi bấm kiểm tra nhé": "audio/cd2279085df5990a.m4a",
+  "bé kéo chữ để ghép thành: bò, rồi bấm kiểm tra nhé": "audio/73f128a3c3fc6120.m4a",
+  "bé kéo chữ để ghép thành: bông hoa, rồi bấm kiểm tra nhé": "audio/55c618c45c38829a.m4a",
+  "bé kéo chữ để ghép thành: con mèo, rồi bấm kiểm tra nhé": "audio/5aaf7db64f331f3a.m4a",
+  "bé kéo chữ để ghép thành: cá, rồi bấm kiểm tra nhé": "audio/9a463776bbf88e48.m4a",
+  "bé kéo chữ để ghép thành: cái ô, rồi bấm kiểm tra nhé": "audio/9d5c1ddfe95df26a.m4a",
+  "bé kéo chữ để ghép thành: dê, rồi bấm kiểm tra nhé": "audio/2ccc13e30d0ca02a.m4a",
+  "bé kéo chữ để ghép thành: gà, rồi bấm kiểm tra nhé": "audio/7130577af487bf97.m4a",
+  "bé kéo chữ để ghép thành: hổ, rồi bấm kiểm tra nhé": "audio/b810b5418d3f3732.m4a",
+  "bé kéo chữ để ghép thành: nhà, rồi bấm kiểm tra nhé": "audio/8175260b3b4e2257.m4a",
+  "bé kéo chữ để ghép thành: quả cam, rồi bấm kiểm tra nhé": "audio/745691162461badc.m4a",
+  "bé kéo chữ để ghép thành: quả táo, rồi bấm kiểm tra nhé": "audio/b9a3544b0f703384.m4a",
+  "bé kéo chữ để ghép thành: ô tô, rồi bấm kiểm tra nhé": "audio/e5ff75a8959aecb9.m4a",
+  "bé kéo các từ để ghép thành câu: bé yêu mẹ, rồi bấm kiểm tra nhé": "audio/cd34da5fec9e4d43.m4a",
+  "bé kéo các từ để ghép thành câu: bé đi học, rồi bấm kiểm tra nhé": "audio/c86b3b2aaac7c87b.m4a",
+  "bé kéo các từ để ghép thành câu: bố đọc báo, rồi bấm kiểm tra nhé": "audio/c88ed2194ab5da2b.m4a",
+  "bé kéo các từ để ghép thành câu: con mèo kêu meo meo, rồi bấm kiểm tra nhé": "audio/f62c70db8e688ab6.m4a",
+  "bé kéo các từ để ghép thành câu: mẹ nấu cơm, rồi bấm kiểm tra nhé": "audio/42c4b3dcd7fba437.m4a",
+  "bé yêu mẹ": "audio/e3a5d66aaa9a5e4b.m4a",
+  "bé đi học": "audio/c190ea9a1d702f30.m4a",
+  "bố đọc báo": "audio/baee40e819306cfc.m4a",
+  "chưa đúng rồi, bé thử lại nhé": "audio/2605940a3b68ca86.m4a",
+  "con mèo kêu meo meo": "audio/39673086dc355ac2.m4a",
+  "hoàn thành! bé giỏi lắm!": "audio/ec99f5e1b1d1ea92.m4a",
+  "kéo chữ vào đây nhé": "audio/11c65191f8df85bd.m4a",
+  "kéo từ vào đây nhé": "audio/6b8d3c9170e2fc7c.m4a",
+  "mẹ nấu cơm": "audio/2fa7a2aa4b280246.m4a",
+  "a": "audio/a473eea3b11b7cf1.m4a",
+  "bà": "audio/38be02cebe645c23.m4a",
+  "bò": "audio/a34c7832084decab.m4a",
+  "bông hoa": "audio/8a5489cc700a909a.m4a",
+  "bờ": "audio/9064f674bfc00d42.m4a",
+  "ca": "audio/c448895d30ddee7a.m4a",
+  "chờ": "audio/67d3d5517b2b58bd.m4a",
+  "con mèo": "audio/a0974a905f77b347.m4a",
+  "cá": "audio/9733a37df8fcaad5.m4a",
+  "cái ô": "audio/af16219d865129d4.m4a",
+  "cờ": "audio/7231ec29f81219d0.m4a",
+  "dê": "audio/39a2639a7b17c6a0.m4a",
+  "dờ": "audio/8d98ac9bf06884c6.m4a",
+  "e": "audio/0e70086f95c676ce.m4a",
+  "giờ": "audio/648724c1a128b28d.m4a",
+  "gà": "audio/8c3cc0c89c5ce771.m4a",
+  "gờ": "audio/48b2dd463d409814.m4a",
+  "gờ kép": "audio/c78e082435a55a37.m4a",
+  "hổ": "audio/1f05dd3a67b9f33c.m4a",
+  "hờ": "audio/7f49badfe8ae3898.m4a",
+  "i": "audio/a4916278cff3df46.m4a",
+  "i dài": "audio/8267db6e00631b6d.m4a",
+  "khờ": "audio/d053d5bd8a9dca54.m4a",
+  "lờ": "audio/5267538a979a8766.m4a",
+  "mờ": "audio/9c20d80d8d9c307d.m4a",
+  "ngờ": "audio/0b8d415eedd41d1a.m4a",
+  "ngờ kép": "audio/ee8a8fb5fd75ed1e.m4a",
+  "nhà": "audio/211061bef5054c64.m4a",
+  "nhờ": "audio/b479784f1d83211d.m4a",
+  "nờ": "audio/56802b351c4fdb25.m4a",
+  "o": "audio/c142da021a3c6567.m4a",
+  "phờ": "audio/a2672cc3b299a763.m4a",
+  "pờ": "audio/c3e4f7116aab90b2.m4a",
+  "quả cam": "audio/787ed3431efa39fd.m4a",
+  "quả táo": "audio/eab4d613dcd9b66a.m4a",
+  "quờ": "audio/87469c84919ce71c.m4a",
+  "rờ": "audio/d2cf422a287dbda1.m4a",
+  "sờ": "audio/63e770b1567fec71.m4a",
+  "thờ": "audio/4cc0f986b6064201.m4a",
+  "trờ": "audio/af488dd54a28eddf.m4a",
+  "tờ": "audio/a575479022b67369.m4a",
+  "u": "audio/58917217558e240d.m4a",
+  "vờ": "audio/ea0302b1874d670e.m4a",
+  "xờ": "audio/6f2a303a9c895919.m4a",
+  "á": "audio/1b0adaee2b8322bc.m4a",
+  "ê": "audio/eaada18c25ef909e.m4a",
+  "ô": "audio/950b3ea1fd732d88.m4a",
+  "ô tô": "audio/448e22a9569ee887.m4a",
+  "đờ": "audio/3e1ca31816d159ea.m4a",
+  "ơ": "audio/1ed2a8fa378cb183.m4a",
+  "ư": "audio/1d16d2a3e69b1877.m4a",
+  "ớ": "audio/e025652106b3246f.m4a"
+ }
+}

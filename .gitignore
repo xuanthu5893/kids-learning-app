@@ -96,3 +96,7 @@ external/
 
 # Git worktrees (local development only)
 worktrees/
+
+# Raw learning materials (large PDFs, kept local only)
+/Data hoc cho be/
+/web/tailieu/
