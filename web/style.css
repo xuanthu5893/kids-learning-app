@@ -1272,3 +1272,37 @@ button.ws-bond-n.correct { border-style: solid; }
 .en-status { font-size: 15px; font-weight: 700; color: var(--ink-soft); text-align: center; min-height: 20px; }
 .en-chat.busy .en-chips, .en-chat.busy .en-mic { opacity: .45; pointer-events: none; }
 @media (prefers-reduced-motion: reduce) { .en-chip.hint, .en-mic.on { animation: none; } }
+
+/* ── READING PRACTICE (tập đọc) ── */
+.rd-count { font-size: 18px; color: var(--ink-soft); margin-left: var(--s-1); }
+.rd-body { justify-content: center; }
+.rd-text {
+  display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: var(--s-2) var(--s-3);
+  max-width: 100%; flex: 1; align-content: center;
+}
+.rd-word {
+  font-family: 'Baloo 2', -apple-system, sans-serif; font-size: 64px; font-weight: 800; line-height: 1.15;
+  padding: 2px var(--s-3); border-radius: var(--r-sm); border: 4px solid transparent; cursor: pointer;
+  background: none; color: #B4B1C9; -webkit-tap-highlight-color: transparent;
+  transition: background-color .2s, color .2s, border-color .2s;
+}
+.rd-text.single .rd-word { font-size: 120px; }
+.rd-word.current { color: var(--chu-deep); background: #FFF3C4; border-color: #F5B700; }
+.rd-word.ok { color: var(--good); background: var(--good-soft); }
+.rd-word.near { color: #A16207; background: #FEF3C7; }
+.rd-word.skip { color: #9CA3AF; text-decoration: line-through; }
+.rd-status { font-size: 20px; font-weight: 700; color: var(--ink-soft); text-align: center; min-height: 28px; }
+.rd-controls { display: flex; align-items: center; justify-content: center; gap: var(--s-4); width: 100%; }
+.rd-controls .nav-btn { flex: 0 1 260px; }
+.rd-mic { flex-shrink: 0; }
+.read-card.today { border-color: #F5B700; }
+.rd-field { display: flex; align-items: center; gap: var(--s-2); font-weight: 700; color: var(--ink); }
+.rd-field input { font: inherit; font-size: 17px; padding: 6px 10px; border: 2px solid var(--line); border-radius: 12px; }
+.rd-input {
+  width: 100%; font-family: inherit; font-size: 20px; line-height: 1.4; padding: var(--s-2);
+  border: 2px solid var(--line); border-radius: var(--r-sm); resize: vertical;
+}
+.stt-lang { display: flex; flex-direction: column; gap: var(--s-1); padding-top: var(--s-2); border-top: 2px solid var(--line); }
+.stt-lang-h { font-size: 16px; font-weight: 800; color: var(--ink); }
+@media (max-width: 900px) { .rd-word { font-size: 48px; } .rd-text.single .rd-word { font-size: 96px; } }
+@media (prefers-reduced-motion: reduce) { .rd-word { transition: none; } }

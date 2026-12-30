@@ -1,8 +1,9 @@
-Offline speech recognition engine and English model, copied unchanged from tinyasr:
+Offline speech recognition engine and the English and Vietnamese models, copied unchanged from tinyasr:
   https://github.com/dkaraush/tinyasr  (commit c2e03f26442ab2e4b9e14c3919a85eede2f86d84)
 
   tinyasr.wasm         web/tinyasr.wasm           (single-thread WebAssembly build, SIMD128)
   en-ru-uk.tzf.gz      models/en-ru-uk.tzf.gz     (English / Russian / Ukrainian model; the app uses English)
+  vi.tzf.gz            models/vi.tzf.gz           (Vietnamese model)
   silero_vad.onnx.gz   models/silero_vad.onnx.gz  (Silero VAD, MIT)
 
 License: Apache License 2.0, see LICENSE in this folder. Models were trained primarily on

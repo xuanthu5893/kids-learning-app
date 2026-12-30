@@ -1,26 +1,32 @@
 // ════════════════════════════════════════════════════════
-//  LOCAL SPEECH-TO-TEXT — English speech recognition that runs on the iPad itself
-//  (tinyasr in stt-worker.js). A parent downloads the engine and model once (~36 MB,
-//  kept in IndexedDB by OfflineFiles); after that the child's voice is recognised
-//  without a network, and the audio never leaves the device.
+//  LOCAL SPEECH-TO-TEXT — English and Vietnamese speech recognition that runs on the
+//  iPad itself (tinyasr in stt-worker.js). A parent downloads the engine and a language's
+//  model once (~36 MB each, kept in IndexedDB by OfflineFiles); after that the child's
+//  voice is recognised without a network, and the audio never leaves the device.
+//  One model is loaded at a time: switching language restarts the worker.
 //
 //  LocalStt.listen() opens the microphone, streams the words heard so far to onText,
 //  and ends by itself once the child stops talking (or on finish()), calling onDone
 //  with the final text.
 // ════════════════════════════════════════════════════════
 const LocalStt = (() => {
-  const FILES = [
+  // Engine and voice detector first, then the language's model (the order engine() reads them).
+  const COMMON = [
     { path: 'stt/tinyasr.wasm', mb: 0.9 },
     { path: 'stt/silero_vad.onnx.gz', mb: 1.9 },
-    { path: 'stt/en-ru-uk.tzf.gz', mb: 33.4 },
   ];
-  const TOTAL_MB = FILES.reduce((s, f) => s + f.mb, 0);
+  const MODELS = {
+    en: { path: 'stt/en-ru-uk.tzf.gz', mb: 33.4 },
+    vi: { path: 'stt/vi.tzf.gz', mb: 36.8 },
+  };
+  const filesFor = lang => COMMON.concat(MODELS[lang]);
+  const totalMb = lang => filesFor(lang).reduce((s, f) => s + f.mb, 0);
   const QUIET_MS = 1300;   // after words were heard, this much without new ones ends the turn
   const NOTHING_MS = 7000; // no words at all by then: stop listening
   const MAX_MS = 12000;    // a turn never runs longer
 
-  let installed = false;
-  let worker = null, enginePromise = null;
+  const installed = { en: false, vi: false };
+  let worker = null, enginePromise = null, engineLang = null;
   let current = null; // the listening turn, if any
   let turnCount = 0;
 
@@ -29,14 +35,18 @@ const LocalStt = (() => {
     window.AudioWorkletNode && window.Worker && typeof DecompressionStream === 'function' && typeof WebAssembly === 'object');
 
   async function check() {
-    try { installed = (await OfflineFiles.countStored(FILES.map(f => f.path))) === FILES.length; } catch (_) { installed = false; }
+    for (const lang of Object.keys(MODELS)) {
+      const files = filesFor(lang).map(f => f.path);
+      try { installed[lang] = (await OfflineFiles.countStored(files)) === files.length; } catch (_) { installed[lang] = false; }
+    }
     return installed;
   }
 
-  // Downloads the files not stored yet. onProgress(fraction 0..1).
-  async function install(onProgress) {
+  // Downloads a language's files not stored yet. onProgress(fraction 0..1).
+  async function install(lang, onProgress) {
+    const TOTAL_MB = totalMb(lang);
     let doneMb = 0;
-    for (const f of FILES) {
+    for (const f of filesFor(lang)) {
       if (await OfflineFiles.get(f.path)) { doneMb += f.mb; continue; }
       const res = await fetch(f.path, { cache: 'no-store' });
       if (!res.ok) throw new Error(f.path + ': HTTP ' + res.status);
@@ -57,11 +67,14 @@ const LocalStt = (() => {
     return check();
   }
 
-  // Starts the worker and loads the model once (about a second on an iPad).
-  function engine() {
-    if (enginePromise) return enginePromise;
+  // Starts the worker with the language's model (about a second on an iPad); kept until
+  // another language is needed.
+  function engine(lang) {
+    if (enginePromise && engineLang === lang) return enginePromise;
+    if (worker) { worker.terminate(); worker = null; }
+    engineLang = lang;
     enginePromise = (async () => {
-      const [wasm, vad, model] = await Promise.all(FILES.map(async f => {
+      const [wasm, vad, model] = await Promise.all(filesFor(lang).map(async f => {
         const blob = await OfflineFiles.get(f.path);
         if (!blob) throw new Error('missing ' + f.path);
         return blob.arrayBuffer();
@@ -82,6 +95,7 @@ const LocalStt = (() => {
       if (worker) worker.terminate();
       worker = null;
       enginePromise = null; // a later tap tries again
+      engineLang = null;
     });
     return enginePromise;
   }
@@ -97,7 +111,8 @@ registerProcessor("stt-16k",P)`;
 
   const wordsText = ws => ws.map(w => w.text).join(' ');
 
-  // One listening turn. opts: { hints, onText(text), onDone(text), onError(message) }.
+  // One listening turn. opts: { lang ('en' | 'vi', default 'en'), hints, onText(text), onDone(text),
+  // onError(message), quietMs, nothingMs, maxMs } (0 turns that limit off).
   // Returns { finish(), cancel() }: finish ends the turn now and keeps what was heard.
   function listen(opts) {
     if (current) current.cancel();
@@ -107,6 +122,8 @@ registerProcessor("stt-16k",P)`;
     let stream = null, timer = null, ended = false, stopping = false, live = false;
     let committed = [], partial = [], lastText = '', lastChange = 0;
     const started = performance.now();
+    const lang = opts.lang || 'en';
+    const quietMs = opts.quietMs ?? QUIET_MS, nothingMs = opts.nothingMs ?? NOTHING_MS, maxMs = opts.maxMs ?? MAX_MS;
 
     const closeMic = () => {
       clearInterval(timer);
@@ -163,7 +180,7 @@ registerProcessor("stt-16k",P)`;
 
     (async () => {
       try {
-        await engine();
+        await engine(lang);
         if (ended) return;
         stream = await navigator.mediaDevices.getUserMedia({
           audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false },
@@ -173,7 +190,7 @@ registerProcessor("stt-16k",P)`;
         await ctx.audioWorklet.addModule(url);
         URL.revokeObjectURL(url);
         if (ended) return closeMic();
-        worker.postMessage({ type: 'start', id: turn.id, hints: opts.hints || '' });
+        worker.postMessage({ type: 'start', id: turn.id, lang, hints: opts.hints || '' });
         live = true;
         const node = new AudioWorkletNode(ctx, 'stt-16k');
         node.port.onmessage = e => {
@@ -186,7 +203,8 @@ registerProcessor("stt-16k",P)`;
         if (opts.onText) opts.onText('');
         timer = setInterval(() => {
           const now = performance.now();
-          if ((lastText && now - lastChange > QUIET_MS) || (!lastText && now - started > NOTHING_MS) || now - started > MAX_MS) {
+          if ((quietMs && lastText && now - lastChange > quietMs) || (nothingMs && !lastText && now - started > nothingMs) ||
+            (maxMs && now - started > maxMs)) {
             turn.finish();
           }
         }, 200);
@@ -204,9 +222,9 @@ registerProcessor("stt-16k",P)`;
     check,
     install,
     listen,
-    usable: () => installed && supported(),
-    isInstalled: () => installed,
-    sizeMb: () => Math.round(TOTAL_MB),
+    usable: (lang = 'en') => installed[lang] && supported(),
+    isInstalled: (lang = 'en') => installed[lang],
+    sizeMb: lang => Math.round(totalMb(lang)),
   };
 })();
 

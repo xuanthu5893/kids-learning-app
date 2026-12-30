@@ -23,7 +23,7 @@
     <div class="home-brand">
       <img class="home-logo" src="icons/icon-192.png" alt="">
       <div>
-        <div class="home-eyebrow">Bé Học &amp; Vẽ <span class="home-version">v1.12.0</span></div>
+        <div class="home-eyebrow">Bé Học &amp; Vẽ <span class="home-version">v1.13.0</span></div>
         <div class="home-title">Chào bé! 👋</div>
       </div>
     </div>
@@ -397,6 +397,23 @@
 </div>
 
 <!-- ══ MATH TEST: TAKE + RESULT (child) ══ -->
+<div id="reading" class="screen" data-subject="chu">
+  <div class="screen-header">
+    <button class="back-btn" onclick="exitReading()">‹ Thoát</button>
+    <div class="screen-title">📖 Tập đọc <span class="rd-count" id="rd-count"></span></div>
+    <button class="toggle-btn" onclick="sayReadingLine()" aria-label="Nghe đọc mẫu">🔊</button>
+  </div>
+  <div class="lp-body rd-body">
+    <div class="rd-text" id="rd-text-show"></div>
+    <div class="rd-status" id="rd-status"></div>
+    <div class="rd-controls">
+      <button class="en-mic rd-mic" id="rd-mic" onclick="toggleReadingMic()" aria-label="Bấm để đọc">🎤</button>
+      <button class="nav-btn btn-next-blue rd-ok" id="rd-ok" onclick="markReadingWord('ok')" hidden>✅ Đọc đúng</button>
+      <button class="nav-btn btn-prev rd-skip" onclick="markReadingWord('skip')">⏭ Bỏ qua chữ này</button>
+    </div>
+  </div>
+</div>
+
 <div id="quiz" class="screen" data-subject="toan">
   <div class="screen-header">
     <button class="back-btn" onclick="exitQuiz()">‹ Thoát</button>
@@ -428,12 +445,40 @@
       <div id="quiz-admin"></div>
     </div>
     <div class="parent-card">
-      <div class="parent-h">🎤 Nghe bé nói tiếng Anh</div>
-      <div class="parent-note">Tải một lần để bé nói chuyện với các bạn thú trong <b>Tiếng Anh → Nói chuyện</b> mà không cần mạng. Máy nghe ngay trên iPad, giọng của bé không gửi đi đâu.</div>
-      <div class="sync-status" id="stt-status"></div>
+      <div class="parent-h">📖 Bài tập đọc</div>
+      <div class="parent-note">Mỗi dòng là một từ hoặc một câu. Bé đọc trong <b>Học chữ → Tập đọc</b>: máy nghe bé đọc, đọc đúng chữ nào thì chữ đó sáng lên và chuyển sang chữ tiếp theo.</div>
+      <label class="rd-field"><span>Ngày</span><input type="date" id="rd-date"></label>
+      <textarea id="rd-text" class="rd-input" rows="5" placeholder="bé&#10;con mèo&#10;Bé đi học."></textarea>
       <div class="stt-actions">
-        <button class="nav-btn btn-next-blue" id="stt-install" onclick="installStt()">⬇️ Tải bộ nghe giọng nói</button>
-        <button class="nav-btn btn-prev" id="stt-test" onclick="testStt()" hidden>🎤 Thử nói</button>
+        <button class="nav-btn btn-next-blue" id="rd-save" onclick="saveReadingForm()">💾 Lưu bài đọc</button>
+        <button class="nav-btn btn-prev" onclick="resetReadingForm()">Xoá ô nhập</button>
+      </div>
+      <div class="sync-status" id="rd-msg"></div>
+      <label class="parent-toggle">
+        <input type="checkbox" id="rd-easy" onchange="onReadingEasyChange(this)">
+        <span>Chấm dễ: chấp nhận chữ đọc gần đúng (sai dấu hoặc sai phụ âm đầu)</span>
+      </label>
+      <div class="parent-note">Máy đôi khi nghe nhầm một tiếng đứng riêng (ví dụ "bà" thành "mà"), nên chấm dễ được bật sẵn. Chữ gần đúng hiện màu vàng.</div>
+      <div id="reading-admin"></div>
+    </div>
+    <div class="parent-card">
+      <div class="parent-h">🎤 Nghe bé nói</div>
+      <div class="parent-note">Tải một lần cho mỗi thứ tiếng để máy nghe bé nói mà không cần mạng. Máy nghe ngay trên iPad, giọng của bé không gửi đi đâu. Micro chỉ dùng được khi mở app bằng link https (link Vercel).</div>
+      <div class="stt-lang" data-lang="vi">
+        <div class="stt-lang-h">🇻🇳 Tiếng Việt · cho Tập đọc</div>
+        <div class="sync-status stt-status"></div>
+        <div class="stt-actions">
+          <button class="nav-btn btn-next-blue stt-install" onclick="installStt('vi')">⬇️ Tải bộ nghe tiếng Việt</button>
+          <button class="nav-btn btn-prev stt-test" onclick="testStt('vi')" hidden>🎤 Thử nói</button>
+        </div>
+      </div>
+      <div class="stt-lang" data-lang="en">
+        <div class="stt-lang-h">🇬🇧 Tiếng Anh · cho Nói chuyện với bạn thú</div>
+        <div class="sync-status stt-status"></div>
+        <div class="stt-actions">
+          <button class="nav-btn btn-next-blue stt-install" onclick="installStt('en')">⬇️ Tải bộ nghe tiếng Anh</button>
+          <button class="nav-btn btn-prev stt-test" onclick="testStt('en')" hidden>🎤 Thử nói</button>
+        </div>
       </div>
     </div>
     <div class="parent-card">
@@ -496,6 +541,8 @@
 <script src="quiz-engine.js"></script>
 <script src="quiz-ui.js"></script>
 <script src="english-ui.js"></script>
+<script src="reading-engine.js"></script>
+<script src="reading-ui.js"></script>
 <script>
   // Offline support: cache the app so it opens without network after the first visit.
   if ('serviceWorker' in navigator) {

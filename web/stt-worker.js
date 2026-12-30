@@ -3,7 +3,7 @@
 //  off the page's thread. The page sends 16 kHz mono float audio; tinyasr does the
 //  streaming recognition, voice detection and the final full-context pass. Messages:
 //    {type:'init', wasm, model, vad}  → {type:'ready'} | {type:'error', text}
-//    {type:'start', id, hints}        new recording in English, biased toward `hints`
+//    {type:'start', id, lang, hints}  new recording in `lang` (one the model has), biased toward `hints`
 //    {type:'audio', x}                → {type:'events', id, ev:[...]} (commit / partial / eou)
 //    {type:'stop'}                    → {type:'events', id, ev} then {type:'done', id}
 //    {type:'cancel'}                  drops the recording, no answer
@@ -60,7 +60,7 @@ onmessage = async ev => {
     } else if (m.type === 'start') {
       endSession();
       id = m.id;
-      const lang = cstr('en'), err = x.tinyasr_alloc(256);
+      const lang = cstr(m.lang || 'en'), err = x.tinyasr_alloc(256);
       mem()[err] = 0;
       S = x.tinyasr_session_new(M, lang[0], x.tinyasr_clock(), BEAM, 0, err, 256);
       const why = str(err);

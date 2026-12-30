@@ -129,13 +129,24 @@ Phụ huynh có thể bật "Cho phép vẽ bằng ngón tay / chuột" trong �
   không khớp thì bot nói `other`, không có `other` thì hỏi lại.
 - Micro chỉ chạy trên trang **https** (ví dụ bản Vercel). Link LAN `http://` không có micro, bé chạm câu gợi ý thay cho nói.
 - Nhận giọng ngay trên iPad (không cần mạng): [tinyasr](https://github.com/dkaraush/tinyasr) (Apache-2.0), các file
-  trong `web/stt/` (bản WebAssembly một luồng, mô hình `en-ru-uk`, Silero VAD; nguồn và commit ở `web/stt/SOURCE.txt`).
-  Phụ huynh bấm **Tải bộ nghe giọng nói** (~36 MB) trong ⚙️ Phụ huynh; file lưu trong IndexedDB (`OfflineFiles`),
+  trong `web/stt/` (bản WebAssembly một luồng, mô hình `en-ru-uk` và `vi`, Silero VAD; nguồn và commit ở `web/stt/SOURCE.txt`).
+  Phụ huynh tải từng thứ tiếng (~36–40 MB) trong ⚙️ Phụ huynh → 🎤 Nghe bé nói; file lưu trong IndexedDB (`OfflineFiles`),
   service worker không cache thư mục `stt/`. `stt-local.js` mở micro, đổi về 16 kHz, gửi cho `stt-worker.js`;
   các câu `say` và `match` của bước hiện tại được đưa vào làm ngữ cảnh ưu tiên. Lượt nghe tự kết thúc khi bé ngừng
   nói 1,3 giây (hoặc bé bấm 🎤 lần nữa), tối đa 12 giây.
 - Chưa tải bộ nghe thì micro dùng nhận giọng của Safari (`webkitSpeechRecognition`): cần mạng và cần bật Đọc chính tả.
 - Ghi âm tiếng Anh dùng giọng `Samantha` (đổi bằng `LESSON_VOICE_EN`), khoá `en:<câu>` và `enslow:<câu>` (bản chậm cho trang `say`).
+
+## Tập đọc tiếng Việt
+
+- Phụ huynh thêm bài trong ⚙️ Phụ huynh → 📖 Bài tập đọc: chọn ngày, mỗi dòng một từ hoặc một câu. Lưu ở
+  `localStorage` khoá `bereading` (`[{id, date, items, results}]`); bé thấy trong **Học chữ → Tập đọc**, mới nhất trước.
+- Bé bấm 🎤 rồi đọc: `LocalStt` (tiếng Việt) nghe liên tục, `ReadingEngine.advance` (`web/reading-engine.js`) so các chữ
+  nghe được theo thứ tự với dòng cần đọc; chữ đúng sáng xanh và chuyển sang chữ tiếp theo, chữ nghe được mà không khớp
+  được bỏ qua để bé đọc lại. Đọc xong một dòng thì sang dòng sau, hết bài thì lưu kết quả và số sao.
+- Chấm dễ (mặc định, khoá `bereading-easy`): chữ chỉ sai dấu hoặc sai phụ âm đầu được tính "gần đúng" (màu vàng, nửa điểm),
+  vì máy hay nghe nhầm một tiếng đứng riêng. Tắt thì bé được nhắc đọc lại.
+- ⏭ bỏ qua chữ đang sáng. Chưa tải bộ nghe tiếng Việt thì bố mẹ nghe và bấm ✅ Đọc đúng.
 
 ## Đề toán do phụ huynh tạo
 

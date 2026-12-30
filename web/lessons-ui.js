@@ -168,6 +168,7 @@ function renderLessonList(loading) {
   const done = readJsonKey(DONE_KEY);
   const packs = Object.values(loadPacks()).filter(p => p.subject === lessonSubject);
   if (lessonSubject === 'toan') renderQuizCards(list);
+  if (lessonSubject === 'chu') renderReadingCards(list);
   let n = 0;
   packs.forEach(pack => pack.lessons.forEach((lesson, i) => {
     if (i === 0 && (packs.length > 1 || list.children.length)) list.append(el('h2', 'sheets-h lessons-pack-h', pack.title));
@@ -540,6 +541,7 @@ function openParent() {
   document.getElementById('allow-finger').checked = allowFingerInput;
   renderParent();
   renderQuizAdmin();
+  renderReadingAdmin();
   LocalStt.check().then(renderSttCard);
   renderVoiceStatus();
   if (window.speechSynthesis) speechSynthesis.onvoiceschanged = renderVoiceStatus;
@@ -648,3 +650,56 @@ function onAllowFingerChange(input) {
 }
 
 ensureLessons();
+
+// ── Parent screen: download the on-device recognisers (one card row per language) and try them ──
+const STT_INFO = {
+  vi: { use: 'Bé đọc trong Tập đọc là máy nghe được, không cần mạng.', none: 'Khi chưa tải, Tập đọc cần bố mẹ nghe và bấm ✅.', test: 'Hãy đọc một câu tiếng Việt...' },
+  en: { use: 'Bé bấm 🎤 trong bài Nói chuyện là máy nghe được, không cần mạng.', none: 'Khi chưa tải, micro dùng nhận giọng của Safari, cần có mạng.', test: 'Hãy nói một câu tiếng Anh...' },
+};
+let sttTest = null;
+const sttRow = lang => document.querySelector('.stt-lang[data-lang="' + lang + '"]');
+
+function renderSttCard() {
+  Object.keys(STT_INFO).forEach(lang => {
+    const row = sttRow(lang);
+    if (!row) return;
+    const has = LocalStt.isInstalled(lang), ok = LocalStt.supported();
+    row.querySelector('.stt-status').textContent = has
+      ? (ok ? '✅ Đã tải. ' + STT_INFO[lang].use : '✅ Đã tải, nhưng micro chỉ dùng được khi mở app bằng link https (link Vercel).')
+      : '⬜ Chưa tải (khoảng ' + LocalStt.sizeMb(lang) + ' MB). ' + STT_INFO[lang].none;
+    const install = row.querySelector('.stt-install'), test = row.querySelector('.stt-test');
+    install.hidden = has;
+    install.disabled = false;
+    test.hidden = !(ok && has);
+    test.textContent = '🎤 Thử nói';
+  });
+}
+
+async function installStt(lang) {
+  const row = sttRow(lang), status = row.querySelector('.stt-status'), install = row.querySelector('.stt-install');
+  install.disabled = true;
+  try {
+    await LocalStt.install(lang, f => { status.textContent = '⬇️ Đang tải... ' + Math.round(f * 100) + '%'; });
+    renderSttCard();
+  } catch (err) {
+    install.disabled = false;
+    status.textContent = '⚠️ Tải chưa xong (' + err.message + '). Kiểm tra mạng rồi bấm tải lại.';
+  }
+}
+
+function testStt(lang) {
+  const row = sttRow(lang), status = row.querySelector('.stt-status'), test = row.querySelector('.stt-test');
+  if (sttTest) { sttTest.finish(); return; }
+  LessonAudio.stop();
+  status.textContent = '⏳ Đang chuẩn bị...';
+  test.textContent = '⏹ Nói xong';
+  const end = text => { sttTest = null; test.textContent = '🎤 Thử nói'; status.textContent = text; };
+  sttTest = LocalStt.listen({
+    lang,
+    onText: t => { status.textContent = '👂 ' + (t || STT_INFO[lang].test); },
+    onDone: t => end(t ? '✅ Máy nghe được: “' + t + '”' : 'Chưa nghe thấy gì. Thử nói to và gần iPad hơn nhé.'),
+    onError: code => end('⚠️ ' + (code === 'not-allowed'
+      ? 'Chưa cho phép dùng micro. Bố mẹ bật micro cho trang này trong Cài đặt Safari nhé.'
+      : 'Micro chưa dùng được: ' + code)),
+  });
+}
