@@ -540,6 +540,7 @@ function openParent() {
   document.getElementById('allow-finger').checked = allowFingerInput;
   renderParent();
   renderQuizAdmin();
+  LocalStt.check().then(renderSttCard);
   renderVoiceStatus();
   if (window.speechSynthesis) speechSynthesis.onvoiceschanged = renderVoiceStatus;
   requestAnimationFrame(initPenTest);

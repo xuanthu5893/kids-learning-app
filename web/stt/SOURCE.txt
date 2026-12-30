@@ -1,0 +1,9 @@
+Offline speech recognition engine and English model, copied unchanged from tinyasr:
+  https://github.com/dkaraush/tinyasr  (commit c2e03f26442ab2e4b9e14c3919a85eede2f86d84)
+
+  tinyasr.wasm         web/tinyasr.wasm           (single-thread WebAssembly build, SIMD128)
+  en-ru-uk.tzf.gz      models/en-ru-uk.tzf.gz     (English / Russian / Ukrainian model; the app uses English)
+  silero_vad.onnx.gz   models/silero_vad.onnx.gz  (Silero VAD, MIT)
+
+License: Apache License 2.0, see LICENSE in this folder. Models were trained primarily on
+YODAS v3 (ESPnet, CC BY 3.0). Used by stt-local.js and stt-worker.js.

@@ -234,6 +234,7 @@ body { background: var(--cream); color: var(--ink); }
 }
 .nav-btn:active { transform: translateY(3px); }
 .nav-btn:disabled { opacity: .3; pointer-events: none; }
+.nav-btn[hidden] { display: none; }
 .btn-prev        { background: #F3F4F6; border-color: #D1D5DB; color: #374151; box-shadow: 0 4px 0 #9CA3AF; }
 .btn-prev:active { box-shadow: 0 1px 0 #9CA3AF; }
 .btn-clear-red   { background: #FEF2F2; border-color: #F87171; color: #DC2626; box-shadow: 0 4px 0 #991B1B; }
@@ -767,6 +768,7 @@ body { background: var(--cream); color: var(--ink); }
 .lp-pool { min-height: 112px; }
 .lp-body.centered > .lp-group:last-child > :last-child { margin-bottom: auto; } /* keep vertical centring through the contents wrapper */
 .voice-tests { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--s-2); }
+.stt-actions { display: flex; gap: var(--s-2); }
 
 /* ── WORKSHEETS (sections under a subject + page viewer) ── */
 #sheets-list { max-width: 1100px; margin: 0 auto; }

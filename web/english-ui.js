@@ -1,8 +1,9 @@
 // ════════════════════════════════════════════════════════
 //  ENGLISH PAGES — listen and say (no microphone), listen and pick a picture,
-//  and scripted talks with a friendly bot. Talks use the microphone through Safari's
-//  speech recognition when it is available (https page, network); otherwise the child
-//  answers by tapping a suggested reply, which is then read aloud for them to copy.
+//  and scripted talks with a friendly bot. Talks use the microphone through the on-device
+//  recogniser (LocalStt, once a parent downloaded it) or else Safari's speech recognition
+//  (https page, network); otherwise the child answers by tapping a suggested reply, which
+//  is then read aloud for them to copy.
 //  Uses the lesson player's helpers (el, setPrompt, shake, speakVi, speakSeq, speakEn,
 //  playDing, showPraise, nextExercise, waitSpeechEnd).
 // ════════════════════════════════════════════════════════
@@ -80,7 +81,13 @@ function renderHear(ex, body) {
 // ── Talk with a bot ─────────────────────────────────────
 const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
 // Safari only opens the microphone on https (or localhost) pages.
-const micAvailable = () => !!SpeechRec && window.isSecureContext;
+const micAvailable = () => LocalStt.usable() || (!!SpeechRec && window.isSecureContext);
+const MIC_ERRORS = {
+  'not-allowed': 'Chưa cho phép dùng micro. Bố mẹ bật micro cho trang này trong Cài đặt Safari nhé.',
+  'service-not-allowed': 'iPad chưa bật Đọc chính tả (Cài đặt → Chung → Bàn phím → Bật Đọc chính tả).',
+  network: 'Cần có mạng để nghe giọng bé. Bé chạm câu gợi ý nhé.',
+  'no-speech': 'Tớ chưa nghe thấy. Bé bấm 🎤 nói lại nhé.',
+};
 
 function renderChat(ex, body) {
   body.classList.remove('centered');
@@ -165,46 +172,59 @@ function renderChat(ex, body) {
     showPraise(nextExercise);
   };
 
-  // Microphone: one recognition per tap; the best of a few guesses is matched.
-  const stopRec = () => { if (rec) { try { rec.abort(); } catch (_) {} rec = null; } mic.classList.remove('on'); };
-  mic.onclick = () => {
-    if (busy) return;
-    if (rec) { stopRec(); status.textContent = idleText; return; }
-    LessonAudio.stop();
-    if (window.speechSynthesis) speechSynthesis.cancel();
-    rec = new SpeechRec();
-    rec.lang = 'en-US';
-    rec.interimResults = false;
-    rec.maxAlternatives = 3;
+  // Microphone: one listening turn per tap. `rec` is { finish(), cancel() } while listening.
+  const stopRec = () => { if (rec) { rec.cancel(); rec = null; } mic.classList.remove('on'); };
+  const heardNothing = () => { if (!busy) status.textContent = MIC_ERRORS['no-speech']; };
+  const micFailed = code => { stopRec(); status.textContent = MIC_ERRORS[code] || 'Micro chưa nghe được. Bé chạm câu gợi ý nhé.'; };
+
+  // On the iPad itself (no network): the words show while the child talks; the turn ends
+  // when they stop, or when they tap 🎤 again.
+  const listenLocal = () => {
+    const st = ex.steps[step];
+    const hints = st.replies.map(r => r.say + ' ' + r.match.join(' ')).join(' ');
+    rec = LocalStt.listen({
+      hints,
+      onText: t => { status.textContent = t ? '👂 ' + t : '👂 Tớ đang nghe... Nói xong bấm 🎤'; },
+      onDone: t => {
+        rec = null;
+        mic.classList.remove('on');
+        if (t) answer(t, false); else heardNothing();
+      },
+      onError: code => { rec = null; micFailed(code); },
+    });
+  };
+
+  // Safari's recognition (needs a network): the best of a few guesses is matched.
+  const listenWeb = () => {
+    const sr = new SpeechRec();
+    sr.lang = 'en-US';
+    sr.interimResults = false;
+    sr.maxAlternatives = 3;
     let heard = false;
-    rec.onresult = e => {
+    rec = { finish: () => sr.stop(), cancel: () => { try { sr.abort(); } catch (_) {} } };
+    sr.onresult = e => {
       heard = true;
       const alts = [...e.results[0]].map(a => a.transcript);
-      const st = ex.steps[step];
-      const best = alts.find(t => LessonEngine.chatMatch(st, t) >= 0) || alts[0] || '';
+      const best = alts.find(t => LessonEngine.chatMatch(ex.steps[step], t) >= 0) || alts[0] || '';
       stopRec();
       if (best.trim()) answer(best.trim(), false);
     };
-    rec.onerror = e => {
-      const why = {
-        'not-allowed': 'Chưa cho phép dùng micro. Bố mẹ bật micro cho trang này trong Cài đặt Safari nhé.',
-        'service-not-allowed': 'iPad chưa bật Đọc chính tả (Cài đặt → Chung → Bàn phím → Bật Đọc chính tả).',
-        network: 'Cần có mạng để nghe giọng bé. Bé chạm câu gợi ý nhé.',
-        'no-speech': 'Tớ chưa nghe thấy. Bé bấm 🎤 nói lại nhé.',
-      }[e.error];
-      stopRec();
-      if (e.error !== 'aborted') status.textContent = why || 'Micro chưa nghe được. Bé chạm câu gợi ý nhé.';
-    };
-    rec.onend = () => {
-      if (rec && !heard) { stopRec(); if (!busy) status.textContent = 'Tớ chưa nghe thấy. Bé bấm 🎤 nói lại nhé.'; }
-    };
+    sr.onerror = e => { if (e.error !== 'aborted') micFailed(e.error); else stopRec(); };
+    sr.onend = () => { if (rec && !heard) { stopRec(); heardNothing(); } };
+    sr.start();
+    status.textContent = '👂 Tớ đang nghe...';
+  };
+
+  mic.onclick = () => {
+    if (busy) return;
+    if (rec) { rec.finish(); return; } // second tap: done talking
+    LessonAudio.stop();
+    if (window.speechSynthesis) speechSynthesis.cancel();
     try {
-      rec.start();
+      if (LocalStt.usable()) listenLocal(); else listenWeb();
       mic.classList.add('on');
-      status.textContent = '👂 Tớ đang nghe...';
     } catch (_) {
-      stopRec();
-      status.textContent = 'Micro chưa dùng được. Bé chạm câu gợi ý nhé.';
+      micFailed();
     }
   };
 
@@ -214,4 +234,60 @@ function renderChat(ex, body) {
   lp.promptSeq = [{ text: LessonEngine.speechFor(ex).prompt }];
   // The player says the Vietnamese instruction first; the bot starts once it is done.
   setTimeout(async () => { await waitSpeechEnd(); if (lp && lp.chatToken === token) ask(); }, 300);
+}
+
+// ── Parent screen: download the on-device recogniser and try it ─────
+let sttTest = null;
+function renderSttCard() {
+  const status = document.getElementById('stt-status');
+  const install = document.getElementById('stt-install');
+  const test = document.getElementById('stt-test');
+  if (!status) return;
+  const ok = LocalStt.supported();
+  if (LocalStt.isInstalled()) {
+    status.textContent = ok
+      ? '✅ Đã tải. Bé bấm 🎤 trong bài Nói chuyện là máy nghe được, không cần mạng.'
+      : '✅ Đã tải, nhưng micro chỉ dùng được khi mở app bằng link https (link Vercel).';
+  } else {
+    status.textContent = '⬜ Chưa tải (khoảng ' + LocalStt.sizeMb() + ' MB). Khi chưa tải, micro dùng nhận giọng của Safari, cần có mạng.';
+  }
+  install.hidden = LocalStt.isInstalled();
+  install.disabled = false;
+  test.hidden = !(ok && LocalStt.isInstalled());
+  test.textContent = '🎤 Thử nói';
+}
+
+async function installStt() {
+  const status = document.getElementById('stt-status');
+  const install = document.getElementById('stt-install');
+  install.disabled = true;
+  try {
+    await LocalStt.install(f => { status.textContent = '⬇️ Đang tải... ' + Math.round(f * 100) + '%'; });
+    renderSttCard();
+  } catch (err) {
+    install.disabled = false;
+    status.textContent = '⚠️ Tải chưa xong (' + err.message + '). Kiểm tra mạng rồi bấm tải lại.';
+  }
+}
+
+function testStt() {
+  const status = document.getElementById('stt-status');
+  const test = document.getElementById('stt-test');
+  if (sttTest) { sttTest.finish(); return; }
+  LessonAudio.stop();
+  status.textContent = '⏳ Đang chuẩn bị...';
+  test.textContent = '⏹ Nói xong';
+  sttTest = LocalStt.listen({
+    onText: t => { status.textContent = '👂 ' + (t || 'Đang nghe, hãy nói một câu tiếng Anh...'); },
+    onDone: t => {
+      sttTest = null;
+      test.textContent = '🎤 Thử nói';
+      status.textContent = t ? '✅ Máy nghe được: “' + t + '”' : 'Chưa nghe thấy gì. Thử nói to và gần iPad hơn nhé.';
+    },
+    onError: code => {
+      sttTest = null;
+      test.textContent = '🎤 Thử nói';
+      status.textContent = '⚠️ ' + (MIC_ERRORS[code] || 'Micro chưa dùng được: ' + code);
+    },
+  });
 }

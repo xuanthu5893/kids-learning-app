@@ -2,7 +2,7 @@
 // Lesson packs (lessons/) are NOT cached here: they are downloaded on demand
 // and stored in localStorage by lessons-ui.js, so "Cập nhật bài" always hits the server.
 // Bump CACHE when the list of shell files changes (fetches are network-first, so content updates arrive without a bump).
-const CACHE = 'behoc-v1.11.0';
+const CACHE = 'behoc-v1.12.0';
 const SHELL = [
   './',
   'index.html',
@@ -12,6 +12,8 @@ const SHELL = [
   'lessons-engine.js',
   'lessons-ui.js',
   'offline-files.js',
+  'stt-local.js',
+  'stt-worker.js',
   'lesson-audio.js',
   'worksheets-ui.js',
   'counting-ui.js',
@@ -76,5 +78,6 @@ self.addEventListener('fetch', e => {
   if (req.method !== 'GET' || url.origin !== self.location.origin) return;
   if (url.pathname.includes('/lessons/')) return; // always network (sync logic owns lessons)
   if (url.pathname.includes('/tailieu/')) return; // worksheet pages: OfflineFiles keeps them
+  if (url.pathname.includes('/stt/')) return; // speech model (~36 MB): OfflineFiles keeps it, not the shell cache
   e.respondWith(networkFirst(req, req.mode === 'navigate' ? 'index.html' : null));
 });

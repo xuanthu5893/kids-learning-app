@@ -127,8 +127,14 @@ Phụ huynh có thể bật "Cho phép vẽ bằng ngón tay / chuột" trong �
 - `chat` `{bot, name, end, steps:[{bot, vi, other, replies:[{say, emoji, match:[...], reply}]}]}`:
   `LessonEngine.chatAnswer` chọn câu trả lời có nhiều từ khoá `match` khớp nhất (khớp nguyên từ),
   không khớp thì bot nói `other`, không có `other` thì hỏi lại.
-- Micro dùng nhận giọng của Safari (`webkitSpeechRecognition`): chỉ chạy trên trang **https** (ví dụ bản Vercel),
-  thường cần mạng và cần bật Đọc chính tả. Link LAN `http://` không có micro, bé chạm câu gợi ý thay cho nói.
+- Micro chỉ chạy trên trang **https** (ví dụ bản Vercel). Link LAN `http://` không có micro, bé chạm câu gợi ý thay cho nói.
+- Nhận giọng ngay trên iPad (không cần mạng): [tinyasr](https://github.com/dkaraush/tinyasr) (Apache-2.0), các file
+  trong `web/stt/` (bản WebAssembly một luồng, mô hình `en-ru-uk`, Silero VAD; nguồn và commit ở `web/stt/SOURCE.txt`).
+  Phụ huynh bấm **Tải bộ nghe giọng nói** (~36 MB) trong ⚙️ Phụ huynh; file lưu trong IndexedDB (`OfflineFiles`),
+  service worker không cache thư mục `stt/`. `stt-local.js` mở micro, đổi về 16 kHz, gửi cho `stt-worker.js`;
+  các câu `say` và `match` của bước hiện tại được đưa vào làm ngữ cảnh ưu tiên. Lượt nghe tự kết thúc khi bé ngừng
+  nói 1,3 giây (hoặc bé bấm 🎤 lần nữa), tối đa 12 giây.
+- Chưa tải bộ nghe thì micro dùng nhận giọng của Safari (`webkitSpeechRecognition`): cần mạng và cần bật Đọc chính tả.
 - Ghi âm tiếng Anh dùng giọng `Samantha` (đổi bằng `LESSON_VOICE_EN`), khoá `en:<câu>` và `enslow:<câu>` (bản chậm cho trang `say`).
 
 ## Đề toán do phụ huynh tạo

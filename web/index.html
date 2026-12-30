@@ -23,7 +23,7 @@
     <div class="home-brand">
       <img class="home-logo" src="icons/icon-192.png" alt="">
       <div>
-        <div class="home-eyebrow">Bé Học &amp; Vẽ <span class="home-version">v1.11.0</span></div>
+        <div class="home-eyebrow">Bé Học &amp; Vẽ <span class="home-version">v1.12.0</span></div>
         <div class="home-title">Chào bé! 👋</div>
       </div>
     </div>
@@ -428,6 +428,15 @@
       <div id="quiz-admin"></div>
     </div>
     <div class="parent-card">
+      <div class="parent-h">🎤 Nghe bé nói tiếng Anh</div>
+      <div class="parent-note">Tải một lần để bé nói chuyện với các bạn thú trong <b>Tiếng Anh → Nói chuyện</b> mà không cần mạng. Máy nghe ngay trên iPad, giọng của bé không gửi đi đâu.</div>
+      <div class="sync-status" id="stt-status"></div>
+      <div class="stt-actions">
+        <button class="nav-btn btn-next-blue" id="stt-install" onclick="installStt()">⬇️ Tải bộ nghe giọng nói</button>
+        <button class="nav-btn btn-prev" id="stt-test" onclick="testStt()" hidden>🎤 Thử nói</button>
+      </div>
+    </div>
+    <div class="parent-card">
       <div class="parent-h">Bút cảm ứng</div>
       <label class="parent-toggle">
         <input type="checkbox" id="allow-finger" onchange="onAllowFingerChange(this)">
@@ -478,6 +487,7 @@
 <script src="app-shell.js"></script>
 <script src="lessons-engine.js"></script>
 <script src="offline-files.js"></script>
+<script src="stt-local.js"></script>
 <script src="lesson-audio.js"></script>
 <script src="lessons-ui.js"></script>
 <script src="counting-ui.js"></script>
